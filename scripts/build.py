@@ -144,7 +144,7 @@ def jogos(familia):
             continue
         saida.append({
             "id": id_jogo, "titulo": titulo, "modos": saida_modos,
-            "idade": ficha.get("idade"), "facil": ficha.get("facil", False),
+            "idade": ficha.get("idade"), "idadeFonte": ficha.get("idadeFonte"), "facil": ficha.get("facil", False),
             "coop": ficha.get("coop", importado.get("coopMainMode", False)),
             "curadoria": ficha.get("curadoria", 0), "motivo": ficha.get("motivo"),
             "acessibilidade": ficha.get("acessibilidade"), "generos": importado.get("genre", []),

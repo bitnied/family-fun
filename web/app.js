@@ -129,7 +129,7 @@ function filmeCard(filme, destaque, index) {
     <div class="card-body">
       ${destaque ? '' : `<p class="eyebrow">${escapar(origem)}</p>`}
       <h3>${escapar(filme.titulo)} <span class="year">${escapar(filme.ano)}</span></h3>
-      <div class="badges">${badge(nota)}${badge(idade(filme.idade))}${badge(filme.minutos ? `${filme.minutos} min` : '')}${badge(semCusto(filme.acesso) ? 'Sem custo extra' : '', 'ready')}</div>
+      <div class="badges">${badge(nota)}${badge(idade(filme.idade))}${badge(filme.minutos ? `${filme.minutos} min${filme.tipo === 'serie' ? '/ep.' : ''}` : '')}${badge(semCusto(filme.acesso) ? 'Sem custo extra' : '', 'ready')}</div>
       <p class="availability">${escapar(filme.streaming)}</p>
       ${destaque || filme.motivo ? `<p class="reason">${escapar(motivo)}</p>` : ''}
       <details>
@@ -178,6 +178,7 @@ function jogoCard({ jogo, modo, modos, encaixe }, destaque, index) {
         ${modo.rodadas && encaixe !== 'rodizio' && estados.jogos.leo !== 'turnos' ? `<p>${escapar(modo.rodadas)}</p>` : ''}
         ${jogo.acessibilidade ? `<p>${escapar(jogo.acessibilidade)}</p>` : ''}
         ${jogo.idade == null ? '<p>Faixa etária a confirmar.</p>' : ''}
+        ${link(jogo.idadeFonte, 'Fonte da faixa etária')}
         ${outros.length ? `<p>Outros modos e plataformas</p><ul>${outros.map((outro) => `<li>${descricaoModo(outro)}</li>`).join('')}</ul>` : ''}
         ${consulta ? `<p>Dados consultados em ${dataBR(consulta)}.</p>` : ''}${link(modo.fonte, 'Conferir fonte')}
       </details>

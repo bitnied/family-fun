@@ -30,7 +30,8 @@
           "setup": "Um Joy-Con por pessoa no modo Joy-Con."
         }
       ],
-      "fonte": "https://www.nintendo.com/us/store/products/everybody-1-2-switch-switch/"
+      "fonte": "https://www.nintendo.com/us/store/products/everybody-1-2-switch-switch/",
+      "idadeFonte": "https://www.esrb.org/ratings/39125/everybody-1-2-switch/"
     },
     "12-orbits": {
       "idade": 0,
@@ -78,7 +79,6 @@
       "lancado": true
     },
     "boomerang-fu": {
-      "idade": 7,
       "facil": true,
       "curadoria": 9,
       "motivo": "Controles simples e partidas rápidas com personagens engraçados. Tem opção de jogar em equipes.",
@@ -239,7 +239,8 @@
       "qualidades": [
         "personagens"
       ],
-      "acessibilidade": "Áudio e legendas em português brasileiro, opções de remapeamento e de desativar vibração e gatilhos adaptativos."
+      "acessibilidade": "Áudio e legendas em português brasileiro, opções de remapeamento e de desativar vibração e gatilhos adaptativos.",
+      "idadeFonte": "https://www.esrb.org/ratings/37246/sackboy-a-big-adventure/"
     },
     "overcooked-all-you-can-eat": {
       "idade": 0,
@@ -313,7 +314,8 @@
       "fonte": "https://www.nintendo.com/pt-br/store/products/overcooked-2-switch/",
       "qualidades": [
         "criativo"
-      ]
+      ],
+      "idadeFonte": "https://www.esrb.org/ratings/35568/overcooked-2/"
     },
     "sunderfolk": {
       "coop": true,
@@ -513,6 +515,78 @@
         }
       ],
       "fonte": "https://help.netflix.com/pt/node/484677684925028"
+    },
+    "mario-kart-8-deluxe": {
+      "idade": 0,
+      "facil": true,
+      "curadoria": 8,
+      "motivo": "Corridas curtas com assistência de direção. Os iniciantes conseguem participar já na primeira volta.",
+      "acessibilidade": "Ative a direção inteligente ou aceleração automática no menu do kart.",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "rodadas": "Façam baterias e troquem os pilotos entre corridas.",
+          "setup": "Selecione multiplayer local na TV e conecte um controle por pessoa."
+        }
+      ],
+      "fonte": "https://www.nintendo.com/pt-br/store/products/mario-kart-8-deluxe-switch/"
+    },
+    "split-fiction": {
+      "idade": 13,
+      "idadeFonte": "https://www.esrb.org/ratings/40497/split-fiction/",
+      "coop": true,
+      "curadoria": 10,
+      "qualidades": [
+        "criativo",
+        "personagens"
+      ],
+      "motivo": "Sugestão para a dupla adulta. A aventura muda de estilo com frequência e só avança quando as duas pessoas colaboram.",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "ps5"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "individual",
+          "setup": "Selecionem o cooperativo local em tela dividida com dois controles. O Passe de Amigo permite testar as fases iniciais."
+        }
+      ],
+      "fonte": "https://www.ea.com/pt-br/games/split-fiction/split-fiction/features/nintendo-switch-2"
+    },
+    "it-takes-two": {
+      "titulo": "It Takes Two",
+      "idade": 13,
+      "idadeFonte": "https://store.steampowered.com/app/1426210/It_Takes_Two/",
+      "coop": true,
+      "curadoria": 9,
+      "qualidades": [
+        "criativo",
+        "personagens"
+      ],
+      "motivo": "Dupla cooperativa com uma habilidade diferente para cada pessoa, personagens expressivos e fases que vivem mudando de mecânica.",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5",
+            "ps4"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "individual",
+          "setup": "Selecionem o modo local com dois controles. Confiram em qual plataforma está a edição da coleção antes de abrir."
+        }
+      ],
+      "fonte": "https://help.ea.com/pt-br/articles/it-takes-two/it-takes-two/how-to-play/"
     }
   }
 }
