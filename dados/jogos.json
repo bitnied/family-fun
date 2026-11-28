@@ -16,7 +16,12 @@
           "max": 100,
           "controle": "celular",
           "rodadas": "Escolham minijogos avulsos e reorganizem as equipes entre partidas.",
-          "setup": "Ativem o modo Dispositivo Inteligente. Cada pessoa abre o QR no celular; alguns minijogos exigem sensores de movimento."
+          "setup": "Ativem o modo Dispositivo Inteligente. Cada pessoa abre o QR no celular; alguns minijogos exigem sensores de movimento.",
+          "tempo": {
+            "minutos": 20,
+            "contexto": "Sessão curta do modo Disputa em Equipes.",
+            "fonte": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Everybody-1-2-Switch--2392520.html"
+          }
         },
         {
           "plataformas": [
@@ -27,7 +32,12 @@
           "max": 8,
           "controle": "individual",
           "rodadas": "Troquem quem joga entre minijogos.",
-          "setup": "Um Joy-Con por pessoa no modo Joy-Con."
+          "setup": "Um Joy-Con por pessoa no modo Joy-Con.",
+          "tempo": {
+            "minutos": 20,
+            "contexto": "Sessão curta do modo Disputa em Equipes.",
+            "fonte": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Everybody-1-2-Switch--2392520.html"
+          }
         }
       ],
       "fonte": "https://www.nintendo.com/us/store/products/everybody-1-2-switch-switch/",
@@ -49,7 +59,12 @@
           "max": 12,
           "controle": "compartilhado",
           "rodadas": "Partidas independentes. Troquem os participantes no placar final.",
-          "setup": "Dividam os botões de dois Joy-Con ou usem a tela tátil. O limite de 8 controles físicos não restringe este modo."
+          "setup": "Dividam os botões de dois Joy-Con ou usem a tela tátil. O limite de 8 controles físicos não restringe este modo.",
+          "tempo": {
+            "minutos": 10,
+            "contexto": "Estimativa para uma partida curta, incluindo instruções.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://www.nintendo.com/us/store/products/12-orbits-switch/",
@@ -72,7 +87,12 @@
           "controle": "compartilhado",
           "turnos": true,
           "rodadas": "Até 4 entram no jogo. Para grupos maiores, façam baterias e troquem os participantes ao fim de cada partida.",
-          "setup": "Escolham Boliche ou Arco e Flecha, selecionem Jogar em turnos e ativem a opção de compartilhar o Joy-Con."
+          "setup": "Escolham Boliche ou Arco e Flecha, selecionem Jogar em turnos e ativem a opção de compartilhar o Joy-Con.",
+          "tempo": {
+            "minutos": 20,
+            "contexto": "Estimativa para uma partida curta no boliche ou arco e flecha, conforme regras e número de jogadores.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71856/p/1095/c/871",
@@ -93,7 +113,12 @@
           "max": 6,
           "controle": "individual",
           "rodadas": "Façam baterias curtas e troquem quem joga no fim da partida.",
-          "setup": "Um controle por pessoa. Comecem com regras simples e dividam o grupo em equipes se houver iniciantes."
+          "setup": "Um controle por pessoa. Comecem com regras simples e dividam o grupo em equipes se houver iniciantes.",
+          "tempo": {
+            "minutos": 10,
+            "contexto": "Estimativa para uma partida com poucas rodadas.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://www.nintendo.com/pt-br/store/products/boomerang-fu-switch/",
@@ -117,7 +142,12 @@
           "max": 8,
           "controle": "individual",
           "rodadas": "Parem entre fases. Se houver mais de 8 pessoas, alternem os grupos entre fases pela seleção de jogadores.",
-          "setup": "Um controle por pessoa. Comecem pelo modo World."
+          "setup": "Um controle por pessoa. Comecem pelo modo World.",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para experimentar algumas fases, com pausa entre elas.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://www.nintendo.com/pt-br/store/products/pico-park-switch/",
@@ -141,7 +171,12 @@
           "max": 8,
           "controle": "individual",
           "rodadas": "Façam uma pausa ou remontem o grupo entre fases.",
-          "setup": "Um controle por jogador. Usem o modo local."
+          "setup": "Um controle por jogador. Usem o modo local.",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para experimentar algumas fases, com pausa entre elas.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://www.nintendo.com/pt-br/store/products/pico-park-2-switch/",
@@ -167,7 +202,12 @@
           "max": 10,
           "controle": "celular",
           "rodadas": "Façam partidas curtas e troquem quem joga quando voltarem ao lobby.",
-          "setup": "Abram o jogo no aparelho que tem a licença. Cada pessoa abre jackbox.tv e digita o código da sala. A plateia é adicional."
+          "setup": "Abram o jogo no aparelho que tem a licença. Cada pessoa abre jackbox.tv e digita o código da sala. A plateia é adicional.",
+          "tempo": {
+            "minutos": 10,
+            "contexto": "Duração publicada para uma partida.",
+            "fonte": "https://www.jackboxgames.com/games/the-jackbox-survey-scramble"
+          }
         }
       ],
       "fonte": "https://support.jackboxgames.com/hc/en-us/articles/15794756085015-How-many-players-can-join-each-game"
@@ -186,7 +226,12 @@
           "controle": "celular",
           "rodadas": "Troquem participantes entre partidas. Uma rodada em andamento pede a presença de todo o grupo.",
           "setup": "Crie uma sala privada no navegador e compartilhe o convite. Cada pessoa entra no próprio aparelho.",
-          "acesso": "gratis"
+          "acesso": "gratis",
+          "tempo": {
+            "minutos": 30,
+            "contexto": "Estimativa para uma sessão curta. Com mais pessoas, a partida pode demorar mais.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://garticphone.com/pt"
@@ -209,7 +254,12 @@
           "max": null,
           "controle": "compartilhado",
           "rodadas": "Troquem quem está com o controle a cada bomba. Para grupos grandes, dividam as seções do manual.",
-          "setup": "Uma pessoa olha a tela e opera o controle. As outras consultam bombmanual.com, sem olhar a bomba."
+          "setup": "Uma pessoa olha a tela e opera o controle. As outras consultam bombmanual.com, sem olhar a bomba.",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para uma bomba introdutória e a leitura inicial do manual.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://keeptalkinggame.com/"
@@ -232,7 +282,12 @@
           "rodadas": "Parem no mapa entre fases e recomponham o grupo para a próxima.",
           "setup": "Conectem até quatro controles e usem o modo cooperativo local.",
           "acesso": "incluido",
-          "servico": "PlayStation Plus Extra ou superior"
+          "servico": "PlayStation Plus Extra ou superior",
+          "tempo": {
+            "minutos": 20,
+            "contexto": "Estimativa para uma fase e saída pelo mapa.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://store.playstation.com/pt-br/product/UP9000-PPSA01289_00-SACKBOYADVENTURE",
@@ -260,7 +315,12 @@
           "setup": "Na aba Jogos do app Netflix da TV, abram o jogo e escaneiem o QR. A edição da Netflix está em inglês.",
           "acesso": "incluido",
           "servico": "Netflix",
-          "fonte": "https://help.netflix.com/pt/node/563944108339812"
+          "fonte": "https://help.netflix.com/pt/node/563944108339812",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para uma cozinha e a pausa entre fases.",
+            "estimativa": true
+          }
         },
         {
           "plataformas": [
@@ -274,7 +334,12 @@
           "setup": "Um controle por pessoa. Procurem o modo auxiliar nas configurações.",
           "acesso": "incluido",
           "servico": "PlayStation Plus Extra ou superior",
-          "fonte": "https://store.playstation.com/pt-br/category/f77a132c-868d-4079-ae96-5aed7f88144c/1/"
+          "fonte": "https://store.playstation.com/pt-br/category/f77a132c-868d-4079-ae96-5aed7f88144c/1/",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para uma cozinha e a pausa entre fases.",
+            "estimativa": true
+          }
         },
         {
           "plataformas": [
@@ -285,7 +350,12 @@
           "max": 4,
           "controle": "individual",
           "rodadas": "Façam trocas no mapa entre fases.",
-          "setup": "Entrem no modo local com um controle por pessoa."
+          "setup": "Entrem no modo local com um controle por pessoa.",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para uma cozinha e a pausa entre fases.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://www.playstation.com/pt-br/editorial/best-couch-multiplayer-games-ps-plus-game-catalog/",
@@ -308,7 +378,12 @@
           "max": 4,
           "controle": "individual",
           "rodadas": "Parem no mapa entre cozinhas.",
-          "setup": "Um controle por pessoa no modo local."
+          "setup": "Um controle por pessoa no modo local.",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para uma cozinha, incluindo a organização inicial.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://www.nintendo.com/pt-br/store/products/overcooked-2-switch/",
@@ -333,7 +408,12 @@
           "controle": "celular",
           "turnos": true,
           "rodadas": "O combate é por turnos. Para preservar a campanha e os papéis, pausem a sessão entre missões.",
-          "setup": "Abram uma cópia na TV. Cada pessoa instala o controlador gratuito Sunderfolk no celular."
+          "setup": "Abram uma cópia na TV. Cada pessoa instala o controlador gratuito Sunderfolk no celular.",
+          "tempo": {
+            "minutos": 45,
+            "contexto": "Estimativa para uma missão curta. Reservem mais tempo para a configuração inicial.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://sunderfolk.com/",
@@ -361,7 +441,12 @@
           "setup": "No Apple TV, conectem um controle compatível por pessoa. O jogo também permite conexão entre dispositivos.",
           "acesso": "assinatura",
           "servico": "Apple Arcade",
-          "fonte": "https://apps.apple.com/br/app/crossy-road-castle/id1478978570"
+          "fonte": "https://apps.apple.com/br/app/crossy-road-castle/id1478978570",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para uma tentativa curta da torre.",
+            "estimativa": true
+          }
         },
         {
           "plataformas": [
@@ -373,7 +458,12 @@
           "max": 4,
           "controle": "individual",
           "rodadas": "Troquem participantes entre tentativas.",
-          "setup": "Iniciem o modo cooperativo local com um controle por pessoa."
+          "setup": "Iniciem o modo cooperativo local com um controle por pessoa.",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para uma tentativa curta da torre.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://www.crossyroadcastle.com/",
@@ -398,7 +488,12 @@
           "rodadas": "Troquem jogadores entre listas de músicas.",
           "setup": "Usem Festa local em dispositivos compatíveis e escolham juntos a década ou o gênero.",
           "acesso": "assinatura",
-          "servico": "Apple Arcade"
+          "servico": "Apple Arcade",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para uma rodada com uma lista de músicas.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://apps.apple.com/br/app/songpop-party/id1551639567"
@@ -421,7 +516,12 @@
           "rodadas": "O papel de desenhista muda a cada turno. Se precisarem trocar participantes, façam isso entre partidas.",
           "setup": "Na TV compatível, Netflix → Jogos → Pictionary. Cada pessoa escaneia o QR com o celular. Interface em inglês.",
           "acesso": "incluido",
-          "servico": "Netflix"
+          "servico": "Netflix",
+          "tempo": {
+            "minutos": 20,
+            "contexto": "Estimativa para uma partida de três rodadas, com mais tempo se o grupo for grande.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://help.netflix.com/pt/node/485833267901029"
@@ -443,7 +543,12 @@
           "rodadas": "Fechem a rodada no placar antes de alternar o grupo.",
           "setup": "Na aba Jogos da Netflix, abram o jogo e escaneiem o QR. Escolham português brasileiro.",
           "acesso": "incluido",
-          "servico": "Netflix"
+          "servico": "Netflix",
+          "tempo": {
+            "minutos": 10,
+            "contexto": "Estimativa para uma partida curta de caça-palavras.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://help.netflix.com/pt/node/486016964629093"
@@ -465,7 +570,12 @@
           "rodadas": "Terminem a partida de duas a cinco rodadas antes de trocar o grupo.",
           "setup": "Netflix → Jogos. Cada pessoa usa o celular para mandar suas pistas e votar.",
           "acesso": "incluido",
-          "servico": "Netflix"
+          "servico": "Netflix",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para uma partida curta, escolhendo duas rodadas.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://www.netflix.com/tudum/articles/netflix-party-games-play-on-tv",
@@ -489,7 +599,12 @@
           "rodadas": "Alternem jogadores entre partidas.",
           "setup": "Procurem Tetris na aba Jogos da Netflix e escaneiem o QR da TV.",
           "acesso": "incluido",
-          "servico": "Netflix"
+          "servico": "Netflix",
+          "tempo": {
+            "minutos": 10,
+            "contexto": "Estimativa para uma partida curta.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://www.netflix.com/tudum/articles/netflix-party-games-play-on-tv"
@@ -511,7 +626,12 @@
           "rodadas": "Prefiram minijogos avulsos e alternem quem joga entre partidas.",
           "setup": "Abram o jogo na aba Jogos da Netflix e usem um celular por pessoa.",
           "acesso": "incluido",
-          "servico": "Netflix"
+          "servico": "Netflix",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para alguns minijogos avulsos.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://help.netflix.com/pt/node/484677684925028"
@@ -532,7 +652,12 @@
           "max": 4,
           "controle": "individual",
           "rodadas": "Façam baterias e troquem os pilotos entre corridas.",
-          "setup": "Selecione multiplayer local na TV e conecte um controle por pessoa."
+          "setup": "Selecione multiplayer local na TV e conecte um controle por pessoa.",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para algumas corridas. Usem uma pista curta para uma sessão rápida.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://www.nintendo.com/pt-br/store/products/mario-kart-8-deluxe-switch/"
@@ -556,7 +681,12 @@
           "min": 2,
           "max": 2,
           "controle": "individual",
-          "setup": "Selecionem o cooperativo local em tela dividida com dois controles. O Passe de Amigo permite testar as fases iniciais."
+          "setup": "Selecionem o cooperativo local em tela dividida com dois controles. O Passe de Amigo permite testar as fases iniciais.",
+          "tempo": {
+            "minutos": 45,
+            "contexto": "Estimativa para um trecho curto de campanha até um ponto de pausa.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://www.ea.com/pt-br/games/split-fiction/split-fiction/features/nintendo-switch-2"
@@ -583,7 +713,12 @@
           "min": 2,
           "max": 2,
           "controle": "individual",
-          "setup": "Selecionem o modo local com dois controles. Confiram em qual plataforma está a edição da coleção antes de abrir."
+          "setup": "Selecionem o modo local com dois controles. Confiram em qual plataforma está a edição da coleção antes de abrir.",
+          "tempo": {
+            "minutos": 45,
+            "contexto": "Estimativa para um trecho curto de campanha até um ponto de pausa.",
+            "estimativa": true
+          }
         }
       ],
       "fonte": "https://help.ea.com/pt-br/articles/it-takes-two/it-takes-two/how-to-play/"

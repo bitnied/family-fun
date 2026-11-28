@@ -1,8 +1,10 @@
 # Family Fun
 
-[Abra o Family Fun](https://bitnied.github.io/family-fun/). O site reúne o catálogo de filmes e séries, recomendações para cada companhia e jogos para a turma, com filtros pensados para o celular. Jogos de tabuleiro entram numa versão futura.
+[Abra o Family Fun](https://bitnied.github.io/family-fun/). O site reúne filmes, séries, videogames, Audible e Kindle. Os filtros de companhia, tempo e crítica ajudam a escolher pelo celular.
 
 Abra a pasta **Filmes e Jogos** no Gemini, Claude, Codex ou em outra IA com acesso aos arquivos e peça para ler o [guia do projeto](AGENTS.md). Assim, a ferramenta usa o mesmo catálogo e as mesmas preferências.
+
+Diga **“atualizar”** na conversa do projeto para acionar a [rotina completa](ATUALIZAR.md). Ela revisa as assinaturas e o Deku Deals, acrescenta sugestões verificadas e publica a revisão.
 
 Exemplos de pedidos
 

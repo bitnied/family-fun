@@ -140,3 +140,22 @@ details[open] > summary::after { content: "−" !important; }
   .section-head { align-items: center; }
   .site-footer { padding-bottom: calc(4.4rem + env(safe-area-inset-bottom)); }
 }
+
+.quick-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 220px));
+  gap: .7rem;
+  margin-top: .85rem;
+}
+.hero[data-section="leitura"] {
+  border-color: #7b665c;
+  background: radial-gradient(ellipse at 94% 69%, #925f79, transparent 55%), linear-gradient(120deg, #352344, #4c2b50);
+}
+.edition-list { list-style: none; margin: .7rem 0 .15rem; padding: 0; }
+.edition-list li { border-top: 1px solid var(--line); padding: .2rem 0 .45rem; }
+.edition-list li div { display: flex; align-items: center; flex-wrap: wrap; gap: 0 .55rem; }
+.edition-list a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 690; }
+.edition-list li p { color: var(--muted); font-size: .9rem; margin: 0; }
+@media (max-width: 365px) {
+  .quick-controls { grid-template-columns: minmax(0, 1fr); }
+}

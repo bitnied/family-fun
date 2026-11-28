@@ -142,8 +142,12 @@ def jogos(familia):
                 })
         if not saida_modos:
             continue
+        meta = importado.get("metacritic") or {}
+        critica = ficha.get("critica")
+        if critica is None and meta.get("criticScore") is not None and meta.get("url"):
+            critica = {"valor": meta["criticScore"], "fonte": meta["url"], "nome": "Metacritic"}
         saida.append({
-            "id": id_jogo, "titulo": titulo, "modos": saida_modos,
+            "critica": critica, "id": id_jogo, "titulo": titulo, "modos": saida_modos,
             "idade": ficha.get("idade"), "idadeFonte": ficha.get("idadeFonte"), "facil": ficha.get("facil", False),
             "coop": ficha.get("coop", importado.get("coopMainMode", False)),
             "curadoria": ficha.get("curadoria", 0), "motivo": ficha.get("motivo"),
@@ -162,12 +166,15 @@ def main():
     familia = carregar(CAMINHO_DADOS / "familia.json")
     obras, ordem = filmes(familia)
     games, deku = jogos(familia)
+    leitura = carregar(CAMINHO_DADOS / "leitura.json")
+    if len({obra["id"] for obra in leitura}) != len(leitura):
+        raise ValueError("IDs duplicados no catálogo de leitura")
     shutil.copytree(RAIZ / "web", DESTINO, dirs_exist_ok=True)
     dados = {
-        "familia": familia, "filmes": obras, "ordemFilmes": ordem, "jogos": games, "deku": deku,
+        "familia": familia, "filmes": obras, "ordemFilmes": ordem, "jogos": games, "deku": deku, "leitura": leitura,
     }
     (DESTINO / "catalogo.json").write_text(json.dumps(dados, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"{len(obras)} fichas de filmes, séries e histórico; {len(games)} fichas de jogos para o site.")
+    print(f"{len(obras)} fichas de filmes, séries e histórico; {len(games)} fichas de jogos e {len(leitura)} de leitura.")
 
 if __name__ == "__main__":
     main()

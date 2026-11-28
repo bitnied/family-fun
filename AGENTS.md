@@ -1,12 +1,15 @@
 # Guia do Family Fun
 
-O Family Fun ajuda a família a escolher filmes, séries e videogames. O site em português do Brasil é publicado no GitHub Pages. A seção de tabuleiro fica para uma versão futura.
+O Family Fun ajuda a família a escolher filmes, séries, videogames, audiolivros, séries em áudio e livros para Kindle. O site em português do Brasil é publicado no GitHub Pages.
+
+Quando a pessoa disser **“atualizar”**, execute a [rotina de atualização](ATUALIZAR.md) completa. Ela cobre as assinaturas, o Deku Deals, novas sugestões e a publicação.
 
 ## Contexto e fontes
 
 Leia este guia e [PREFERENCIAS.md](PREFERENCIAS.md) antes de sugerir ou editar. Use [dados/familia.json](dados/familia.json) como fonte dos perfis, assinaturas e controles. Todas as decisões persistentes, fontes, alterações e dados versionáveis ficam nesta pasta. Claude e Gemini leem o mesmo guia por meio dos atalhos próprios do projeto. No Codex ou em outra ferramenta, abra esta pasta e peça para ler este guia. Consulte os arquivos a cada tarefa e registre alterações de contexto nos arquivos do projeto.
 
 - [CATALOGO.md](CATALOGO.md) é a fonte dos filmes e séries e do histórico. [dados/filmes.json](dados/filmes.json) guarda metadados editoriais e sugestões avulsas.
+- [dados/leitura.json](dados/leitura.json) guarda obras, edições do Audible e Kindle, acesso, recepção crítica e indicações por pessoa.
 - [dados/jogos.json](dados/jogos.json) guarda curadoria, modos, inclusões em assinaturas, faixa etária, acessibilidade e instruções de jogo.
 - [referencias/multiplayer-games](referencias/multiplayer-games) contém todos os arquivos versionados da revisão original `2b8d597`, com 173 fichas, fontes brutas, guias, pesquisa e o app de origem. Os dados para consulta rápida do Family Fun são compilados dessa base junto às fichas locais.
 - [dados/deku](dados/deku) guarda os snapshots atuais da coleção e dos desejos do Deku Deals, suas fontes e a data da consulta.
@@ -17,7 +20,7 @@ Leia este guia e [PREFERENCIAS.md](PREFERENCIAS.md) antes de sugerir ou editar. 
 - Antes de recomendar, verifique as assinaturas da família e pesquise o título e o ano no Brasil. Prefira o catálogo oficial do serviço. Use JustWatch Brasil como apoio. Mostre opções grátis e incluídas primeiro. Diferencie canal adicional, aluguel, compra e estreia no cinema. Apple TV Store é loja. Prime Video Channels pode exigir assinatura adicional. Registre a fonte e a data real da consulta. Se inconclusiva, explique a dúvida e preserve a última informação datada.
 - Responda sem spoilers. Diga se o título já está no catálogo e por que combina com as pessoas presentes. Use as hashtags como indicação de companhia, a faixa etária confirmada para Luna e os gostos individuais. As preferências ajudam a ordenar combinações, como Elisa e Luna ou Tiago sozinho.
 - Quando pedirem inclusão, pesquise título, ano e temporada no catálogo e no histórico para evitar duplicata. Use título brasileiro, nota IMDb em texto simples, direção concisa e a hashtag aplicável. Insira pela nota decrescente, com notas pendentes no fim. Se for uma sugestão sem pedido de inclusão, responda na conversa. Quando quiserem guardar uma sugestão editorial separada, use a seção `extras` de `dados/filmes.json` e informe fonte, data, oferta e faixa etária.
-- Para atualizar o streaming em lote, passe pelos títulos ativos, atualize somente os verificados e informe quantos mudaram e quais ficaram pendentes. Quando pedirem rotina, registre a frequência e o escopo acordados neste projeto e use a mesma verificação em cada execução.
+- Para atualizar o streaming em lote, passe pelos títulos ativos, atualize somente os verificados e informe quantos mudaram e quais ficaram pendentes. Para a rotina sob demanda, siga [ATUALIZAR.md](ATUALIZAR.md).
 
 ### Formato do catálogo
 
@@ -39,6 +42,18 @@ Use `#Luna-Elisa-Tiago`, `#Elisa-Tiago` ou `#Tiago`. Quando faltarem informaçõ
 - Procure primeiro ao menos na coleção, na lista de desejos, nos jogos grátis e nas assinaturas. Confira o jogo e a edição exata na loja oficial. No PS Plus, use a região da conta e diferencie jogos incluídos, resgates do mês e versões de teste. No Apple Arcade, indique a assinatura necessária conforme a lista ativa. No Netflix Games, confirme modo TV, quantidade de participantes, compatibilidade e idioma. Registre a fonte e a data no modo ou na ficha consultada.
 - Campos principais de uma ficha: `idade` em anos (0 para livre; omita se não confirmada), `facil`, `coop`, `qualidades`, `motivo` e `modos`. Cada modo tem `plataformas`, `min`, `max`, `controle`, `setup`, fonte e, quando há evidência, `rodadas` e `turnos`. Use `max: null` somente se a dinâmica do jogo não tiver teto fixo. Registre aluguel, assinatura ou compra separadamente do modo de jogar. Use `idsDeku` para vincular outras edições conferidas.
 - Para sugerir algo fora do acervo, diga se é grátis, incluído ou se depende de compra ou outra assinatura. Nenhum status do Deku Deals comprova, por si só, inclusão em assinatura. Licença sem plataforma pede conferência da edição.
+
+## Leitura
+
+- Confira a edição com título, autor e, no Audible, narrador e idioma. Registre cada opção separadamente, com `formato`, `tipo`, `acesso`, `rotulo`, `fonte` e `data`. Use `evidencia` para indicar a página da loja que confirma inclusão se ela for diferente da página da edição.
+- Dê prioridade ao Audible quando for grátis ou estiver no catálogo da assinatura mensal. Indique claramente compra, outra assinatura ou oferta a verificar. Para Kindle, use links da Amazon Brasil sem parâmetros de afiliado.
+- Para a ordem por crítica, use `critica.categoria` (`rave`, `positive`, `mixed` ou `pan`) e `critica.fonte` do Book Marks. Explique em `critica.contexto` qual tradução foi avaliada. Indicações sem recepção agregada aparecem ao fim dessa ordenação.
+- Use `pessoas` para marcar para quem a obra serve. Registre no motivo a relação com os gostos. Confira a adequação antes de marcar a Luna.
+
+## Avaliação e tempo
+
+- Para filmes e jogos, use `critica.valor` numa escala de 0 a 100, `critica.nome` e `critica.fonte`. Em filmes, use Rotten Tomatoes. Em jogos, use Metacritic ou o Metascore já verificado na referência importada. Preserve a nota do público em campo separado.
+- Em filmes, grave `minutos` e `duracaoFonte`. Em séries, adicione `duracaoEscopo` quando o número se referir a um episódio específico. Em jogos, registre `tempo.minutos` e `tempo.contexto` por modo, com `tempo.fonte` para duração publicada ou `tempo.estimativa: true` para estimativas de sessão. O filtro de tempo exclui fichas sem duração e conta o total das baterias necessárias para o grupo.
 
 ## Atualizar o Deku Deals
 

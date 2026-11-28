@@ -1,0 +1,323 @@
+[
+  {
+    "id": "memorias-postumas",
+    "titulo": "Memórias póstumas de Brás Cubas",
+    "autor": "Machado de Assis",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 10,
+    "motivo": "Para Tiago e Elisa, o narrador que interrompe a própria história faz da ironia parte da forma do romance.",
+    "critica": {
+      "categoria": "rave",
+      "fonte": "https://bookmarks.reviews/reviews/posthumous-memoirs-of-bras-cubas/",
+      "contexto": "Recepção da tradução em inglês de Margaret Jull Costa e Robin Patterson, agregada pelo Book Marks."
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CHWZYTGH",
+        "data": "2026-11-27",
+        "idioma": "Português",
+        "minutos": 521,
+        "narracao": "Leo Raoni, Thiago Ubaldo, Priscila Scholz e Zeza Mota",
+        "evidencia": "https://www.audible.com.br/author/Machado-de-Assis/B005EGGGVW"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0C4Z5X686",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "o-alienista",
+    "titulo": "O Alienista",
+    "autor": "Machado de Assis",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 9,
+    "motivo": "A sátira tem a ironia que os dois gostam em Machado e dá assunto para conversar sobre autoridade e loucura.",
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0D7DSFRGR",
+        "data": "2026-11-27",
+        "idioma": "Português",
+        "minutos": 129,
+        "narracao": "Ícaro Silva",
+        "evidencia": "https://www.audible.com.br/author/Machado-de-Assis/B005EGGGVW"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0BW6P7NDD",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "ideias-de-canario",
+    "titulo": "Ideias de Canário e o Dicionário",
+    "autor": "Machado de Assis",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 8,
+    "motivo": "Dois contos curtos para compartilhar em um trajeto, com a graça de Machado mudando o ponto de vista.",
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0C3JKC4B2",
+        "data": "2026-11-27",
+        "idioma": "Português",
+        "minutos": 21,
+        "narracao": "Tiago Torres",
+        "evidencia": "https://www.audible.com.br/author/Machado-de-Assis/B005EGGGVW"
+      }
+    ]
+  },
+  {
+    "id": "a-metamorfose",
+    "titulo": "A metamorfose",
+    "autor": "Franz Kafka",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 8,
+    "motivo": "O absurdo narrado como rotina combina com o gosto do Tiago por histórias inquietantes e pouco convencionais.",
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CJW9W27Z",
+        "data": "2026-11-27",
+        "idioma": "Português",
+        "minutos": 140,
+        "narracao": "Fredy Állan",
+        "evidencia": "https://www.audible.com.br/author/Franz-Kafka/B002DPABLS"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B09TCZCCTZ",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "o-irmao-alemao",
+    "titulo": "O irmão alemão",
+    "autor": "Chico Buarque",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 8,
+    "motivo": "Uma busca familiar que mistura memória e invenção, para Tiago quando quiser um romance do Chico com profundidade emocional.",
+    "critica": {
+      "categoria": "positive",
+      "fonte": "https://bookmarks.reviews/reviews/my-german-brother/",
+      "contexto": "Recepção da tradução em inglês de Alison Entrekin, agregada pelo Book Marks."
+    },
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00P6SC4QE",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "cidade-muralhas-incertas",
+    "titulo": "A cidade e suas muralhas incertas",
+    "autor": "Haruki Murakami",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 7,
+    "motivo": "Bibliotecas, lembranças e fronteiras entre sonho e vigília para quem gosta do lado mais estranho de Murakami.",
+    "critica": {
+      "categoria": "mixed",
+      "fonte": "https://bookmarks.reviews/reviews/the-city-and-its-uncertain-walls/",
+      "contexto": "Recepção da tradução em inglês de Philip Gabriel, agregada pelo Book Marks."
+    },
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0GX2ZTCCH",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "o-pequeno-principe",
+    "titulo": "O Pequeno Príncipe",
+    "autor": "Antoine de Saint-Exupéry",
+    "pessoas": [
+      "tiago",
+      "elisa",
+      "luna"
+    ],
+    "curadoria": 9,
+    "motivo": "Aventura imaginativa para ouvir com a Luna. Os episódios da viagem rendem conversa em família sobre amizade.",
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CPT9Y7LB",
+        "data": "2026-11-27",
+        "idioma": "Português",
+        "minutos": 156,
+        "narracao": "Antonio Pitanga",
+        "evidencia": "https://www.audible.com.br/author/Antonie-de-Saint-Exup%C3%A9ry/B010MJ8OFQ"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0DMFQBTD7",
+        "data": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "id": "a-fe-e-o-fuzil",
+    "titulo": "A Fé e o Fuzil",
+    "autor": "Bruno Paes Manso e José Orenstein",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 6,
+    "motivo": "Investigação sonora de ritmo intenso e com vozes de várias épocas, uma opção para Elisa e Tiago ouvirem em episódios.",
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Série em áudio",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0H6R6VQF3",
+        "data": "2026-11-27",
+        "idioma": "Português",
+        "minutos": 332,
+        "narracao": "Bruno Paes Manso",
+        "evidencia": "https://www.audible.com.br/charts/best/pol%C3%ADtica-e-ci%C3%AAncias-sociais-audiolivros/41939382011"
+      }
+    ]
+  },
+  {
+    "id": "confidencial",
+    "titulo": "Confidencial",
+    "autor": "Natalia Viana e Jackeline Scarpelli",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 5,
+    "motivo": "Uma investigação contada em capítulos, com documentos e entrevistas para quem gosta de acompanhar como uma história é apurada.",
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Série em áudio",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0FRNJDNC6",
+        "data": "2026-11-27",
+        "idioma": "Português",
+        "minutos": 342,
+        "narracao": "Natalia Viana",
+        "evidencia": "https://www.audible.com.br/charts/best?durationLevel=threeToSixHour&exclusivity=audibleOriginal"
+      }
+    ]
+  },
+  {
+    "id": "a-vegetariana",
+    "titulo": "A vegetariana",
+    "autor": "Han Kang",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 7,
+    "motivo": "Uma indicação a partir do gosto do Tiago por Kafka. O estranhamento doméstico cresce conforme a história muda de ponto de vista.",
+    "critica": {
+      "categoria": "rave",
+      "fonte": "https://bookmarks.reviews/reviews/the-vegetarian/",
+      "contexto": "Recepção da tradução em inglês de Deborah Smith, agregada pelo Book Marks."
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/A-vegetariana-Premio-Nobel-de-Literatura-2024-Audiolivro/B0HCPFL9TK",
+        "data": "2026-11-27",
+        "idioma": "Português",
+        "minutos": 320,
+        "narracao": "Maria Manoella e Diego Machado",
+        "evidencia": "https://www.audible.com.br/author/Jae-Hyung-Woo/B0GZYXNZZL"
+      }
+    ]
+  },
+  {
+    "id": "o-magico-de-oz-conto",
+    "titulo": "O Mágico de Oz",
+    "autor": "On Line Editora",
+    "pessoas": [
+      "tiago",
+      "elisa",
+      "luna"
+    ],
+    "curadoria": 7,
+    "motivo": "Uma adaptação bem curta para ouvir com a Luna, com amigos que precisam agir juntos para completar uma aventura.",
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Conto adaptado",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/O-Magico-de-OZ-Audiolivro/B0DBWYH76H",
+        "data": "2026-11-27",
+        "idioma": "Português",
+        "minutos": 4,
+        "narracao": "Rafael João Leal Camargo",
+        "evidencia": "https://www.audible.com.br/series/Contos-Classicos-Colecao-Era-uma-vez-Classic-Tales-Once-upon-a-Time-Collection-Audiolivros/B0DC6Z1FHY"
+      }
+    ]
+  }
+]

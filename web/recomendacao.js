@@ -3,6 +3,17 @@ export const normalizar = (valor = '') => valor.normalize('NFD').replace(/\p{Dia
 const acessoJogo = { tenho: 5, incluido: 4, gratis: 4, edicao: 2, assinatura: 1, comprar: 0 };
 export const semCusto = (acesso) => ['tenho', 'incluido', 'gratis'].includes(acesso);
 
+const recepcaoLiteraria = { rave: 4, positive: 3, mixed: 2, pan: 1 };
+
+function valorCritica(ficha) {
+  return ficha.critica?.valor ?? recepcaoLiteraria[ficha.critica?.categoria] ?? -1;
+}
+
+function ordenarPorCritica(itens, ficha = (item) => item) {
+  return [...itens].sort((a, b) => valorCritica(ficha(b)) - valorCritica(ficha(a)));
+}
+
+
 function combinaFilme(filme, pessoas, familia, aceitarIdade) {
   const menor = familia.pessoas.find((pessoa) => pessoas.includes(pessoa.id) && pessoa.id === 'luna');
   if (menor) {
@@ -37,11 +48,12 @@ export function separarFilmes(dados, estado) {
   };
   const companhia = catalogo.filter((filme) => combinaFilme(filme, pessoas, dados.familia, estado.aceitarIdade))
     .sort((a, b) => pontuar(b) - pontuar(a));
+  const recomendados = estado.ordenacao === 'critica' ? ordenarPorCritica(companhia) : companhia;
   return {
-    recomendados: companhia,
+    recomendados,
     lista: estado.aba === 'vistos'
       ? dados.filmes.filter((filme) => filme.concluido && achou(filme)).sort((a, b) => b.concluido.localeCompare(a.concluido))
-      : estado.aba === 'todos' ? catalogo : companhia,
+      : estado.aba === 'todos' ? (estado.ordenacao === 'critica' ? ordenarPorCritica(catalogo) : catalogo) : recomendados,
   };
 }
 
@@ -58,6 +70,12 @@ function encaixe(modo, estado, plataforma) {
   if (limite >= estado.numero) return 'todos';
   if (!estado.todos && modo.rodadas && limite >= modo.min) return 'rodizio';
   return '';
+}
+
+export function minutosJogo(modo, numero, plataforma, grupo) {
+  if (!modo.tempo) return null;
+  const limite = capacidade(modo, plataforma);
+  return modo.tempo.minutos * (grupo === 'rodizio' ? Math.ceil(numero / limite) : 1);
 }
 
 export function separarJogos(dados, estado) {
@@ -85,9 +103,33 @@ export function separarJogos(dados, estado) {
     if (!modos.length) return [];
     const opcoes = modos.map((modo) => ({
       jogo, modo, modos, encaixe: jogo.lancado ? encaixe(modo, estado, plataformas[modo.plataforma]) : '',
-    }));
-    return [opcoes.sort(ordenar)[0]];
+    })).map((opcao) => ({
+      ...opcao,
+      minutos: minutosJogo(opcao.modo, estado.numero, plataformas[opcao.modo.plataforma], opcao.encaixe),
+    })).filter((opcao) => !estado.tempo || (opcao.minutos != null && opcao.minutos <= estado.tempo));
+    return opcoes.length ? [opcoes.sort(ordenar)[0]] : [];
   }).sort(ordenar);
-  const recomendados = fichas.filter((ficha) => ficha.encaixe);
-  return { recomendados, lista: estado.aba === 'acervo' ? fichas : recomendados };
+  const lista = estado.ordenacao === 'critica' ? ordenarPorCritica(fichas, (ficha) => ficha.jogo) : fichas;
+  const recomendados = lista.filter((ficha) => ficha.encaixe);
+  return { recomendados, lista: estado.aba === 'acervo' ? lista : recomendados };
+}
+
+
+export function separarLeitura(dados, estado) {
+  const grupo = dados.familia.pessoas.filter((pessoa) => estado.pessoas.has(pessoa.id));
+  const busca = normalizar(estado.busca.trim());
+  const autores = grupo.flatMap((pessoa) => pessoa.autores || []);
+  const lista = dados.leitura.flatMap((obra) => {
+    if (!normalizar(obra.titulo + ' ' + obra.autor).includes(busca)) return [];
+    const edicoes = obra.edicoes.filter((edicao) => (!estado.formato || edicao.formato === estado.formato)
+      && (!estado.gratis || edicao.formato !== 'audible' || semCusto(edicao.acesso)));
+    return edicoes.length ? [{ ...obra, edicoes }] : [];
+  });
+  const encaixa = (obra) => grupo.every(({ id }) => obra.pessoas.includes(id));
+  const pontuar = (obra) => 10 * autores.filter((autor) => autor === obra.autor).length
+    + 5 * obra.edicoes.some((edicao) => semCusto(edicao.acesso)) + (obra.curadoria || 0);
+  const curadoria = [...lista].sort((a, b) => pontuar(b) - pontuar(a));
+  const ordenados = estado.ordenacao === 'critica' ? ordenarPorCritica(curadoria) : curadoria;
+  const recomendados = ordenados.filter(encaixa);
+  return { recomendados, lista: estado.aba === 'todos' ? ordenados : recomendados };
 }

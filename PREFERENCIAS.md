@@ -4,6 +4,8 @@ Os perfis, idades de referência, assinaturas e controles estão em [dados/famil
 
 - Tiago gosta de jogos cooperativos criativos e filmes com profundidade emocional e narrativa incomum.
 - Elisa gosta de filmes de ação intensos com direção marcante e de jogos cooperativos com personagens cativantes.
+- Tiago e Elisa adoram Machado de Assis. Os autores favoritos de Tiago são Machado de Assis, Haruki Murakami, Franz Kafka e Chico Buarque.
+- Para escutar no Audible, dê prioridade a audiolivros e séries em áudio incluídos na assinatura mensal. Para ler, considere edições Kindle da Amazon Brasil.
 - Luna prefere jogos cooperativos. Use a faixa etária confirmada ao recomendar para ela.
 - Para escolher filmes, considere a combinação exata de pessoas. A lista familiar e as hashtags são ponto de partida para a curadoria.
 - Assinaturas informadas de vídeo: Apple TV, Prime Video, Netflix e HBO Max. Para jogos: Netflix e PlayStation Plus Premium. Na PlayStation Store do Brasil o plano equivalente disponível é chamado Deluxe. Apple Arcade é uma plataforma de interesse, com assinatura ativa ainda a confirmar.
