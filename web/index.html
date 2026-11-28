@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10101b">
+  <meta name="description" content="Escolha o que assistir ou jogar em família.">
+  <title>Family Fun</title>
+  <link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap header-content">
+      <a class="brand" href="#filmes"><img src="assets/marca.svg" alt="" width="34" height="34">Family <strong>Fun</strong></a>
+      <nav id="navegacao" class="navigation" aria-label="Seções">
+        <a href="#filmes" data-page="filmes" aria-current="page"><span data-icon="film"></span>Filmes e séries</a>
+        <a href="#jogos" data-page="jogos"><span data-icon="game"></span>Videogames</a>
+        <a href="#tabuleiro" data-page="tabuleiro"><span data-icon="dice"></span>Tabuleiro</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="hero-label" id="hero-label">Filmes e séries</p>
+        <h1 id="hero-title">O que vamos<br>assistir?</h1>
+        <p id="hero-copy">Escolha a companhia. A gente separa as opções para vocês.</p>
+      </div>
+    </section>
+    <div id="app"><p class="status" role="status">Carregando o catálogo…</p></div>
+    <noscript><p class="status">Ative o JavaScript para usar os filtros do Family Fun.</p></noscript>
+  </main>
+  <footer class="wrap site-footer">
+    <span class="footer-brand">Family Fun</span><span>Disponibilidade no Brasil</span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+# Guia do Family Fun
+
+O Family Fun ajuda a família a escolher filmes, séries e videogames. O site em português do Brasil é publicado no GitHub Pages. A seção de tabuleiro fica para uma versão futura.
+
+## Contexto e fontes
+
+Leia este guia e [PREFERENCIAS.md](PREFERENCIAS.md) antes de sugerir ou editar. Use [dados/familia.json](dados/familia.json) como fonte dos perfis, assinaturas e controles. Todas as decisões persistentes, fontes, alterações e dados versionáveis ficam nesta pasta. Claude e Gemini leem o mesmo guia por meio dos atalhos próprios do projeto. No Codex ou em outra ferramenta, abra esta pasta e peça para ler este guia. Consulte os arquivos a cada tarefa e registre alterações de contexto nos arquivos do projeto.
+
+- [CATALOGO.md](CATALOGO.md) é a fonte dos filmes e séries e do histórico. [dados/filmes.json](dados/filmes.json) guarda metadados editoriais e sugestões avulsas.
+- [dados/jogos.json](dados/jogos.json) guarda curadoria, modos, inclusões em assinaturas, faixa etária, acessibilidade e instruções de jogo.
+- [referencias/multiplayer-games](referencias/multiplayer-games) contém todos os arquivos versionados da revisão original `2b8d597`, com 173 fichas, fontes brutas, guias, pesquisa e o app de origem. Os dados para consulta rápida do Family Fun são compilados dessa base junto às fichas locais.
+- [dados/deku](dados/deku) guarda os snapshots atuais da coleção e dos desejos do Deku Deals, suas fontes e a data da consulta.
+- Lembretes é a origem do histórico importado em 25/11/2026. A lista de consulta e as mudanças futuras são feitas nesta pasta e publicadas pelo repositório.
+
+## Filmes e séries
+
+- Antes de recomendar, verifique as assinaturas da família e pesquise o título e o ano no Brasil. Prefira o catálogo oficial do serviço. Use JustWatch Brasil como apoio. Mostre opções grátis e incluídas primeiro. Diferencie canal adicional, aluguel, compra e estreia no cinema. Apple TV Store é loja. Prime Video Channels pode exigir assinatura adicional. Registre a fonte e a data real da consulta. Se inconclusiva, explique a dúvida e preserve a última informação datada.
+- Responda sem spoilers. Diga se o título já está no catálogo e por que combina com as pessoas presentes. Use as hashtags como indicação de companhia, a faixa etária confirmada para Luna e os gostos individuais. As preferências ajudam a ordenar combinações, como Elisa e Luna ou Tiago sozinho.
+- Quando pedirem inclusão, pesquise título, ano e temporada no catálogo e no histórico para evitar duplicata. Use título brasileiro, nota IMDb em texto simples, direção concisa e a hashtag aplicável. Insira pela nota decrescente, com notas pendentes no fim. Se for uma sugestão sem pedido de inclusão, responda na conversa. Quando quiserem guardar uma sugestão editorial separada, use a seção `extras` de `dados/filmes.json` e informe fonte, data, oferta e faixa etária.
+- Para atualizar o streaming em lote, passe pelos títulos ativos, atualize somente os verificados e informe quantos mudaram e quais ficaram pendentes. Quando pedirem rotina, registre a frequência e o escopo acordados neste projeto e use a mesma verificação em cada execução.
+
+### Formato do catálogo
+
+```markdown
+### Título brasileiro (ano)
+
+- Nome do serviço (incluído na assinatura)
+- IMDb — 7,5/10
+- Direção — Nome
+- #Elisa-Tiago
+- Catálogo — [Fonte](URL) · consulta em AAAA-MM-DD
+```
+
+Use `#Luna-Elisa-Tiago`, `#Elisa-Tiago` ou `#Tiago`. Quando faltarem informações sobre a companhia para uma adição, confirme com a família. Para a ficha editorial, use como chave o cabeçalho completo, incluindo ano e temporada quando houver.
+
+## Videogames
+
+- Verifique o número de jogadores no modo em que a família vai jogar. Priorize participação de todos, inclusive jogos em que cada pessoa usa seu celular. Em grupos maiores, ofereça revezamento e indique quando trocar quem está jogando. Quando ninguém estiver livre para cuidar do Leo, priorize turnos ou pausas concretas entre partidas ou fases. Considere os controles por aparelho, quem é iniciante e quem prefere cooperação. Distinga plateia de jogadores.
+- Procure primeiro ao menos na coleção, na lista de desejos, nos jogos grátis e nas assinaturas. Confira o jogo e a edição exata na loja oficial. No PS Plus, use a região da conta e diferencie jogos incluídos, resgates do mês e versões de teste. No Apple Arcade, indique a assinatura necessária conforme a lista ativa. No Netflix Games, confirme modo TV, quantidade de participantes, compatibilidade e idioma. Registre a fonte e a data no modo ou na ficha consultada.
+- Campos principais de uma ficha: `idade` em anos (0 para livre; omita se não confirmada), `facil`, `coop`, `qualidades`, `motivo` e `modos`. Cada modo tem `plataformas`, `min`, `max`, `controle`, `setup`, fonte e, quando há evidência, `rodadas` e `turnos`. Use `max: null` somente se a dinâmica do jogo não tiver teto fixo. Registre aluguel, assinatura ou compra separadamente do modo de jogar. Use `idsDeku` para vincular outras edições conferidas.
+- Para sugerir algo fora do acervo, diga se é grátis, incluído ou se depende de compra ou outra assinatura. Nenhum status do Deku Deals comprova, por si só, inclusão em assinatura. Licença sem plataforma pede conferência da edição.
+
+## Atualizar o Deku Deals
+
+- Para trazer mudanças da conta ao projeto, rode `python3 scripts/atualizar-deku.py`. O script consulta as duas listas compartilhadas, valida os retornos e atualiza os arquivos versionados. Rode o build e confira as alterações antes de publicar.
+- Se o pedido for alterar jogos na própria conta, use a sessão autenticada no Deku Deals para editar a coleção ou a lista de desejos conforme os títulos, edições e plataformas indicados. Confira a mudança na interface, importe as listas novamente e publique quando aplicável. Se o navegador autenticado estiver inacessível, indique o que ficou pendente. Os links compartilhados fornecem dados para leitura. Guarde somente dados das listas e mantenha credenciais na sessão autenticada.
+
+## Verificar e publicar
+
+Execute `python3 scripts/build.py` e confira as mudanças com `git diff`. Para abrir localmente, rode `python3 -m http.server 8000 --directory dist`. Teste no celular ou em largura equivalente, além dos filtros alterados. Salve as alterações em commits focados. O push para `main` publica o site pelo workflow do GitHub Pages. Confira se a execução concluiu e se https://bitnied.github.io/family-fun/ serve a versão esperada.

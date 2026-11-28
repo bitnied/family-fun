@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0e14">
+<title>Multiplayer Games — Coop &amp; Party</title>
+<meta name="description" content="Catálogo pessoal de jogos cooperativos (3-4 jogadores) e party games (5+) filtrado pelos meus devices.">
+<style>
+:root{
+  --bg:#0b0e14; --surface:#131924; --surface2:#1a2231; --surface3:#222c3d;
+  --border:#28344a; --border2:#36455f;
+  --text:#e8eef8; --muted:#93a1b8; --faint:#6b7b94;
+  --coop:#2dd4a7; --coop-d:#0f3f34;
+  --party:#f472b6; --party-d:#43172f;
+  --accent:#8b7cff; --warn:#fbbf24; --danger:#fb7185; --ok:#34d399;
+  --radius:14px; --radius-s:9px;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px -12px rgba(0,0,0,.6);
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,monospace;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",sans-serif;
+}
+:root[data-theme="light"]{
+  --bg:#f6f7fb; --surface:#ffffff; --surface2:#f0f2f7; --surface3:#e6eaf2;
+  --border:#dde2ec; --border2:#c6cede;
+  --text:#141a24; --muted:#5a6779; --faint:#8492a6;
+  --coop:#0f9b78; --coop-d:#d3f5ea; --party:#c2408a; --party-d:#fbe0ef;
+  --accent:#6350e8; --shadow:0 1px 2px rgba(20,26,36,.06),0 8px 24px -14px rgba(20,26,36,.25);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);
+  font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:none}
+.wrap{max-width:1360px;margin:0 auto;padding:0 16px}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.hbar{display:flex;align-items:center;gap:12px;padding:11px 0;min-height:58px}
+.brand{display:flex;align-items:baseline;gap:9px;font-weight:750;letter-spacing:-.02em;font-size:16px;white-space:nowrap}
+.brand .dot{width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,var(--coop),var(--party));flex:none;align-self:center}
+.brand small{font-weight:500;color:var(--faint);font-size:11.5px;font-variant-numeric:tabular-nums}
+.hspace{flex:1}
+.iconbtn{width:34px;height:34px;border-radius:9px;border:1px solid var(--border);display:grid;place-items:center;
+  background:var(--surface);transition:.15s;flex:none}
+.iconbtn:hover{border-color:var(--border2);background:var(--surface2)}
+.iconbtn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- mode tabs ---------- */
+.modes{display:flex;gap:6px;padding:0 0 11px;overflow-x:auto;scrollbar-width:none}
+.modes::-webkit-scrollbar{display:none}
+.mode{padding:7px 14px;border-radius:999px;border:1px solid var(--border);background:var(--surface);
+  font-size:13px;font-weight:600;white-space:nowrap;transition:.15s;display:flex;align-items:center;gap:7px}
+.mode:hover{border-color:var(--border2)}
+.mode .n{font-size:11px;font-variant-numeric:tabular-nums;color:var(--faint);font-weight:600}
+.mode[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.mode[aria-pressed="true"] .n{color:var(--bg);opacity:.55}
+.mode.coop[aria-pressed="true"]{background:var(--coop);border-color:var(--coop);color:#04211b}
+.mode.coop[aria-pressed="true"] .n{color:#04211b}
+.mode.party[aria-pressed="true"]{background:var(--party);border-color:var(--party);color:#2c0a1d}
+.mode.party[aria-pressed="true"] .n{color:#2c0a1d}
+
+/* ---------- search ---------- */
+.searchrow{display:flex;gap:8px;padding-bottom:12px}
+.search{flex:1;position:relative}
+.search input{width:100%;padding:10px 36px 10px 36px;border-radius:10px;border:1px solid var(--border);
+  background:var(--surface);color:var(--text);font-size:14.5px;outline:none;transition:.15s}
+.search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
+.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:15px;height:15px;
+  stroke:var(--faint);fill:none;stroke-width:2;pointer-events:none}
+.search .clr{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:24px;height:24px;
+  border-radius:6px;display:none;place-items:center;color:var(--faint)}
+.search.has .clr{display:grid}
+.fbtn{display:none}
+
+/* ---------- layout ---------- */
+.main{display:grid;grid-template-columns:246px 1fr;gap:24px;padding:20px 0 80px;align-items:start}
+aside{position:sticky;top:132px;max-height:calc(100vh - 150px);overflow-y:auto;
+  padding-right:6px;scrollbar-width:thin;scrollbar-color:var(--border) transparent}
+aside::-webkit-scrollbar{width:5px}
+aside::-webkit-scrollbar-thumb{background:var(--border);border-radius:9px}
+
+.fg{margin-bottom:20px}
+.fg h4{margin:0 0 8px;font-size:10.5px;text-transform:uppercase;letter-spacing:.09em;color:var(--faint);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{padding:5px 10px;border-radius:8px;border:1px solid var(--border);background:var(--surface);
+  font-size:12.5px;font-weight:550;transition:.13s;color:var(--muted);display:inline-flex;align-items:center;gap:5px}
+.chip:hover{border-color:var(--border2);color:var(--text)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip .c{font-size:10.5px;opacity:.65;font-variant-numeric:tabular-nums}
+.tog{display:flex;align-items:center;gap:9px;padding:7px 9px;border-radius:8px;width:100%;text-align:left;
+  font-size:13px;color:var(--muted);transition:.13s;border:1px solid transparent}
+.tog:hover{background:var(--surface);color:var(--text)}
+.tog .box{width:16px;height:16px;border-radius:5px;border:1.5px solid var(--border2);flex:none;
+  display:grid;place-items:center;transition:.13s}
+.tog .box svg{width:10px;height:10px;stroke:#fff;stroke-width:3.2;fill:none;opacity:0}
+.tog[aria-pressed="true"]{color:var(--text);font-weight:600}
+.tog[aria-pressed="true"] .box{background:var(--accent);border-color:var(--accent)}
+.tog[aria-pressed="true"] .box svg{opacity:1}
+.tog .c{margin-left:auto;font-size:11px;color:var(--faint);font-variant-numeric:tabular-nums}
+.reset{width:100%;padding:8px;border-radius:8px;border:1px solid var(--border);background:var(--surface);
+  font-size:12.5px;color:var(--muted);font-weight:600;transition:.13s}
+.reset:hover{border-color:var(--danger);color:var(--danger)}
+.legend{margin-top:8px;padding:8px 9px;border-radius:8px;background:var(--surface2);border:1px solid var(--border);
+  font-size:10.5px;line-height:1.6;color:var(--faint)}
+.legend b{color:var(--muted)}
+.legend b.tc{color:var(--coop)}
+.legend b.tc.dash{color:var(--faint);border:1px dashed var(--border2);padding:0 3px;border-radius:3px}
+.legend b.tp{color:var(--party)}
+
+/* ---------- results ---------- */
+.rhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.rcount{font-size:13px;color:var(--muted)}
+.rcount b{color:var(--text);font-variant-numeric:tabular-nums}
+.sort{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--faint)}
+.sort select{padding:6px 24px 6px 9px;border-radius:8px;border:1px solid var(--border);background:var(--surface);
+  color:var(--text);font-size:12.5px;outline:none;cursor:pointer;appearance:none;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 10 10'><path d='M2 4l3 3 3-3' stroke='%2393a1b8' stroke-width='1.6' fill='none' stroke-linecap='round'/></svg>");
+  background-repeat:no-repeat;background-position:right 8px center}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  overflow:hidden;transition:.16s;display:flex;flex-direction:column;position:relative}
+.card:hover{border-color:var(--border2);box-shadow:var(--shadow);transform:translateY(-1px)}
+.card.coop{border-left:3px solid var(--coop)}
+.card.party{border-left:3px solid var(--party)}
+.card.both{border-left:3px solid transparent;border-image:linear-gradient(180deg,var(--coop),var(--party)) 1;
+  border-left-width:3px;border-image-slice:1}
+.ctop{padding:13px 14px 0;display:flex;gap:9px;align-items:flex-start}
+.ctitle{font-size:15px;font-weight:700;letter-spacing:-.015em;line-height:1.3;flex:1;min-width:0}
+.cbadges{display:flex;gap:4px;flex:none;flex-wrap:wrap;justify-content:flex-end;max-width:96px}
+.bdg{font-size:9.5px;font-weight:750;padding:3px 6px;border-radius:5px;letter-spacing:.04em;
+  text-transform:uppercase;white-space:nowrap;line-height:1.2}
+.bdg.own{background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
+.bdg.wish{background:color-mix(in srgb,var(--accent) 20%,transparent);color:var(--accent)}
+.bdg.soon{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn)}
+.bdg.trio{background:color-mix(in srgb,var(--coop) 18%,transparent);color:var(--coop)}
+.bdg.trio.unv{background:transparent;color:var(--faint);border:1px dashed var(--border2)}
+.bdg.ver{background:color-mix(in srgb,var(--ok) 15%,transparent);color:var(--ok)}
+.bdg.big{background:color-mix(in srgb,var(--party) 20%,transparent);color:var(--party)}
+
+.cmeta{padding:7px 14px 0;display:flex;flex-wrap:wrap;gap:5px}
+.mc{padding:6px 14px 0;display:flex;align-items:center;gap:6px}
+.mcb{font-size:11.5px;font-weight:800;padding:2px 7px;border-radius:6px;font-variant-numeric:tabular-nums;line-height:1.4}
+.mcb.g{background:color-mix(in srgb,var(--ok) 20%,transparent);color:var(--ok)}
+.mcb.y{background:color-mix(in srgb,var(--warn) 20%,transparent);color:var(--warn)}
+.mcb.r{background:color-mix(in srgb,var(--danger) 18%,transparent);color:var(--danger)}
+.mclbl{font-size:10px;color:var(--faint);font-weight:600}
+.tag{font-size:11px;padding:2.5px 7px;border-radius:6px;background:var(--surface2);color:var(--muted);
+  border:1px solid var(--border);white-space:nowrap}
+.tag.hi{background:var(--surface3);color:var(--text);font-weight:600}
+
+.cstats{padding:11px 14px 0;display:grid;grid-template-columns:1fr 1fr;gap:7px 12px}
+.st{display:flex;flex-direction:column;gap:1px;min-width:0}
+.st .k{font-size:9.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--faint);font-weight:700}
+.st .v{font-size:12.5px;font-weight:600;line-height:1.35;overflow-wrap:anywhere}
+.st .v.g{color:var(--ok)} .st .v.y{color:var(--warn)} .st .v.r{color:var(--danger)} .st .v.m{color:var(--muted);font-weight:500}
+
+.plats{padding:11px 14px 0;display:flex;flex-wrap:wrap;gap:4px}
+.plat{font-size:10px;font-weight:700;padding:3px 7px;border-radius:6px;border:1px solid var(--border2);
+  color:var(--muted);letter-spacing:.02em}
+.plat.on{background:var(--surface3);color:var(--text);border-color:var(--border2)}
+
+.deal{margin:11px 14px 0;padding:8px 10px;border-radius:var(--radius-s);
+  background:linear-gradient(135deg,color-mix(in srgb,var(--warn) 14%,transparent),color-mix(in srgb,var(--danger) 10%,transparent));
+  border:1px solid color-mix(in srgb,var(--warn) 30%,transparent);display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.deal .pct{font-size:14px;font-weight:800;color:var(--warn);font-variant-numeric:tabular-nums}
+.deal .px{font-size:13px;font-weight:700}
+.deal .old{font-size:11.5px;color:var(--faint);text-decoration:line-through}
+.deal .end{font-size:10.5px;color:var(--muted);margin-left:auto}
+.deal .lw{font-size:9.5px;font-weight:800;color:var(--danger);text-transform:uppercase;letter-spacing:.05em}
+
+.cbody{padding:0 14px}
+.setup{margin-top:11px;padding:10px 11px;border-radius:var(--radius-s);background:var(--surface2);
+  border:1px solid var(--border);font-size:12.5px;line-height:1.55;color:var(--muted)}
+.setup b{color:var(--text);display:block;font-size:9.5px;text-transform:uppercase;letter-spacing:.07em;margin-bottom:4px;font-weight:750}
+.notes{margin-top:9px;font-size:12px;line-height:1.55;color:var(--faint)}
+.notes.vf{padding:7px 9px;border-radius:7px;border:1px solid var(--border)}
+.notes.vf.y{color:var(--ok);background:color-mix(in srgb,var(--ok) 8%,transparent);border-color:color-mix(in srgb,var(--ok) 25%,transparent)}
+.notes.vf.y b{color:var(--ok)}
+.notes.vf.n b{color:var(--muted)}
+.links{margin-top:11px;display:flex;flex-wrap:wrap;gap:6px}
+.lnk{font-size:11px;font-weight:650;padding:4px 9px;border-radius:7px;border:1px solid var(--border);
+  color:var(--muted);text-decoration:none;transition:.13s}
+.lnk:hover{border-color:var(--accent);color:var(--accent)}
+.lnk.sr{color:var(--faint);border-style:dashed}
+.lnk.sr:hover{color:var(--accent);border-style:solid}
+.cfoot{margin-top:auto;padding:11px 14px 12px}
+.more{width:100%;padding:7px;border-radius:8px;border:1px solid var(--border);background:transparent;
+  font-size:11.5px;font-weight:650;color:var(--faint);transition:.13s;display:flex;align-items:center;justify-content:center;gap:5px}
+.more:hover{border-color:var(--border2);color:var(--text);background:var(--surface2)}
+.more svg{width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:2.4;transition:.18s}
+.card.open .more svg{transform:rotate(180deg)}
+.detail{display:none}
+.card.open .detail{display:block}
+
+.empty{padding:64px 20px;text-align:center;color:var(--faint);border:1px dashed var(--border);border-radius:var(--radius)}
+.empty h3{margin:0 0 6px;color:var(--text);font-size:16px}
+
+/* ---------- sections ---------- */
+.sec{margin-bottom:26px}
+.sech{display:flex;align-items:center;gap:9px;margin-bottom:12px}
+.sech h2{margin:0;font-size:15px;font-weight:750;letter-spacing:-.015em}
+.sech .n{font-size:11px;padding:2px 7px;border-radius:6px;background:var(--surface2);color:var(--muted);
+  font-weight:700;font-variant-numeric:tabular-nums;border:1px solid var(--border)}
+.sech .desc{font-size:12px;color:var(--faint);margin-left:auto;text-align:right}
+
+/* timeline */
+.tl{border-left:2px solid var(--border);margin-left:7px;padding-left:16px;display:flex;flex-direction:column;gap:10px}
+.tli{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-s);padding:10px 12px}
+.tli::before{content:"";position:absolute;left:-22px;top:15px;width:9px;height:9px;border-radius:50%;
+  background:var(--warn);border:2px solid var(--bg)}
+.tli .d{font-size:10.5px;font-weight:750;color:var(--warn);text-transform:uppercase;letter-spacing:.05em;font-variant-numeric:tabular-nums}
+.tli .t{font-size:14px;font-weight:700;margin:2px 0 4px}
+.tli .s{font-size:12px;color:var(--faint);line-height:1.5}
+
+footer{border-top:1px solid var(--border);padding:24px 0 40px;color:var(--faint);font-size:12px;line-height:1.7}
+footer a{color:var(--muted)}
+footer code{font-family:var(--mono);font-size:11px;background:var(--surface2);padding:1.5px 5px;border-radius:4px}
+
+/* ---------- mobile ---------- */
+@media (max-width:900px){
+  .main{grid-template-columns:1fr;gap:0;padding-top:14px}
+  aside{position:fixed;inset:0;top:auto;bottom:0;max-height:82vh;z-index:60;background:var(--surface);
+    border-top:1px solid var(--border2);border-radius:20px 20px 0 0;padding:16px 18px 28px;
+    box-shadow:0 -12px 40px rgba(0,0,0,.5);transform:translateY(102%);transition:transform .26s cubic-bezier(.32,.72,0,1);
+    overflow-y:auto}
+  aside.open{transform:translateY(0)}
+  aside::before{content:"";display:block;width:38px;height:4px;border-radius:9px;background:var(--border2);margin:-4px auto 16px}
+  .fbtn{display:flex;align-items:center;gap:6px;padding:10px 13px;border-radius:10px;border:1px solid var(--border);
+    background:var(--surface);font-size:13.5px;font-weight:650;white-space:nowrap;position:relative}
+  .fbtn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+  .fbtn .badge{position:absolute;top:-5px;right:-5px;min-width:17px;height:17px;border-radius:9px;background:var(--accent);
+    color:#fff;font-size:10px;font-weight:800;display:none;place-items:center;padding:0 4px}
+  .fbtn.act .badge{display:grid}
+  .scrim{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:55;opacity:0;pointer-events:none;transition:.22s}
+  .scrim.open{opacity:1;pointer-events:auto}
+  .grid{grid-template-columns:1fr;gap:10px}
+  .sech .desc{display:none}
+  .wrap{padding:0 13px}
+  .cbadges{max-width:80px}
+  .fgclose{display:block;width:100%;margin-top:8px;padding:12px;border-radius:10px;background:var(--accent);
+    color:#fff;font-weight:700;font-size:14px;border:none}
+}
+@media (min-width:901px){.scrim,.fgclose{display:none}}
+@media (max-width:480px){
+  .cstats{grid-template-columns:1fr}
+  .brand small{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <div class="hbar">
+    <div class="brand"><span class="dot"></span>Multiplayer Games <small id="hstat"></small></div>
+    <div class="hspace"></div>
+    <button class="iconbtn" id="theme" title="Alternar tema" aria-label="Alternar tema">
+      <svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+  <div class="modes" id="modes"></div>
+  <div class="searchrow">
+    <div class="search" id="searchwrap">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Buscar jogo, gênero, plataforma…" autocomplete="off" spellcheck="false">
+      <button class="clr" id="clrq" aria-label="Limpar">
+        <svg viewBox="0 0 24 24" width="13" height="13" stroke="currentColor" fill="none" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <button class="fbtn" id="fbtn"><svg viewBox="0 0 24 24"><path d="M3 5h18M6 12h12M10 19h4"/></svg>Filtros<span class="badge" id="fcount">0</span></button>
+  </div>
+ </div>
+</header>
+
+<div class="scrim" id="scrim"></div>
+
+<div class="wrap">
+ <div class="main">
+  <aside id="side"></aside>
+  <div>
+    <div class="rhead">
+      <div class="rcount" id="rcount"></div>
+      <div class="sort">
+        Ordenar
+        <select id="sort">
+          <option value="rel">Relevância</option>
+          <option value="az">A → Z</option>
+          <option value="players">Mais jogadores</option>
+          <option value="date">Lançamento (novos)</option>
+          <option value="soon">Próximos lançamentos</option>
+          <option value="disc">Maior desconto</option>
+        </select>
+      </div>
+    </div>
+    <div id="out"></div>
+  </div>
+ </div>
+
+ <footer>
+   <p><b>Meu setup:</b> Steam Deck · PS5 · Switch 1 · Switch 2 · MacBook Air M4 (24 GB) · MacBook Pro 2019 15" (16 GB) · 3 iPhones · iPad mini.<br>
+   <b>Foco 1:</b> coop para 3 jogadores em devices diferentes (precisa de crossplay). <b>Foco 2:</b> party game para 5+ pessoas na mesma sala (prioridade Switch).</p>
+   <p>Dados em <code>data/games.json</code> · gerado em <span id="gen"></span> · fontes: Deku Deals
+   (<a href="https://www.dekudeals.com/wishlist/pnv6wktrp4" target="_blank" rel="noopener">wishlist</a> ·
+   <a href="https://www.dekudeals.com/collection/pnv6wktrp4" target="_blank" rel="noopener">coleção</a>),
+   Steam, eShop, PS Store, Co-Optimus, ProtonDB.</p>
+   <p>Sempre confirme número de jogadores e crossplay na loja antes de comprar — políticas mudam.</p>
+ </footer>
+</div>
+
+<script>
+const DATA = __DATA__;
+const G = DATA.games;
+
+/* ---------------- dictionaries ---------------- */
+const PLAT={steamdeck:"Steam Deck",ps5:"PS5",switch1:"Switch 1",switch2:"Switch 2",mac:"Mac",ios:"iPhone/iPad"};
+const PLAT_ORDER=["steamdeck","ps5","switch2","switch1","mac","ios"];
+const CROSS={full:["Crossplay total","g"],partial:["Crossplay parcial","y"],none:["Sem crossplay","r"],unknown:["Crossplay a confirmar","m"]};
+const STORY={full:["Campanha inteira","g"],partial:["Parcial","y"],none:["Não","m"],unknown:["A confirmar","m"]};
+const WCLS={"leve":"g","média":"y","media":"y","pesada":"r","não roda":"r","nao roda":"r","n/a":"m"};
+const DECK={verified:["Verificado","g"],playable:["Jogável","y"],unsupported:["Não suportado","r"],untested:["Não testado","m"],"n/a":["—","m"]};
+
+/* ---------------- state ---------------- */
+const DEF={mode:"all",q:"",plats:[],cross:[],story:[],vibes:[],
+  trio:false,big5:false,phone:false,localco:false,storyco:false,ver:false,
+  own:false,wish:false,promo:false,rel:false,unrel:false,deckok:false,macok:false,mac19ok:false,sort:"rel"};
+let S={...DEF};
+
+/* ---------------- helpers ---------------- */
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+
+function dateLabel(g){
+  const d=g.releaseDate||"TBA";
+  if(/^\d{4}-\d{2}-\d{2}$/.test(d)){const[y,m,dd]=d.split("-");return `${dd}/${m}/${y}`}
+  if(/^\d{4}-\d{2}$/.test(d)){const[y,m]=d.split("-");return `${m}/${y}`}
+  return d;
+}
+function dateKey(g){
+  const d=g.releaseDate||"";
+  if(/^\d{4}-\d{2}-\d{2}$/.test(d))return d;
+  if(/^\d{4}-\d{2}$/.test(d))return d+"-15";
+  const m=d.match(/(\d{4})/); if(m){
+    const q=d.match(/Q([1-4])/i);
+    return q? `${m[1]}-${String(q[1]*3).padStart(2,"0")}-15` : `${m[1]}-12-31`;
+  }
+  return "9999-99-99";
+}
+function playersLabel(g){
+  if(g.phoneController&&g.localMax<=1&&g.playersMax>=5)return `até ${g.playersMax} (celular)`;
+  if(g.playersMax<=1)return "1";
+  return `${g.playersMin||1}–${g.playersMax}`;
+}
+function localLabel(g){
+  if(g.phoneController&&g.localMax<=1)return "via celular";
+  if(!g.localMax)return "só online";
+  return `${g.localMax} no sofá`;
+}
+
+/* ---------------- vibe universe ---------------- */
+const VIBES={};
+G.forEach(g=>(g.vibe||[]).forEach(v=>{const k=v.trim();if(k)VIBES[k]=(VIBES[k]||0)+1}));
+const TOPVIBES=Object.entries(VIBES).filter(([,n])=>n>=3).sort((a,b)=>b[1]-a[1]).slice(0,12).map(x=>x[0]);
+
+/* ---------------- filtering ---------------- */
+function matchMode(g){
+  if(S.mode==="all")return true;
+  if(S.mode==="coop")return g.focus==="coop"||g.focus==="both";
+  if(S.mode==="party")return g.focus==="party"||g.focus==="both";
+  if(S.mode==="trio")return g.trioReady||g.trioMaybe;
+  if(S.mode==="big")return g.localBig;
+  if(S.mode==="promo")return !!g.deal;
+  if(S.mode==="radar")return !g.released;
+  return true;
+}
+function matchOne(g){
+  if(!matchMode(g))return false;
+  if(S.q){
+    const h=norm([g.title,(g.genre||[]).join(" "),(g.vibe||[]).join(" "),(g.platforms||[]).map(p=>PLAT[p]).join(" "),g.notes,g.setupRecipe].join(" "));
+    if(!norm(S.q).split(/\s+/).filter(Boolean).every(t=>h.includes(t)))return false;
+  }
+  if(S.plats.length&&!S.plats.some(p=>(g.platforms||[]).includes(p)))return false;
+  if(S.cross.length&&!S.cross.includes(g.crossplay))return false;
+  if(S.story.length&&!S.story.includes(g.storyCoop))return false;
+  if(S.vibes.length&&!S.vibes.some(v=>(g.vibe||[]).includes(v)))return false;
+  if(S.trio&&!g.trioReady)return false;
+  if(S.maybe&&!(g.trioReady||g.trioMaybe))return false;
+  if(S.big5&&!g.localBig)return false;
+  if(S.phone&&!g.phoneController)return false;
+  if(S.localco&&!g.localMax)return false;
+  if(S.storyco&&g.storyCoop!=="full")return false;
+  if(S.ver&&!g.verified)return false;
+  if(S.own&&!g.owned)return false;
+  if(S.wish&&!g.wishlist)return false;
+  if(S.promo&&!g.deal)return false;
+  if(S.rel&&!g.released)return false;
+  if(S.unrel&&g.released)return false;
+  if(S.deckok&&!(g.platforms||[]).includes("steamdeck"))return false;
+  if(S.deckok&&["pesada","n/a"].includes(g.weightDeck))return false;
+  if(S.macok&&!["leve","média","media"].includes(g.weightMacAir))return false;
+  if(S.mac19ok&&!["leve","média","media"].includes(g.weightMac2019))return false;
+  return true;
+}
+function relScore(g){
+  let s=0;
+  if(g.trioReady)s+=40; else if(g.trioMaybe)s+=18;
+  if(g.trioConfidence==="alta")s+=12;
+  if(g.verified)s+=18;
+  if(g.localBig)s+=30;
+  if(g.storyCoop==="full")s+=10;
+  if(g.owned)s+=14; if(g.deal)s+=8+Math.min(12,(g.deal.discount||0)/8);
+  if(g.wishlist)s+=6;
+  if(!g.released)s-=6;
+  if(g.crossplay==="full")s+=8; else if(g.crossplay==="unknown")s-=4;
+  if((g.coopSweetSpot||0)===3)s+=6;
+  return s;
+}
+function sortList(a){
+  const F={
+    rel:(x,y)=>relScore(y)-relScore(x)||x.title.localeCompare(y.title,"pt"),
+    az:(x,y)=>x.title.localeCompare(y.title,"pt"),
+    players:(x,y)=>(Math.max(y.playersMax,y.localMax))-(Math.max(x.playersMax,x.localMax))||x.title.localeCompare(y.title,"pt"),
+    date:(x,y)=>dateKey(y).localeCompare(dateKey(x)),
+    soon:(x,y)=>(x.released-y.released)||dateKey(x).localeCompare(dateKey(y)),
+    disc:(x,y)=>((y.deal?.discount)||0)-((x.deal?.discount)||0)||x.title.localeCompare(y.title,"pt"),
+  };
+  return a.slice().sort(F[S.sort]||F.rel);
+}
+
+/* ---------------- render: card ---------------- */
+function card(g){
+  const badges=[];
+  if(g.trioReady)badges.push(`<span class="bdg trio${g.verified?"":" unv"}" title="${g.verified?`Crossplay total verificado — cobre ${g.deviceGroupsCovered.length} dos seus tipos de aparelho`:`Crossplay listado como total cobrindo ${g.deviceGroupsCovered.length} tipos de aparelho, mas NÃO confirmado em fonte primária. Confira na loja antes de comprar.`}">TRIO${g.verified?"":" ?"}</span>`);
+  else if(g.trioMaybe)badges.push(`<span class="bdg trio unv" title="Está nas três plataformas, mas o crossplay é parcial ou não confirmado — pode não conectar Steam Deck com PS5 e Switch. Leia o detalhe do crossplay.">TALVEZ</span>`);
+  if(g.localBig)badges.push(`<span class="bdg big" title="5 ou mais jogadores na mesma sala">5+</span>`);
+  if(g.owned)badges.push(`<span class="bdg own">TENHO</span>`);
+  else if(g.wishlist)badges.push(`<span class="bdg wish">WISH</span>`);
+  if(!g.released)badges.push(`<span class="bdg soon">EM BREVE</span>`);
+
+  const tags=[...(g.genre||[]).slice(0,3).map(x=>`<span class="tag">${esc(x)}</span>`),
+              ...(g.vibe||[]).slice(0,2).map(x=>`<span class="tag hi">${esc(x)}</span>`)].join("");
+
+  const mc=g.metacritic||{};
+  const mcCls=(v,max)=>{const p=v/max;return p>=.75?"g":p>=.5?"y":"r"};
+  const mcRow=(mc.criticScore!=null||mc.userScore!=null)?`<div class="mc">
+     ${mc.criticScore!=null?`<span class="mcb ${mcCls(mc.criticScore,100)}" title="Metacritic — nota da crítica${mc.criticCount?` (${mc.criticCount} análises)`:""}">${mc.criticScore}</span>`:""}
+     ${mc.userScore!=null?`<span class="mcb u ${mcCls(mc.userScore,10)}" title="Metacritic — nota do público${mc.userCount?` (${mc.userCount} votos)`:""}">${Number(mc.userScore).toFixed(1)}</span>`:""}
+     <span class="mclbl">Metacritic${mc.criticScore!=null&&mc.userScore!=null?" · crítica / público":mc.criticScore!=null?" · crítica":" · público"}</span>
+   </div>`:"";
+
+  const [cl,cc]=CROSS[g.crossplay]||CROSS.unknown;
+  const [sl,sc]=STORY[g.storyCoop]||STORY.unknown;
+  const [dl,dc]=DECK[g.steamDeck]||DECK.untested;
+
+  const plats=PLAT_ORDER.filter(p=>(g.platforms||[]).includes(p))
+    .map(p=>`<span class="plat on">${PLAT[p]}</span>`).join("")||`<span class="plat">plataformas a confirmar</span>`;
+
+  const deal=g.deal?`<div class="deal">
+     <span class="pct">-${g.deal.discount}%</span>
+     <span class="px">US$ ${g.deal.price.toFixed(2)}</span>
+     <span class="old">US$ ${g.deal.msrp.toFixed(2)}</span>
+     ${g.deal.lowestEver?`<span class="lw">menor preço</span>`:""}
+     ${g.deal.saleEnds?`<span class="end">até ${dateLabel({releaseDate:g.deal.saleEnds})}</span>`:""}
+   </div>`:"";
+
+  const LBL={steam:"Steam",eshop:"eShop",psn:"PS Store",official:"Site",youtube:"Vídeo"};
+  const have=g.links||{};
+  const parts=Object.entries(have).filter(([,v])=>v&&/^https?:/.test(v))
+    .map(([k,v])=>`<a class="lnk" href="${esc(v)}" target="_blank" rel="noopener">${LBL[k]||k} ↗</a>`);
+  // fallback: link de BUSCA na loja da plataforma quando não há URL direta
+  const qt=encodeURIComponent(g.title);
+  if(!have.steam&&(g.platforms||[]).includes("steamdeck"))
+    parts.push(`<a class="lnk sr" href="https://store.steampowered.com/search/?term=${qt}" target="_blank" rel="noopener">Buscar na Steam ↗</a>`);
+  if(!have.eshop&&(g.platforms||[]).some(p=>p==="switch1"||p==="switch2"))
+    parts.push(`<a class="lnk sr" href="https://www.nintendo.com/us/search/?q=${qt}&p=1&cat=gme" target="_blank" rel="noopener">Buscar na eShop ↗</a>`);
+  if(!have.psn&&(g.platforms||[]).includes("ps5"))
+    parts.push(`<a class="lnk sr" href="https://store.playstation.com/en-us/search/${qt}" target="_blank" rel="noopener">Buscar na PS Store ↗</a>`);
+  if(!have.youtube)
+    parts.push(`<a class="lnk sr" href="https://www.youtube.com/results?search_query=${qt}+gameplay+co-op" target="_blank" rel="noopener">Ver gameplay ↗</a>`);
+  if(mc.url)
+    parts.push(`<a class="lnk" href="${esc(mc.url)}" target="_blank" rel="noopener">Metacritic ↗</a>`);
+  else
+    parts.push(`<a class="lnk sr" href="https://www.metacritic.com/search/${qt}/" target="_blank" rel="noopener">Buscar no Metacritic ↗</a>`);
+  parts.push(`<a class="lnk sr" href="https://www.dekudeals.com/search?q=${qt}" target="_blank" rel="noopener">Deku Deals ↗</a>`);
+  const links=parts.join("");
+
+  const macv = g.weightMacAir==="n/a"&&g.weightMac2019==="n/a" ? "—"
+    : `2019 ${g.weightMac2019}${g.weightMacAir&&g.weightMacAir!=="n/a"?` · Air M4 ${g.weightMacAir}`:""}`;
+
+  return `<article class="card ${g.focus}" data-id="${esc(g.id)}">
+   <div class="ctop">
+     <h3 class="ctitle">${esc(g.title)}</h3>
+     <div class="cbadges">${badges.join("")}</div>
+   </div>
+   ${tags?`<div class="cmeta">${tags}</div>`:""}
+   ${mcRow}
+   <div class="cstats">
+     <div class="st"><span class="k">Jogadores</span><span class="v">${playersLabel(g)}</span></div>
+     <div class="st"><span class="k">Mesma sala</span><span class="v ${g.localMax>=5?"g":g.localMax?"":"m"}">${localLabel(g)}</span></div>
+     <div class="st"><span class="k">Crossplay</span><span class="v ${cc}">${cl}</span></div>
+     <div class="st"><span class="k">Coop na história</span><span class="v ${sc}">${sl}</span></div>
+   </div>
+   <div class="plats">${plats}</div>
+   ${deal}
+   <div class="cbody">
+     <div class="detail">
+       ${g.setupRecipe?`<div class="setup"><b>Como fazer funcionar</b>${esc(g.setupRecipe)}</div>`:""}
+       ${g.crossplayDetail?`<div class="setup"><b>Detalhe do crossplay</b>${esc(g.crossplayDetail)}</div>`:""}
+       <div class="cstats" style="padding-left:0;padding-right:0">
+         <div class="st"><span class="k">Steam Deck</span><span class="v ${dc}">${dl}${g.weightDeck&&g.weightDeck!=="n/a"?` · ${g.weightDeck}`:""}</span></div>
+         <div class="st"><span class="k">Mac (gargalo: 2019)</span><span class="v ${WCLS[g.weightMac2019]||"m"}">${esc(macv)}</span></div>
+         <div class="st"><span class="k">Lançamento</span><span class="v ${g.released?"m":"y"}">${dateLabel(g)}</span></div>
+         <div class="st"><span class="k">Controles p/ máximo</span><span class="v m">${g.phoneController?"celulares":(g.controllersNeeded||g.localMax||"—")}</span></div>
+       </div>
+       <div class="notes vf ${g.verified?"y":"n"}">${g.verified
+          ? `✓ <b>Verificado</b> em fonte primária. ${esc(g.verifiedNote||"")}`
+          : `◇ <b>Não verificado.</b> Dados vindos de pesquisa automática — confirme número de jogadores e crossplay na loja antes de comprar.`}</div>
+       ${g.macNote?`<div class="notes"><b style="color:var(--muted)">Mac:</b> ${esc(g.macNote)}</div>`:""}
+       ${g.notes?`<div class="notes">${esc(g.notes)}</div>`:""}
+       ${links?`<div class="links">${links}</div>`:""}
+     </div>
+   </div>
+   <div class="cfoot">
+     <button class="more">Detalhes e setup <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+   </div>
+  </article>`;
+}
+
+/* ---------------- render: sidebar ---------------- */
+function cnt(fn){return G.filter(fn).length}
+function sidebar(){
+  const platChips=PLAT_ORDER.map(p=>`<button class="chip" data-arr="plats" data-v="${p}" aria-pressed="${S.plats.includes(p)}">${PLAT[p]}<span class="c">${cnt(g=>(g.platforms||[]).includes(p))}</span></button>`).join("");
+  const crossChips=["full","partial","none","unknown"].map(c=>`<button class="chip" data-arr="cross" data-v="${c}" aria-pressed="${S.cross.includes(c)}">${CROSS[c][0].replace("Crossplay ","")}<span class="c">${cnt(g=>g.crossplay===c)}</span></button>`).join("");
+  const storyChips=["full","partial","none"].map(c=>`<button class="chip" data-arr="story" data-v="${c}" aria-pressed="${S.story.includes(c)}">${STORY[c][0]}<span class="c">${cnt(g=>g.storyCoop===c)}</span></button>`).join("");
+  const vibeChips=TOPVIBES.map(v=>`<button class="chip" data-arr="vibes" data-v="${esc(v)}" aria-pressed="${S.vibes.includes(v)}">${esc(v)}<span class="c">${VIBES[v]}</span></button>`).join("");
+  const tog=(k,label,fn)=>`<button class="tog" data-b="${k}" aria-pressed="${S[k]}"><span class="box"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></span>${label}<span class="c">${cnt(fn)}</span></button>`;
+
+  document.getElementById("side").innerHTML=`
+   <div class="fg"><h4>Serve pro meu setup</h4>
+     ${tog("trio","3 amigos em aparelhos diferentes",g=>g.trioReady)}
+     ${tog("big5","5+ na mesma sala",g=>g.localBig)}
+     ${tog("phone","Celular como controle",g=>g.phoneController)}
+     ${tog("localco","Tem multiplayer local",g=>g.localMax>0)}
+     ${tog("storyco","Campanha inteira em coop",g=>g.storyCoop==="full")}
+     ${tog("ver","Só dados verificados",g=>g.verified)}
+     <div class="legend">
+       <b>✓ Verificado</b> = eu abri a loja/site oficial e confirmei crossplay e nº de jogadores.<br>
+       <b class="tc">TRIO</b> sólido = trio verificado · <b class="tc dash">TRIO ?</b> tracejado = indício forte, não conferido · <b class="tp">TALVEZ</b> = crossplay parcial/desconhecido, leia o detalhe.
+     </div>
+   </div>
+   <div class="fg"><h4>Plataforma</h4><div class="chips">${platChips}</div></div>
+   <div class="fg"><h4>Roda bem em</h4>
+     ${tog("deckok","Steam Deck sem sofrer",g=>(g.platforms||[]).includes("steamdeck")&&!["pesada","n/a"].includes(g.weightDeck))}
+     ${tog("mac19ok","Roda no MacBook Pro 2019 (o gargalo)",g=>["leve","média","media"].includes(g.weightMac2019))}
+     ${tog("macok","Roda no MacBook Air M4",g=>["leve","média","media"].includes(g.weightMacAir))}
+   </div>
+   <div class="fg"><h4>Crossplay</h4><div class="chips">${crossChips}</div></div>
+   <div class="fg"><h4>Coop na história</h4><div class="chips">${storyChips}</div></div>
+   <div class="fg"><h4>Situação</h4>
+     ${tog("own","Já tenho",g=>g.owned)}
+     ${tog("wish","Na wishlist",g=>g.wishlist)}
+     ${tog("promo","Em promoção",g=>!!g.deal)}
+     ${tog("rel","Já lançou",g=>g.released)}
+     ${tog("unrel","Ainda não lançou",g=>!g.released)}
+   </div>
+   ${vibeChips?`<div class="fg"><h4>Vibe</h4><div class="chips">${vibeChips}</div></div>`:""}
+   <div class="fg"><button class="reset" id="reset">Limpar todos os filtros</button></div>
+   <button class="fgclose" id="fgclose">Ver resultados</button>`;
+}
+
+/* ---------------- render: modes ---------------- */
+const MODES=[["all","Tudo",g=>true],["coop","🤝 Coop 3-4",g=>g.focus==="coop"||g.focus==="both"],
+ ["party","🎉 Party 5+",g=>g.focus==="party"||g.focus==="both"],
+ ["trio","🎯 Pronto pro trio",g=>g.trioReady||g.trioMaybe],["big","🛋️ 5+ no sofá",g=>g.localBig],
+ ["promo","🔥 Promoções",g=>!!g.deal],["radar","📅 Radar",g=>!g.released]];
+function modes(){
+  document.getElementById("modes").innerHTML=MODES.map(([k,l,f])=>
+    `<button class="mode ${k==="coop"?"coop":k==="party"?"party":""}" data-m="${k}" aria-pressed="${S.mode===k}">${l}<span class="n">${G.filter(f).length}</span></button>`).join("");
+}
+
+/* ---------------- render: main ---------------- */
+function render(){
+  const list=sortList(G.filter(matchOne));
+  const out=document.getElementById("out");
+
+  document.getElementById("rcount").innerHTML=`<b>${list.length}</b> ${list.length===1?"jogo":"jogos"}${activeCount()?` · <span style="color:var(--accent)">${activeCount()} filtro${activeCount()>1?"s":""}</span>`:""}`;
+  const fb=document.getElementById("fbtn");fb.classList.toggle("act",activeCount()>0);
+  document.getElementById("fcount").textContent=activeCount();
+
+  if(!list.length){
+    out.innerHTML=`<div class="empty"><h3>Nada encontrado</h3><p>Tente afrouxar os filtros ou buscar outro termo.</p></div>`;
+    return;
+  }
+
+  if(S.mode==="radar"&&S.sort==="rel"){
+    const s=list.slice().sort((a,b)=>dateKey(a).localeCompare(dateKey(b)));
+    out.innerHTML=`<div class="sec"><div class="tl">${s.map(g=>`
+      <div class="tli"><div class="d">${dateLabel(g)}</div><div class="t">${esc(g.title)}</div>
+      <div class="s">${esc(g.notes||g.setupRecipe||"").slice(0,190)}</div></div>`).join("")}</div></div>
+      <div class="sech" style="margin-top:24px"><h2>Fichas completas</h2><span class="n">${list.length}</span></div>
+      <div class="grid">${s.map(card).join("")}</div>`;
+    bindCards();return;
+  }
+
+  if(S.mode==="trio"&&S.sort==="rel"){
+    const ok=list.filter(g=>g.trioReady), mb=list.filter(g=>g.trioMaybe);
+    out.innerHTML=
+      (ok.length?`<div class="sec"><div class="sech"><h2>🎯 Crossplay total nas três plataformas</h2><span class="n">${ok.length}</span><span class="desc">3+ dos seus aparelhos (Deck, PS5, Switch, Mac ou iPhone/iPad) na mesma sessão</span></div><div class="grid">${ok.map(card).join("")}</div></div>`:"")+
+      (mb.length?`<div class="sec"><div class="sech"><h2>⚠️ Existe nas três, mas o crossplay é dúvida</h2><span class="n">${mb.length}</span><span class="desc">crossplay parcial ou não confirmado — leia o detalhe antes de comprar</span></div><div class="grid">${mb.map(card).join("")}</div></div>`:"");
+    bindCards();return;
+  }
+
+  if(S.mode==="promo"&&S.sort==="rel"){
+    const hot=list.filter(g=>g.deal.discount>=60||g.deal.lowestEver);
+    const rest=list.filter(g=>!hot.includes(g));
+    out.innerHTML=(hot.length?`<div class="sec"><div class="sech"><h2>🔥 Baixou muito</h2><span class="n">${hot.length}</span><span class="desc">60%+ de desconto ou menor preço histórico</span></div><div class="grid">${hot.map(card).join("")}</div></div>`:"")
+      +(rest.length?`<div class="sec"><div class="sech"><h2>Outras promoções</h2><span class="n">${rest.length}</span></div><div class="grid">${rest.map(card).join("")}</div></div>`:"");
+    bindCards();return;
+  }
+
+  if(S.mode==="all"&&S.sort==="rel"&&!activeCount()){
+    const trio=list.filter(g=>g.trioReady);
+    const big=list.filter(g=>g.localBig&&!trio.includes(g));
+    const rest=list.filter(g=>!trio.includes(g)&&!big.includes(g));
+    out.innerHTML=
+      `<div class="sec"><div class="sech"><h2>🎯 Funciona com o trio hoje</h2><span class="n">${trio.length}</span><span class="desc">crossplay cobrindo 3+ tipos de aparelho seus (Deck, PS5, Switch, Mac, iPhone/iPad) · <b style="color:var(--coop)">TRIO</b> = verificado, <b>TRIO ?</b> = confira na loja</span></div><div class="grid">${trio.map(card).join("")}</div></div>`+
+      `<div class="sec"><div class="sech"><h2>🛋️ 5 ou mais na mesma sala</h2><span class="n">${big.length}</span><span class="desc">prioridade Switch — o único com 5+ controles fáceis</span></div><div class="grid">${big.map(card).join("")}</div></div>`+
+      `<div class="sec"><div class="sech"><h2>Resto do catálogo</h2><span class="n">${rest.length}</span></div><div class="grid">${rest.map(card).join("")}</div></div>`;
+    bindCards();return;
+  }
+
+  out.innerHTML=`<div class="grid">${list.map(card).join("")}</div>`;
+  bindCards();
+}
+function bindCards(){
+  document.querySelectorAll(".more").forEach(b=>b.onclick=()=>b.closest(".card").classList.toggle("open"));
+}
+function activeCount(){
+  let n=0;
+  ["trio","big5","phone","localco","storyco","ver","own","wish","promo","rel","unrel","deckok","macok","mac19ok"].forEach(k=>{if(S[k])n++});
+  n+=S.plats.length+S.cross.length+S.story.length+S.vibes.length;
+  if(S.q)n++;
+  return n;
+}
+
+/* ---------------- url state ---------------- */
+function toHash(){
+  const p=new URLSearchParams();
+  if(S.mode!=="all")p.set("m",S.mode);
+  if(S.q)p.set("q",S.q);
+  if(S.sort!=="rel")p.set("s",S.sort);
+  ["plats","cross","story","vibes"].forEach(k=>{if(S[k].length)p.set(k,S[k].join(","))});
+  ["trio","big5","phone","localco","storyco","ver","own","wish","promo","rel","unrel","deckok","macok","mac19ok"].forEach(k=>{if(S[k])p.set(k,"1")});
+  const h=p.toString();
+  history.replaceState(null,"",h?"#"+h:location.pathname+location.search);
+}
+function fromHash(){
+  const p=new URLSearchParams(location.hash.slice(1));
+  S={...DEF};
+  if(p.get("m"))S.mode=p.get("m");
+  if(p.get("q"))S.q=p.get("q");
+  if(p.get("s"))S.sort=p.get("s");
+  ["plats","cross","story","vibes"].forEach(k=>{if(p.get(k))S[k]=p.get(k).split(",").filter(Boolean)});
+  ["trio","big5","phone","localco","storyco","ver","own","wish","promo","rel","unrel","deckok","macok","mac19ok"].forEach(k=>{if(p.get(k))S[k]=true});
+}
+
+/* ---------------- events ---------------- */
+function refresh(){const sc=document.getElementById("side").scrollTop;modes();sidebar();document.getElementById("side").scrollTop=sc;render();toHash();}
+document.addEventListener("click",e=>{
+  const m=e.target.closest(".mode");
+  if(m){S.mode=S.mode===m.dataset.m?"all":m.dataset.m;refresh();window.scrollTo({top:0,behavior:"smooth"});return}
+  const c=e.target.closest(".chip");
+  if(c){const a=c.dataset.arr,v=c.dataset.v;S[a]=S[a].includes(v)?S[a].filter(x=>x!==v):[...S[a],v];refresh();return}
+  const t=e.target.closest(".tog");
+  if(t){S[t.dataset.b]=!S[t.dataset.b];refresh();return}
+  if(e.target.closest("#reset")){const mm=S.mode;S={...DEF,mode:mm};document.getElementById("q").value="";
+    document.getElementById("searchwrap").classList.remove("has");refresh();return}
+});
+const side=document.getElementById("side"),scrim=document.getElementById("scrim");
+function openF(o){side.classList.toggle("open",o);scrim.classList.toggle("open",o);
+  document.body.style.overflow=o?"hidden":""}
+document.getElementById("fbtn").onclick=()=>openF(true);
+scrim.onclick=()=>openF(false);
+document.addEventListener("click",e=>{if(e.target.closest("#fgclose"))openF(false)});
+
+const qi=document.getElementById("q"),sw=document.getElementById("searchwrap");
+let tmr;qi.addEventListener("input",()=>{sw.classList.toggle("has",!!qi.value);
+  clearTimeout(tmr);tmr=setTimeout(()=>{S.q=qi.value.trim();render();toHash()},140)});
+document.getElementById("clrq").onclick=()=>{qi.value="";sw.classList.remove("has");S.q="";render();toHash();qi.focus()};
+document.getElementById("sort").onchange=e=>{S.sort=e.target.value;render();toHash()};
+
+const th=document.getElementById("theme");
+function applyTheme(t){document.documentElement.setAttribute("data-theme",t);
+  document.querySelector('meta[name=theme-color]').content=t==="light"?"#f6f7fb":"#0b0e14"}
+let cur = window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";
+try{const st=localStorage.getItem("mg-theme");if(st)cur=st}catch(e){}
+applyTheme(cur);
+th.onclick=()=>{cur=cur==="light"?"dark":"light";applyTheme(cur);try{localStorage.setItem("mg-theme",cur)}catch(e){}};
+
+window.addEventListener("hashchange",()=>{fromHash();qi.value=S.q;sw.classList.toggle("has",!!S.q);
+  document.getElementById("sort").value=S.sort;refresh()});
+
+/* ---------------- boot ---------------- */
+fromHash();
+qi.value=S.q;sw.classList.toggle("has",!!S.q);
+document.getElementById("sort").value=S.sort;
+document.getElementById("gen").textContent=DATA.generatedAt;
+document.getElementById("hstat").textContent=`${G.length} jogos · ${G.filter(g=>g.trioReady).length} pro trio · ${G.filter(g=>g.localBig).length} pra 5+ · ${G.filter(g=>g.verified).length} verificados`;
+refresh();
+</script>
+</body>
+</html>

@@ -1,0 +1,1740 @@
+[
+ {
+  "title": "Big Walk",
+  "focus": "coop",
+  "genre": [
+   "Adventure",
+   "Exploration",
+   "Party"
+  ],
+  "vibe": [
+   "Chill",
+   "Humor",
+   "Cozy"
+  ],
+  "playersMin": 2,
+  "playersMax": 12,
+  "coopPlayers": "2-12",
+  "coopSweetSpot": 3,
+  "storyCoop": "none",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": true,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay between Steam/PC, Mac App Store, PS5, and Nintendo Switch 2 — everyone joins the same walk via friend list or join code.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch2",
+   "mac"
+  ],
+  "steamDeck": "playable",
+  "weightDeck": "leve",
+  "weightMacM4": "leve",
+  "weightMacIntel": "média",
+  "macNote": "Native Mac App Store build exists alongside the Steam version; either works, just make sure everyone links up via the same friend/join code.",
+  "released": true,
+  "releaseDate": "2026-08-04",
+  "setupRecipe": "Steam Deck player buys on Steam, PS5 friend buys on PSN, Switch 2 friend buys on the Switch 2 eShop (no Switch 1 version exists). No single-player mode — someone hosts a walk and shares a join code or invites via platform friends list; all three connect that way regardless of platform. No publisher account needed beyond each platform's own online service (PS Plus not required for this specific game's crossplay in most regions, but check).",
+  "friendsPass": false,
+  "notes": "This is the user's reference favorite — chill, funny, low-stakes exploration co-op, no combat, no fail states. Best comparison point for everything else in this list.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/Big_Walk",
+   "eshop": "",
+   "psn": "",
+   "official": "https://bigwalk.game/",
+   "youtube": ""
+  }
+ },
+ {
+  "title": "Grounded",
+  "focus": "coop",
+  "genre": [
+   "Survival",
+   "Adventure",
+   "Crafting"
+  ],
+  "vibe": [
+   "Chill",
+   "Humor",
+   "Aventura"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 4,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online",
+   "local-couch"
+  ],
+  "onlineOnly": false,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay across Steam/PC, Xbox, PS4/PS5, and Nintendo Switch — everyone shrinks down and plays together in one backyard.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2"
+  ],
+  "steamDeck": "playable",
+  "weightDeck": "média",
+  "weightMacM4": "média",
+  "weightMacIntel": "não roda",
+  "macNote": "No native Mac build. Runs on Apple Silicon (Mac mini M4) via Whisky/CrossOver reasonably well; the 2019 Intel MacBook Pro will likely struggle or fail — better to skip Mac for this one and use the Deck/PS5/Switch trio.",
+  "released": true,
+  "releaseDate": "2022-09-27",
+  "setupRecipe": "Each of the 3 friends buys Grounded on their own platform (Steam for Deck, PSN for PS5, Switch eShop). A Microsoft account is required on ALL platforms — including PS5 and Switch — to enable crossplay linking; do this once in the game's account-linking menu before inviting. Full campaign is playable in 4-player drop-in/drop-out co-op the whole way through.",
+  "friendsPass": false,
+  "notes": "Great tonal match for Big Walk fans who also want light survival/crafting — funny, cartoonish, low-stress if played on the easier difficulty presets.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/962130/Grounded/",
+   "eshop": "https://www.nintendo.com/store/products/grounded-switch/",
+   "psn": "https://store.playstation.com/en-us/concept/10001797",
+   "official": "https://grounded.obsidian.net/",
+   "youtube": "https://www.youtube.com/watch?v=z8s_TeXsG9U"
+  }
+ },
+ {
+  "title": "No Man's Sky",
+  "focus": "coop",
+  "genre": [
+   "Exploration",
+   "Survival",
+   "Sci-Fi"
+  ],
+  "vibe": [
+   "Chill",
+   "Aventura",
+   "Cozy"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 3,
+  "storyCoop": "partial",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": false,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay across PC (Steam), PS4/PS5, Xbox, and Nintendo Switch — one shared galaxy, everyone can land on the same planet regardless of platform.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2"
+  ],
+  "steamDeck": "verified",
+  "weightDeck": "média",
+  "weightMacM4": "pesada",
+  "weightMacIntel": "não roda",
+  "macNote": "No current native Mac build (an old Feral port was discontinued). Playable on Apple Silicon via Whisky with mixed results; skip on the Intel MacBook Pro.",
+  "released": true,
+  "releaseDate": "2016-08-12",
+  "setupRecipe": "Everyone buys on their own store (Steam/PSN/eShop) — no publisher account needed beyond a free Hello Games online profile created in-game. Host invites the other two into a private online session from the multiplayer menu; up to 4 players can group up to explore, build, and fight together, though story missions are technically soloable and co-op is more 'shared world' than tightly scripted. Switch version has a smaller draw distance and no built-in voice chat, so plan to use Discord.",
+  "friendsPass": false,
+  "notes": "Very close to Big Walk's chill-exploration DNA but with survival/building layered on. Great pick if the group liked Big Walk's 'wander and see what happens' energy.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/275850/No_Mans_Sky/",
+   "eshop": "https://www.nintendo.com/store/products/no-mans-sky-switch/",
+   "psn": "https://store.playstation.com/en-us/concept/10000229",
+   "official": "https://www.nomanssky.com/",
+   "youtube": "https://www.youtube.com/watch?v=3RfsPHnKvxo"
+  }
+ },
+ {
+  "title": "Borderlands 4",
+  "focus": "coop",
+  "genre": [
+   "Looter-Shooter",
+   "Action",
+   "RPG"
+  ],
+  "vibe": [
+   "Caótico",
+   "Humor",
+   "Ação"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 4,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online",
+   "local-couch"
+  ],
+  "onlineOnly": false,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay confirmed across Steam, Epic, PS5, Xbox Series X|S, and Nintendo Switch 2.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch2"
+  ],
+  "steamDeck": "playable",
+  "weightDeck": "pesada",
+  "weightMacM4": "não roda",
+  "weightMacIntel": "não roda",
+  "macNote": "No Mac build and no realistic way to run this modern AAA UE5 title well via Whisky — plan for Deck/PS5/Switch 2 only, skip the Macs.",
+  "released": true,
+  "releaseDate": "2025-09-12",
+  "setupRecipe": "Buy on each platform's own store; full campaign co-op for up to 4. Split-screen exists on PS5/Xbox but the group would use online co-op since everyone is on a different device — host creates a game and invites via cross-platform friend codes shown in-game.",
+  "friendsPass": false,
+  "notes": "Whole campaign is co-op the entire way — good pick if the group wants a long-haul shared adventure rather than a short session game like Big Walk.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/397540/Borderlands_4/",
+   "eshop": "",
+   "psn": "https://store.playstation.com/en-us/concept/10012836",
+   "official": "https://borderlands.2k.com/",
+   "youtube": "https://www.youtube.com/watch?v=aTv-6bIcVaM"
+  }
+ },
+ {
+  "title": "Hela: of Mice & Magic",
+  "focus": "coop",
+  "genre": [
+   "Adventure",
+   "Cozy",
+   "Puzzle"
+  ],
+  "vibe": [
+   "Cozy",
+   "Chill",
+   "Fofo"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 3,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online",
+   "local-couch"
+  ],
+  "onlineOnly": false,
+  "crossplay": "unknown",
+  "crossplayDetail": "Confirmed for Steam, Epic, PS5, Xbox Series X|S, and Switch 2, but the developer has not explicitly confirmed cross-platform play yet as of this writing — verify closer to launch.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch2"
+  ],
+  "steamDeck": "n/a",
+  "weightDeck": "leve",
+  "weightMacM4": "n/a",
+  "weightMacIntel": "n/a",
+  "macNote": "No Mac version announced; unknown if it will appear on Steam for Mac at launch.",
+  "released": false,
+  "releaseDate": "2026 TBA",
+  "setupRecipe": "Not yet released — pre-registration/wishlisting only as of Aug 2026. Watch for the crossplay confirmation before buying across 3 different platforms; if it lands like most modern co-op indies, expect friend-code based online co-op for up to 4.",
+  "friendsPass": false,
+  "notes": "This is the single closest upcoming match to Big Walk's vibe: cozy mice foraging/exploring/potion-brewing with no combat, 'Most Wholesome' award at Gamescom 2025. Worth watching closely.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/3161310/Hela_of_Mice__Magic/",
+   "eshop": "",
+   "psn": "",
+   "official": "https://www.helagame.com/",
+   "youtube": "https://news.xbox.com/en-us/2025/12/02/hela-a-co-op-adventure-for-every-kind-of-player/"
+  }
+ },
+ {
+  "title": "Overcooked! All You Can Eat",
+  "focus": "coop",
+  "genre": [
+   "Party",
+   "Cooking",
+   "Puzzle"
+  ],
+  "vibe": [
+   "Caótico",
+   "Humor"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 3,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online",
+   "local-couch"
+  ],
+  "onlineOnly": false,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay across Steam/PC, PS4/PS5, Xbox, and Nintendo Switch — but ONLY within this bundled edition, not the standalone Overcooked 1 or 2.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2"
+  ],
+  "steamDeck": "verified",
+  "weightDeck": "leve",
+  "weightMacM4": "média",
+  "weightMacIntel": "média",
+  "macNote": "No native Mac build; runs light via Whisky/CrossOver given how undemanding the game is.",
+  "released": true,
+  "releaseDate": "2020-11-13",
+  "setupRecipe": "IMPORTANT: everyone must buy the 'All You Can Eat' bundle specifically (not base Overcooked 1 or 2) — those don't crossplay with each other. Each friend buys on their own storefront, generates a Friend Code from the in-game settings, and shares it to connect. Full campaign playable start to finish in co-op.",
+  "friendsPass": false,
+  "notes": "Classic chaotic kitchen co-op — great contrast session to Big Walk's chill pace when the group wants something frantic instead.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/1243830/Overcooked_All_You_Can_Eat/",
+   "eshop": "https://www.nintendo.com/store/products/overcooked-all-you-can-eat-switch/",
+   "psn": "https://store.playstation.com/en-us/product/UP0006-CUSA17330_00-AYCE0000000000EN",
+   "official": "https://www.teamovercooked.com/",
+   "youtube": "https://www.youtube.com/watch?v=BgxbdqEKG4Y"
+  }
+ },
+ {
+  "title": "PICO PARK 2",
+  "focus": "coop",
+  "genre": [
+   "Puzzle",
+   "Party"
+  ],
+  "vibe": [
+   "Chill",
+   "Caótico",
+   "Humor"
+  ],
+  "playersMin": 2,
+  "playersMax": 8,
+  "coopPlayers": "2-8",
+  "coopSweetSpot": 3,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online",
+   "local-couch"
+  ],
+  "onlineOnly": false,
+  "crossplay": "partial",
+  "crossplayDetail": "Full crossplay confirmed between Steam, Xbox, and Nintendo Switch — there is currently no PS5 version at all.",
+  "platforms": [
+   "steamdeck",
+   "switch1",
+   "switch2"
+  ],
+  "steamDeck": "untested",
+  "weightDeck": "leve",
+  "weightMacM4": "média",
+  "weightMacIntel": "média",
+  "macNote": "No native Mac build; extremely lightweight so Whisky/CrossOver handles it easily.",
+  "released": true,
+  "releaseDate": "2024-09-12",
+  "setupRecipe": "No PS5 version exists, so the PS5 friend cannot join natively — they'd need to buy a Steam or Switch copy instead (e.g., play via a spare account on PC through Steam Remote or borrow a Switch) to join the Deck+Switch2 pair. Everyone else just buys on their own store and joins via room code — crossplay is on by default.",
+  "friendsPass": false,
+  "notes": "Very close cousin to Big Walk in spirit: simple, silly, cooperative-puzzle chaos designed for exactly small groups. The missing PS5 version is the one real blocker for this specific trio.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/2644470/PICO_PARK_2/",
+   "eshop": "https://www.nintendo.com/store/products/pico-park-2-switch/",
+   "psn": "",
+   "official": "https://picoparkgame.com/en/pp2/",
+   "youtube": "https://www.youtube.com/watch?v=xkzu8bXTQVE"
+  }
+ },
+ {
+  "title": "We Were Here Together",
+  "focus": "coop",
+  "genre": [
+   "Puzzle",
+   "Adventure"
+  ],
+  "vibe": [
+   "Chill",
+   "Tenso"
+  ],
+  "playersMin": 2,
+  "playersMax": 4,
+  "coopPlayers": "2-4",
+  "coopSweetSpot": 4,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": true,
+  "crossplay": "full",
+  "crossplayDetail": "Steam, PS4/PS5, Xbox, and (as of the late-2025 Switch launch update) Nintendo Switch all now cross together.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2"
+  ],
+  "steamDeck": "playable",
+  "weightDeck": "leve",
+  "weightMacM4": "média",
+  "weightMacIntel": "média",
+  "macNote": "No native Mac build; light 2-team escape-room puzzler so Whisky/CrossOver runs it fine.",
+  "released": true,
+  "releaseDate": "2019-04-23",
+  "setupRecipe": "Everyone buys on their own store. This entry in the series pairs up two teams of two using walkie-talkies to solve puzzles apart — with 3 players you'd run an uneven team (2+1) or just have the 3rd player hop between channels; works, but is designed around even pairs. Confirm the Switch crossplay patch is installed on all sides before grouping up.",
+  "friendsPass": false,
+  "notes": "Puzzle-communication co-op, different genre from Big Walk but same 'do this together over voice chat' energy. Best with 4 exactly (2 pairs) rather than 3.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/865360/We_Were_Here_Together/",
+   "eshop": "https://www.nintendo.com/store/products/we-were-here-together-switch/",
+   "psn": "https://store.playstation.com/en-us/product/UP6535-PPSA30125_00-0851244671382801",
+   "official": "https://totalmayhemgames.com/",
+   "youtube": "https://www.youtube.com/watch?v=cnFEwvw3hIA"
+  }
+ },
+ {
+  "title": "Fall Guys",
+  "focus": "coop",
+  "genre": [
+   "Party",
+   "Battle Royale"
+  ],
+  "vibe": [
+   "Caótico",
+   "Humor",
+   "Competitivo"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 4,
+  "storyCoop": "none",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": true,
+  "crossplay": "full",
+  "crossplayDetail": "Mandatory full crossplay across Steam/PC, PS4/PS5, Xbox, and Nintendo Switch via Epic account infrastructure.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2"
+  ],
+  "steamDeck": "playable",
+  "weightDeck": "média",
+  "weightMacM4": "não roda",
+  "weightMacIntel": "não roda",
+  "macNote": "No Mac build, and it uses Easy Anti-Cheat which generally will not run through Wine/CrossOver on Mac — skip Mac for this one.",
+  "released": true,
+  "releaseDate": "2020-08-04",
+  "setupRecipe": "Free-to-play everywhere. Everyone needs an Epic Games account (created free in-app) — that account is the actual identity that crossplay runs on, not the platform login. Squad up as a 'Show' of up to 4 before queueing so you land in the same match together.",
+  "friendsPass": true,
+  "notes": "Not really 'co-op' in the story sense — it's a competitive minigame party game, but squads of 3-4 friends play together against other squads, which is close to how groups actually use it. Free, zero cost of entry.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/1097150/Fall_Guys/",
+   "eshop": "https://www.nintendo.com/store/products/fall-guys-switch/",
+   "psn": "https://store.playstation.com/en-us/concept/10001673",
+   "official": "https://www.fallguys.com/",
+   "youtube": "https://www.youtube.com/watch?v=RxWkeUikpjM"
+  }
+ },
+ {
+  "title": "Among Us",
+  "focus": "coop",
+  "genre": [
+   "Social Deduction",
+   "Party"
+  ],
+  "vibe": [
+   "Caótico",
+   "Humor",
+   "Tenso"
+  ],
+  "playersMin": 4,
+  "playersMax": 15,
+  "coopPlayers": "4-15",
+  "coopSweetSpot": 6,
+  "storyCoop": "none",
+  "multiplayerModes": [
+   "online",
+   "local-couch"
+  ],
+  "onlineOnly": false,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay across PC (Steam/Epic), PS4/PS5, Xbox, Nintendo Switch, iOS, and Android.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2",
+   "mac",
+   "ios"
+  ],
+  "steamDeck": "verified",
+  "weightDeck": "leve",
+  "weightMacM4": "leve",
+  "weightMacIntel": "leve",
+  "macNote": "Native Mac build on Steam — no workaround needed.",
+  "released": true,
+  "releaseDate": "2018-11-16",
+  "setupRecipe": "Very cheap on every store; each friend buys/downloads on their own platform. Needs at least 4 players total to be fun, so the 3 friends would need to fill lobby slots with public randoms or bring in a 4th — not ideal as a pure 3-player game, but works great with the iPhones/iPad in the mix too for a 5-6 player night.",
+  "friendsPass": false,
+  "notes": "Cross-platform poster child. Only real caveat is it wants more than 3 players to shine.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/945360/Among_Us/",
+   "eshop": "https://www.nintendo.com/store/products/among-us-switch/",
+   "psn": "https://store.playstation.com/en-us/concept/10001568",
+   "official": "https://www.innersloth.com/games/among-us/",
+   "youtube": "https://www.youtube.com/watch?v=SbtJZFYD5oM"
+  }
+ },
+ {
+  "title": "Payday 3",
+  "focus": "coop",
+  "genre": [
+   "Heist",
+   "Shooter"
+  ],
+  "vibe": [
+   "Tenso",
+   "Caótico",
+   "Ação"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 4,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": true,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay across Steam, Epic, PS5, and Xbox Series X|S via a Starbreeze Nebula account — no Switch version.",
+  "platforms": [
+   "steamdeck",
+   "ps5"
+  ],
+  "steamDeck": "playable",
+  "weightDeck": "pesada",
+  "weightMacM4": "não roda",
+  "weightMacIntel": "não roda",
+  "macNote": "No Mac support; uses always-online DRM/anti-cheat that will not work through CrossOver — don't attempt on Mac.",
+  "released": true,
+  "releaseDate": "2023-09-21",
+  "setupRecipe": "Everyone needs a free Starbreeze Nebula account linked on their platform — this is what crossplay and cross-progression actually run through. No Switch, so this only covers the Deck+PS5 pair for this trio unless the third friend also has access to Steam or PS5.",
+  "friendsPass": false,
+  "notes": "No Switch support means this doesn't fully cover the user's 3-device spread unless the Switch friend borrows a PC/PS5 session.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/1272080/PAYDAY_3/",
+   "eshop": "",
+   "psn": "https://store.playstation.com/en-us/concept/10004686",
+   "official": "https://www.payday3.com/",
+   "youtube": "https://www.youtube.com/watch?v=8v0nyLZzz8Y"
+  }
+ },
+ {
+  "title": "Warhammer 40,000: Darktide",
+  "focus": "coop",
+  "genre": [
+   "Shooter",
+   "Horde"
+  ],
+  "vibe": [
+   "Tenso",
+   "Ação",
+   "Épico"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 4,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": true,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay across Steam/PC, PS5, and Xbox Series X|S (PS5 added Dec 2024) — no Switch version.",
+  "platforms": [
+   "steamdeck",
+   "ps5"
+  ],
+  "steamDeck": "playable",
+  "weightDeck": "pesada",
+  "weightMacM4": "não roda",
+  "weightMacIntel": "não roda",
+  "macNote": "No Mac build; heavy UE-based shooter, not worth attempting via Whisky.",
+  "released": true,
+  "releaseDate": "2022-11-30",
+  "setupRecipe": "Buy on Steam and PSN respectively. No account-linking hassle beyond normal platform online services (PS Plus needed on PS5 side). No Switch presence, so like Payday 3 this only fully covers 2 of the trio's 3 devices.",
+  "friendsPass": false,
+  "notes": "Grim, intense 4-player horde shooter — polar opposite tone from Big Walk, but excellent if the group wants an occasional harder co-op night.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/1361210/Warhammer_40000_Darktide/",
+   "eshop": "",
+   "psn": "https://store.playstation.com/en-us/concept/10005114",
+   "official": "https://www.darktide.com/",
+   "youtube": "https://www.youtube.com/watch?v=UtOaOtQ8VDs"
+  }
+ },
+ {
+  "title": "Warhammer 40,000: Space Marine 2 (Operations)",
+  "focus": "coop",
+  "genre": [
+   "Shooter",
+   "Action"
+  ],
+  "vibe": [
+   "Épico",
+   "Ação",
+   "Tenso"
+  ],
+  "playersMin": 1,
+  "playersMax": 3,
+  "coopPlayers": "1-3",
+  "coopSweetSpot": 3,
+  "storyCoop": "partial",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": false,
+  "crossplay": "full",
+  "crossplayDetail": "Crossplay confirmed for co-op Operations between Steam/Epic, PS5, and Xbox Series X — no Switch version; PvP crossplay is more limited than co-op.",
+  "platforms": [
+   "steamdeck",
+   "ps5"
+  ],
+  "steamDeck": "playable",
+  "weightDeck": "pesada",
+  "weightMacM4": "não roda",
+  "weightMacIntel": "não roda",
+  "macNote": "No Mac build; heavy AAA UE5 title, skip on Mac entirely.",
+  "released": true,
+  "releaseDate": "2024-09-09",
+  "setupRecipe": "Buy on Steam and PSN. The 3-player 'Operations' co-op mode (separate side-missions, not the single-player campaign) is exactly the game's 3-player sweet spot. No Switch version, so this covers Deck+PS5 well but leaves the Switch friend out.",
+  "friendsPass": false,
+  "notes": "Built for 3 players specifically — matches the user's normal group size better than most shooters on this list, just missing Switch.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/2183900/Warhammer_40000_Space_Marine_2/",
+   "eshop": "",
+   "psn": "https://store.playstation.com/en-us/concept/10008964",
+   "official": "https://www.spacemarine2.com/",
+   "youtube": "https://www.youtube.com/watch?v=lFJ6VYgS2fY"
+  }
+ },
+ {
+  "title": "Remnant 2",
+  "focus": "coop",
+  "genre": [
+   "Soulslike",
+   "Shooter",
+   "RPG"
+  ],
+  "vibe": [
+   "Tenso",
+   "Terror",
+   "Ação"
+  ],
+  "playersMin": 1,
+  "playersMax": 3,
+  "coopPlayers": "1-3",
+  "coopSweetSpot": 3,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": false,
+  "crossplay": "full",
+  "crossplayDetail": "Crossplay across Steam/Epic, PS5, and Xbox — console players quickplay-match only within their own platform, but direct invites cross freely between all three; no Switch version.",
+  "platforms": [
+   "steamdeck",
+   "ps5"
+  ],
+  "steamDeck": "playable",
+  "weightDeck": "pesada",
+  "weightMacM4": "não roda",
+  "weightMacIntel": "não roda",
+  "macNote": "No Mac build; a demanding Unreal Engine title, not viable via Whisky/CrossOver.",
+  "released": true,
+  "releaseDate": "2023-07-25",
+  "setupRecipe": "Buy on Steam and PSN, link an Epic Games account on each platform's character select screen to enable crossplay, then invite each other directly (quickplay matchmaking won't mix platforms automatically, but direct invites do). Full campaign playable in 3-player co-op — this is the series' actual designed player count.",
+  "friendsPass": false,
+  "notes": "Explicitly a 3-player game by design, which fits the user's normal group size perfectly — the only drawback for this trio is no Switch version.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/1282100/Remnant_II/",
+   "eshop": "",
+   "psn": "https://store.playstation.com/en-us/concept/10007127",
+   "official": "https://remnant2.com/",
+   "youtube": "https://www.youtube.com/watch?v=OjFxCyaZ_9M"
+  }
+ },
+ {
+  "title": "Monster Hunter Wilds",
+  "focus": "coop",
+  "genre": [
+   "Action",
+   "RPG"
+  ],
+  "vibe": [
+   "Épico",
+   "Ação"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 4,
+  "storyCoop": "partial",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": false,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay across Steam, PS5, and Xbox Series X|S — no Switch/Switch 2 version currently.",
+  "platforms": [
+   "steamdeck",
+   "ps5"
+  ],
+  "steamDeck": "unsupported",
+  "weightDeck": "pesada",
+  "weightMacM4": "não roda",
+  "weightMacIntel": "não roda",
+  "macNote": "No Mac build; this game struggles even on some gaming PCs, don't attempt on Mac or expect great performance on Deck.",
+  "released": true,
+  "releaseDate": "2025-02-28",
+  "setupRecipe": "Buy on Steam and PSN, link a Capcom ID on each platform for crossplay/cross-progression. Hunts support up to 4 players; PS Plus/no extra sub needed beyond that on console. No Switch presence, so this leaves the Switch friend out entirely for this title.",
+  "friendsPass": false,
+  "notes": "Performance on Steam Deck is poor even at lowest settings — expect a rough time if that's the setup being used for this one.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/2246340/Monster_Hunter_Wilds/",
+   "eshop": "",
+   "psn": "https://store.playstation.com/en-us/concept/10008413",
+   "official": "https://www.monsterhunter.com/wilds/",
+   "youtube": "https://www.youtube.com/watch?v=aQ6ZfF4Sq3s"
+  }
+ },
+ {
+  "title": "Helldivers 2",
+  "focus": "coop",
+  "genre": [
+   "Shooter",
+   "Action"
+  ],
+  "vibe": [
+   "Caótico",
+   "Humor",
+   "Ação"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 4,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": true,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay between Steam/PC and PS5 (and Xbox as of its 2025 port) — no Nintendo Switch version.",
+  "platforms": [
+   "steamdeck",
+   "ps5"
+  ],
+  "steamDeck": "playable",
+  "weightDeck": "média",
+  "weightMacM4": "não roda",
+  "weightMacIntel": "não roda",
+  "macNote": "No Mac build; uses server-side anti-cheat that isn't Mac-friendly — don't try via CrossOver.",
+  "released": true,
+  "releaseDate": "2024-02-08",
+  "setupRecipe": "Buy on Steam and PSN. Crossplay is on by default; generate an 8-digit friend code from the Social menu to add each other directly. Squads are 4 max — perfect for a trio with room for a guest. No Switch version, so covers only Deck+PS5 of the trio's 3 devices.",
+  "friendsPass": false,
+  "notes": "Extremely funny, chaotic co-op tone (propaganda-satire) that could appeal to Big Walk fans looking for something sillier-but-shooty. Missing Switch is the catch.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/553850/HELLDIVERS_2/",
+   "eshop": "",
+   "psn": "https://store.playstation.com/en-us/concept/10007200",
+   "official": "https://www.helldivers2.com/",
+   "youtube": "https://www.youtube.com/watch?v=iRow5rw2vNU"
+  }
+ },
+ {
+  "title": "Sea of Thieves",
+  "focus": "coop",
+  "genre": [
+   "Adventure",
+   "Pirates",
+   "Sandbox"
+  ],
+  "vibe": [
+   "Chill",
+   "Caótico",
+   "Aventura"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 4,
+  "storyCoop": "partial",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": true,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay across Steam/PC, Xbox, and PS5 (PS5 added April 2024) — no Switch version.",
+  "platforms": [
+   "steamdeck",
+   "ps5"
+  ],
+  "steamDeck": "verified",
+  "weightDeck": "média",
+  "weightMacM4": "não roda",
+  "weightMacIntel": "não roda",
+  "macNote": "No Mac build; requires a Microsoft/Xbox account for crossplay which complicates any Wine-based workaround, so just skip Mac.",
+  "released": true,
+  "releaseDate": "2018-03-20",
+  "setupRecipe": "Everyone needs a free Microsoft account linked on their platform (Steam version still requires this). Buy on Steam and PSN; a 4-person sloop/galleon crew is the standard setup — perfect size for the trio plus a guest. No Switch presence, so this only covers Deck+PS5.",
+  "friendsPass": false,
+  "notes": "Sandbox pirate exploration/adventure with a strong 'goof around together' energy, arguably the closest AAA cousin to Big Walk's spirit on this list (minus the combat-optional part — Sea of Thieves does have PvP risk).",
+  "links": {
+   "steam": "https://store.steampowered.com/app/1172620/Sea_of_Thieves/",
+   "eshop": "",
+   "psn": "https://store.playstation.com/en-us/concept/10003331",
+   "official": "https://www.seaofthieves.com/",
+   "youtube": "https://www.youtube.com/watch?v=Iij9m-fapdE"
+  }
+ },
+ {
+  "title": "Palworld",
+  "focus": "coop",
+  "genre": [
+   "Survival",
+   "Crafting",
+   "Adventure"
+  ],
+  "vibe": [
+   "Chill",
+   "Caótico",
+   "Humor"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-32",
+  "coopSweetSpot": 4,
+  "storyCoop": "partial",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": false,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay across Steam, Xbox/Game Pass, PS5, and Mac (since the March 2025 v0.5.0 update) — no Switch version as of Aug 2026.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "mac"
+  ],
+  "steamDeck": "playable",
+  "weightDeck": "média",
+  "weightMacM4": "média",
+  "weightMacIntel": "pesada",
+  "macNote": "Has a native Mac build as of the v0.5.0 crossplay update — no Whisky/CrossOver needed, though the 2019 Intel MacBook Pro will be the weak link performance-wise.",
+  "released": true,
+  "releaseDate": "2024-01-19",
+  "setupRecipe": "Everyone buys on their own store — no publisher account needed, join a dedicated server or a friend's co-op world directly. Note cross-progression (saves following you across platforms) is NOT supported, only cross-play in the same world — so pick one host platform's world as the 'real' save. No Switch version, so this covers Deck+PS5(+Mac) but not a Switch-only friend.",
+  "friendsPass": false,
+  "notes": "Pokémon-with-guns survival crafting; chill-ish exploration loop early on gets more combat-heavy later.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/1623730/Palworld/",
+   "eshop": "",
+   "psn": "https://store.playstation.com/en-us/concept/10009552",
+   "official": "https://www.pocketpair.jp/palworld",
+   "youtube": "https://www.youtube.com/watch?v=Sti_Whx0-hE"
+  }
+ },
+ {
+  "title": "Baldur's Gate 3",
+  "focus": "coop",
+  "genre": [
+   "RPG",
+   "Fantasy"
+  ],
+  "vibe": [
+   "Épico",
+   "Aventura",
+   "Humor"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 4,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online",
+   "local-couch"
+  ],
+  "onlineOnly": false,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay across Steam/PC, Mac, PS5, and Xbox — no Nintendo Switch version.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "mac"
+  ],
+  "steamDeck": "verified",
+  "weightDeck": "média",
+  "weightMacM4": "média",
+  "weightMacIntel": "pesada",
+  "macNote": "Native Mac build exists (works well on Apple Silicon). The 2019 Intel MacBook Pro is below Larian's comfortable spec — expect low settings/frame drops, especially in Act 3.",
+  "released": true,
+  "releaseDate": "2023-08-03",
+  "setupRecipe": "Buy on Steam, PSN, and/or Mac App Store/Steam-for-Mac. A free Larian account is required for crossplay and is set up in-game. Everyone in the session must have identical mods (or none) installed. Full 100+ hour campaign playable start to finish in 4-player co-op — no Switch version so a Switch-only friend can't join, but works great across Deck+PS5+Mac.",
+  "friendsPass": false,
+  "notes": "The heaviest single-session commitment on this list but consistently rated one of the best co-op RPGs ever made.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/1086940/Baldurs_Gate_3/",
+   "eshop": "",
+   "psn": "https://store.playstation.com/en-us/concept/10002212",
+   "official": "https://baldursgate3.game/",
+   "youtube": "https://www.youtube.com/watch?v=3pW7pMDUwZo"
+  }
+ },
+ {
+  "title": "The First Descendant",
+  "focus": "coop",
+  "genre": [
+   "Looter-Shooter",
+   "Action"
+  ],
+  "vibe": [
+   "Ação",
+   "Épico"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 4,
+  "storyCoop": "partial",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": true,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay across PC (Steam/Epic), PS4/PS5, and Xbox via a Nexon account — no Switch version.",
+  "platforms": [
+   "steamdeck",
+   "ps5"
+  ],
+  "steamDeck": "playable",
+  "weightDeck": "pesada",
+  "weightMacM4": "não roda",
+  "weightMacIntel": "não roda",
+  "macNote": "No Mac build; a heavy free-to-play UE5 looter, not worth attempting via Whisky.",
+  "released": true,
+  "releaseDate": "2024-07-02",
+  "setupRecipe": "Free-to-play on Steam and PSN — link a free Nexon account on each platform to unlock crossplay and cross-save. Squads of 4 for missions/bosses. No Switch version, covering only Deck+PS5 of the trio.",
+  "friendsPass": false,
+  "notes": "Free entry cost makes this a low-commitment tryout if the group wants a Destiny/Warframe-style loot loop.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/2074920/TFD_The_First_Descendant/",
+   "eshop": "",
+   "psn": "https://store.playstation.com/en-us/concept/10007546",
+   "official": "https://tfd.nexon.com/",
+   "youtube": "https://www.youtube.com/watch?v=Q2pOJ8vjMAg"
+  }
+ },
+ {
+  "title": "Apex Legends",
+  "focus": "coop",
+  "genre": [
+   "Battle Royale",
+   "Shooter"
+  ],
+  "vibe": [
+   "Competitivo",
+   "Ação",
+   "Tenso"
+  ],
+  "playersMin": 1,
+  "playersMax": 3,
+  "coopPlayers": "1-3",
+  "coopSweetSpot": 3,
+  "storyCoop": "none",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": true,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay across PC (Steam), PS4/PS5, Xbox, and Nintendo Switch.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2"
+  ],
+  "steamDeck": "unsupported",
+  "weightDeck": "pesada",
+  "weightMacM4": "não roda",
+  "weightMacIntel": "não roda",
+  "macNote": "EA discontinued the Mac client in October 2019 for anti-cheat reasons — no longer available on Mac at all, and won't run via Whisky/CrossOver due to kernel-level anti-cheat.",
+  "released": true,
+  "releaseDate": "2019-02-04",
+  "setupRecipe": "Free-to-play everywhere. Everyone needs an EA account, then just add cross-platform friends via in-game friend search (EA ID, not platform username) and squad up as a 3-person team — that's the game's exact default squad size. Steam Deck runs it but Respawn has never officially supported Linux/Proton for it (anti-cheat can be flaky); the Switch version is also noticeably lower fidelity/framerate than the others.",
+  "friendsPass": false,
+  "notes": "Squad size of 3 matches the user's normal group perfectly, and free-to-play means zero cost to try, but it's competitive PvP rather than pure co-op, and the Deck/Switch versions have real caveats.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/1172470/Apex_Legends/",
+   "eshop": "https://www.nintendo.com/store/products/apex-legends-switch/",
+   "psn": "https://store.playstation.com/en-us/concept/10001803",
+   "official": "https://www.ea.com/games/apex-legends",
+   "youtube": "https://www.youtube.com/watch?v=8yTuxsR_-vc"
+  }
+ },
+ {
+  "title": "Party Animals",
+  "focus": "coop",
+  "genre": [
+   "Party",
+   "Physics Brawler"
+  ],
+  "vibe": [
+   "Caótico",
+   "Humor"
+  ],
+  "playersMin": 1,
+  "playersMax": 8,
+  "coopPlayers": "1-8",
+  "coopSweetSpot": 4,
+  "storyCoop": "none",
+  "multiplayerModes": [
+   "online",
+   "local-couch"
+  ],
+  "onlineOnly": false,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay across PC, Xbox, and PS5 (PS5 added January 2025) — no Switch version.",
+  "platforms": [
+   "steamdeck",
+   "ps5"
+  ],
+  "steamDeck": "playable",
+  "weightDeck": "média",
+  "weightMacM4": "média",
+  "weightMacIntel": "pesada",
+  "macNote": "No native Mac build; runs reasonably via Whisky/CrossOver on Apple Silicon given the cartoonish low-poly art style, heavier on the Intel machine.",
+  "released": true,
+  "releaseDate": "2023-09-20",
+  "setupRecipe": "Buy on Steam and PSN, connect via an in-game Party Animals ID to add cross-platform friends. No cross-progression, only cross-play, so cosmetic unlocks stay per-platform. No Switch version, covering Deck+PS5(+Mac if desired) of the trio.",
+  "friendsPass": false,
+  "notes": "Gang Beasts-style physics brawler chaos — great for short, funny sessions similar in energy to a Big Walk hangout, just more competitive/violent-silly than cooperative-exploratory.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/1260320/Party_Animals/",
+   "eshop": "",
+   "psn": "https://store.playstation.com/en-us/concept/10009935",
+   "official": "https://www.partyanimalsgame.com/",
+   "youtube": "https://www.youtube.com/watch?v=Fj3XGqzJZ_Y"
+  }
+ },
+ {
+  "title": "Sackboy: A Big Adventure",
+  "focus": "coop",
+  "genre": [
+   "Platformer",
+   "Adventure"
+  ],
+  "vibe": [
+   "Chill",
+   "Cozy",
+   "Humor"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 3,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online",
+   "local-couch"
+  ],
+  "onlineOnly": false,
+  "crossplay": "partial",
+  "crossplayDetail": "Crossplay confirmed between PS4 and PS5; crossplay with the Steam/PC version is not explicitly confirmed by Sony/Sumo Digital — treat as PlayStation-only crossplay.",
+  "platforms": [
+   "steamdeck",
+   "ps5"
+  ],
+  "steamDeck": "playable",
+  "weightDeck": "leve",
+  "weightMacM4": "n/a",
+  "weightMacIntel": "n/a",
+  "macNote": "No Mac version exists.",
+  "released": true,
+  "releaseDate": "2020-11-12",
+  "setupRecipe": "PS5 friend buys on PSN; Deck friend buys the PC port on Steam. Because cross-platform play between Steam and PlayStation isn't clearly confirmed, verify in-game before assuming the Deck and PS5 players can actually join the same session — if not, this only really works for two PlayStation players.",
+  "friendsPass": false,
+  "notes": "Charming, family-friendly LittleBigPlanet-style platformer with genuinely fun full-campaign co-op — the crossplay uncertainty between PC and PS5 is the catch for this specific trio.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/2618730/Sackboy_A_Big_Adventure/",
+   "eshop": "",
+   "psn": "https://store.playstation.com/en-us/concept/10000229",
+   "official": "https://www.playstation.com/en-us/games/sackboy-a-big-adventure/",
+   "youtube": "https://www.youtube.com/watch?v=jQ2X0e4rL3Y"
+  }
+ },
+ {
+  "title": "Deep Rock Galactic",
+  "focus": "coop",
+  "genre": [
+   "Shooter",
+   "Mining",
+   "Sci-Fi"
+  ],
+  "vibe": [
+   "Chill",
+   "Caótico",
+   "Humor"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 4,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": true,
+  "crossplay": "none",
+  "crossplayDetail": "NO crossplay between platform families — Steam and Microsoft Store don't connect, and PlayStation is completely isolated from everyone else. No Switch version.",
+  "platforms": [
+   "steamdeck",
+   "ps5"
+  ],
+  "steamDeck": "verified",
+  "weightDeck": "leve",
+  "weightMacM4": "pesada",
+  "weightMacIntel": "não roda",
+  "macNote": "No native Mac build; playable via Whisky on Apple Silicon, not recommended on the Intel MacBook.",
+  "released": true,
+  "releaseDate": "2020-05-13",
+  "setupRecipe": "IMPORTANT — this does NOT work for the user's mixed-device group as-is: a Deck/Steam player and a PS5 player cannot play together at all, and there's no Switch version. Only useful if the group can get 3 people onto Steam (including via the Deck) — e.g. the PS5 friend buys a second copy on PC instead.",
+  "friendsPass": false,
+  "notes": "Beloved co-op mining shooter with great chill-but-tense dwarven banter, but genuinely a poor fit for THIS specific 3-device group due to zero crossplay. Included for completeness/honesty, not as a real recommendation as-is.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/548430/Deep_Rock_Galactic/",
+   "eshop": "",
+   "psn": "https://store.playstation.com/en-us/concept/10002948",
+   "official": "https://www.deeprockgalactic.com/",
+   "youtube": "https://www.youtube.com/watch?v=8CjDcSSf-fY"
+  }
+ },
+ {
+  "title": "PowerWash Simulator",
+  "focus": "coop",
+  "genre": [
+   "Simulation",
+   "Chill"
+  ],
+  "vibe": [
+   "Chill",
+   "Cozy"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 3,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": false,
+  "crossplay": "partial",
+  "crossplayDetail": "Crossplay only between Xbox and PC (any store) via room codes — PS5 and Switch are each isolated from everyone, including each other.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2"
+  ],
+  "steamDeck": "verified",
+  "weightDeck": "leve",
+  "weightMacM4": "média",
+  "weightMacIntel": "média",
+  "macNote": "No native Mac build; light enough to run fine via Whisky/CrossOver.",
+  "released": true,
+  "releaseDate": "2022-07-14",
+  "setupRecipe": "IMPORTANT for this trio: a Steam Deck player and a PS5 player CANNOT join each other, and neither can reach the Switch player — each platform besides PC/Xbox is fully isolated. This only works as intended if at least 2 of the 3 friends are on PC/Steam or Xbox; otherwise everyone would need to buy the same single platform's copy to play together.",
+  "friendsPass": false,
+  "notes": "Extremely chill, satisfying, funny-in-a-quiet-way power-washing sim — tonally close to Big Walk's low-stakes vibe, but the near-total lack of crossplay is a real dealbreaker for a Deck+PS5+Switch group as described. A sequel (PowerWash Simulator 2, 2025) has the identical crossplay limitation.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/1290000/PowerWash_Simulator/",
+   "eshop": "https://www.nintendo.com/store/products/powerwash-simulator-switch/",
+   "psn": "https://store.playstation.com/en-us/concept/10005329",
+   "official": "https://www.powerwashsim.com/",
+   "youtube": "https://www.youtube.com/watch?v=cchQF0dgy4g"
+  }
+ },
+ {
+  "title": "Core Keeper",
+  "focus": "coop",
+  "genre": [
+   "Survival",
+   "Sandbox",
+   "Mining"
+  ],
+  "vibe": [
+   "Chill",
+   "Cozy",
+   "Aventura"
+  ],
+  "playersMin": 1,
+  "playersMax": 8,
+  "coopPlayers": "1-8",
+  "coopSweetSpot": 4,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": true,
+  "crossplay": "none",
+  "crossplayDetail": "No crossplay between PC, PS5, and Switch — each platform family is isolated (PC storefronts like Steam/Epic/GOG do connect to each other).",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2"
+  ],
+  "steamDeck": "verified",
+  "weightDeck": "leve",
+  "weightMacM4": "média",
+  "weightMacIntel": "média",
+  "macNote": "No native Mac build; a light 2D pixel-art game so Whisky/CrossOver handles it easily.",
+  "released": true,
+  "releaseDate": "2024-08-27",
+  "setupRecipe": "Same caveat as PowerWash Simulator: Deck/Steam, PS5, and Switch players cannot join a shared world together at all. Only works if the group consolidates onto PC storefronts, or picks a different game for this specific trio.",
+  "friendsPass": false,
+  "notes": "Charming pixel-art Terraria-meets-Stardew mining/farming loop, but currently unusable as a crossplay pick for this exact device combination.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/1621690/Core_Keeper/",
+   "eshop": "https://www.nintendo.com/store/products/core-keeper-switch/",
+   "psn": "https://store.playstation.com/en-us/concept/10008378",
+   "official": "https://corekeepergame.com/",
+   "youtube": "https://www.youtube.com/watch?v=g9tDioyE_zk"
+  }
+ },
+ {
+  "title": "Don't Starve Together",
+  "focus": "coop",
+  "genre": [
+   "Survival",
+   "Crafting"
+  ],
+  "vibe": [
+   "Chill",
+   "Terror",
+   "Humor"
+  ],
+  "playersMin": 1,
+  "playersMax": 6,
+  "coopPlayers": "1-6",
+  "coopSweetSpot": 4,
+  "storyCoop": "none",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": true,
+  "crossplay": "none",
+  "crossplayDetail": "No crossplay at all between Steam, PS5, and Switch — each platform is fully isolated (even Steam and Microsoft Store PC versions don't connect).",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2",
+   "mac"
+  ],
+  "steamDeck": "verified",
+  "weightDeck": "leve",
+  "weightMacM4": "leve",
+  "weightMacIntel": "leve",
+  "macNote": "Native Mac build via Steam — no workaround needed.",
+  "released": true,
+  "releaseDate": "2016-04-21",
+  "setupRecipe": "Same core problem as Core Keeper/PowerWash: Deck, PS5, and Switch players can't share a server. Only realistic if 2+ friends consolidate onto Steam (Mac and Deck both work natively there) and treat the PS5/Switch versions as separate.",
+  "friendsPass": false,
+  "notes": "Gorgeous, funny, slightly spooky survival game — genuinely great co-op but blocked by zero cross-platform play for this specific 3-device setup.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/322330/Dont_Starve_Together/",
+   "eshop": "https://www.nintendo.com/store/products/dont-starve-together-switch/",
+   "psn": "https://store.playstation.com/en-us/concept/10001279",
+   "official": "https://www.klei.com/games/dont-starve-together",
+   "youtube": "https://www.youtube.com/watch?v=w6editSOFxg"
+  }
+ },
+ {
+  "title": "Terraria",
+  "focus": "coop",
+  "genre": [
+   "Sandbox",
+   "Survival",
+   "Adventure"
+  ],
+  "vibe": [
+   "Chill",
+   "Aventura",
+   "Cozy"
+  ],
+  "playersMin": 1,
+  "playersMax": 8,
+  "coopPlayers": "1-8",
+  "coopSweetSpot": 4,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": false,
+  "crossplay": "none",
+  "crossplayDetail": "No crossplay currently between PC, PS5, and Switch — each console family is siloed; a long-promised 1.4.5 update may finally add broader crossplay but has no release date yet.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2",
+   "mac"
+  ],
+  "steamDeck": "verified",
+  "weightDeck": "leve",
+  "weightMacM4": "leve",
+  "weightMacIntel": "leve",
+  "macNote": "Native Mac build via Steam.",
+  "released": true,
+  "releaseDate": "2011-05-16",
+  "setupRecipe": "Currently can't be played across Deck+PS5+Switch together — pick one platform if the group wants to actually play this together, most likely Steam since Deck and Mac both natively support it. Revisit if/when the 1.4.5 crossplay update ships.",
+  "friendsPass": false,
+  "notes": "One of the best sandbox co-op games ever made, but not usable across this specific hardware trio right now.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/105600/Terraria/",
+   "eshop": "https://www.nintendo.com/store/products/terraria-switch/",
+   "psn": "https://store.playstation.com/en-us/concept/10000075",
+   "official": "https://terraria.org/",
+   "youtube": "https://www.youtube.com/watch?v=w6i-cJHz5c4"
+  }
+ },
+ {
+  "title": "Stardew Valley",
+  "focus": "coop",
+  "genre": [
+   "Farming Sim",
+   "Cozy",
+   "RPG"
+  ],
+  "vibe": [
+   "Cozy",
+   "Chill"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 3,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online",
+   "local-couch"
+  ],
+  "onlineOnly": false,
+  "crossplay": "none",
+  "crossplayDetail": "No crossplay between platform families — Steam/PC, PS5, and Switch each only connect within their own ecosystem.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2",
+   "mac"
+  ],
+  "steamDeck": "verified",
+  "weightDeck": "leve",
+  "weightMacM4": "leve",
+  "weightMacIntel": "leve",
+  "macNote": "Native Mac build via Steam.",
+  "released": true,
+  "releaseDate": "2016-02-26",
+  "setupRecipe": "Same limitation: Deck, PS5, and Switch players can't share a farm. If the group wants Stardew together, the practical move is everyone playing on PC (Deck, plus the other two buying cheap Steam keys) since it's inexpensive and the Deck/Mac builds are both excellent.",
+  "friendsPass": false,
+  "notes": "Genuinely one of the coziest, most Big-Walk-adjacent games in tone (relaxed, funny, low pressure) — just blocked by no crossplay for this exact device mix.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/413150/Stardew_Valley/",
+   "eshop": "https://www.nintendo.com/store/products/stardew-valley-switch/",
+   "psn": "https://store.playstation.com/en-us/concept/10001208",
+   "official": "https://www.stardewvalley.net/",
+   "youtube": "https://www.youtube.com/watch?v=ot7uXNQskhs"
+  }
+ },
+ {
+  "title": "Diablo IV",
+  "focus": "coop",
+  "genre": [
+   "Action RPG",
+   "Hack-and-Slash"
+  ],
+  "vibe": [
+   "Épico",
+   "Tenso",
+   "Ação"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 4,
+  "storyCoop": "partial",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": true,
+  "crossplay": "partial",
+  "crossplayDetail": "Full crossplay across PC (Battle.net), PS4/PS5, and Xbox; a rumored native Switch 2 version (unconfirmed as of Aug 2026) would presumably join the same crossplay pool once released.",
+  "platforms": [
+   "steamdeck",
+   "ps5"
+  ],
+  "steamDeck": "unsupported",
+  "weightDeck": "pesada",
+  "weightMacM4": "não roda",
+  "weightMacIntel": "não roda",
+  "macNote": "No native Mac client, and the Battle.net launcher plus anti-cheat make Whisky/CrossOver a poor bet — don't plan on Mac for this one.",
+  "released": true,
+  "releaseDate": "2023-06-06",
+  "setupRecipe": "Not sold on Steam — buy through Battle.net directly (installable on the Deck via desktop mode, though not officially Deck-Verified). PS5 friend buys on PSN. Everyone links a free Battle.net account for crossplay. No Switch version yet, so covers only Deck(desktop-mode)+PS5 of the trio for now.",
+  "friendsPass": false,
+  "notes": "Not a Steam game — factor in that it needs Desktop Mode + manual Battle.net install on the Deck, which is more setup friction than most entries here.",
+  "links": {
+   "steam": "",
+   "eshop": "",
+   "psn": "https://store.playstation.com/en-us/concept/10003399",
+   "official": "https://diablo4.blizzard.com/",
+   "youtube": "https://www.youtube.com/watch?v=oDaxLYT_HZ8"
+  }
+ },
+ {
+  "title": "Human: Fall Flat",
+  "focus": "coop",
+  "genre": [
+   "Puzzle",
+   "Platformer",
+   "Physics"
+  ],
+  "vibe": [
+   "Chill",
+   "Humor",
+   "Caótico"
+  ],
+  "playersMin": 1,
+  "playersMax": 8,
+  "coopPlayers": "1-8",
+  "coopSweetSpot": 4,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online",
+   "local-couch"
+  ],
+  "onlineOnly": false,
+  "crossplay": "partial",
+  "crossplayDetail": "Crossplay confirmed within the Xbox/Windows ecosystem and between PS4/PS5; direct Steam-to-PlayStation or Steam-to-Switch crossplay is not clearly documented — verify before relying on it for this exact trio.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2"
+  ],
+  "steamDeck": "verified",
+  "weightDeck": "leve",
+  "weightMacM4": "leve",
+  "weightMacIntel": "leve",
+  "macNote": "Native Mac build available.",
+  "released": true,
+  "releaseDate": "2016-07-22",
+  "setupRecipe": "Buy on Steam, PSN, and eShop respectively. Because Steam↔PS5↔Switch crossplay isn't clearly confirmed as fully unified, test a 3-way session with a throwaway level before committing the whole group to this pick.",
+  "friendsPass": false,
+  "notes": "Extremely silly wobbly-physics co-op, similar 'laugh at each other's failures' energy to Big Walk — worth double-checking crossplay live since sources conflict.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/477160/Human_Fall_Flat/",
+   "eshop": "https://www.nintendo.com/store/products/human-fall-flat-switch/",
+   "psn": "https://store.playstation.com/en-us/concept/10000761",
+   "official": "https://humanfallflat.com/",
+   "youtube": "https://www.youtube.com/watch?v=RDkci1UyMWI"
+  }
+ },
+ {
+  "title": "Risk of Rain 2",
+  "focus": "coop",
+  "genre": [
+   "Roguelike",
+   "Shooter"
+  ],
+  "vibe": [
+   "Caótico",
+   "Ação"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 4,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": true,
+  "crossplay": "none",
+  "crossplayDetail": "No PC-to-console crossplay at all; only Steam↔Epic (PC) and same-family console pairs (PS4↔PS5, Xbox One↔Series) connect.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2"
+  ],
+  "steamDeck": "verified",
+  "weightDeck": "leve",
+  "weightMacM4": "média",
+  "weightMacIntel": "média",
+  "macNote": "No native Mac build; light enough to run acceptably via Whisky/CrossOver.",
+  "released": true,
+  "releaseDate": "2020-08-11",
+  "setupRecipe": "Same problem as several others here: Deck/Steam can't reach PS5 or Switch players. Only works for this trio if everyone consolidates onto Steam.",
+  "friendsPass": false,
+  "notes": "Fantastic fast-paced roguelike co-op, but not viable across this exact device spread as-is.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/632360/Risk_of_Rain_2/",
+   "eshop": "https://www.nintendo.com/store/products/risk-of-rain-2-switch/",
+   "psn": "https://store.playstation.com/en-us/concept/10001845",
+   "official": "https://riskofrain2.com/",
+   "youtube": "https://www.youtube.com/watch?v=hYVOEwko4mA"
+  }
+ },
+ {
+  "title": "Golf With Your Friends",
+  "focus": "coop",
+  "genre": [
+   "Party",
+   "Sports",
+   "Mini-Golf"
+  ],
+  "vibe": [
+   "Chill",
+   "Humor",
+   "Competitivo"
+  ],
+  "playersMin": 1,
+  "playersMax": 12,
+  "coopPlayers": "1-12",
+  "coopSweetSpot": 4,
+  "storyCoop": "none",
+  "multiplayerModes": [
+   "online",
+   "local-couch"
+  ],
+  "onlineOnly": false,
+  "crossplay": "partial",
+  "crossplayDetail": "Only partial crossplay confirmed between some platform pairs (PC-console); exact which-platform-crosses-with-which isn't clearly published — verify in-game before relying on it.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2"
+  ],
+  "steamDeck": "playable",
+  "weightDeck": "leve",
+  "weightMacM4": "média",
+  "weightMacIntel": "média",
+  "macNote": "No native Mac build; light mini-golf physics game, runs fine via Whisky/CrossOver.",
+  "released": true,
+  "releaseDate": "2020-08-19",
+  "setupRecipe": "Buy on each platform's store; test crossplay across all 3 devices in a private lobby before assuming it works, since public documentation on exact platform pairings is thin.",
+  "friendsPass": false,
+  "notes": "Cheap, relaxed, funny mini-golf hangout game — good filler pick if the trio just wants something light between bigger sessions, if crossplay checks out live.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/431240/Golf_With_Your_Friends/",
+   "eshop": "https://www.nintendo.com/store/products/golf-with-your-friends-switch/",
+   "psn": "https://store.playstation.com/en-us/concept/10001989",
+   "official": "https://www.golfwithyourfriends.com/",
+   "youtube": "https://www.youtube.com/watch?v=2y4DKQ0YoW0"
+  }
+ },
+ {
+  "title": "Minecraft",
+  "focus": "coop",
+  "genre": [
+   "Sandbox",
+   "Survival",
+   "Building"
+  ],
+  "vibe": [
+   "Chill",
+   "Cozy",
+   "Aventura"
+  ],
+  "playersMin": 1,
+  "playersMax": 8,
+  "coopPlayers": "1-8",
+  "coopSweetSpot": 4,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online",
+   "local-couch"
+  ],
+  "onlineOnly": false,
+  "crossplay": "partial",
+  "crossplayDetail": "Bedrock Edition (Xbox, PS4/PS5, Switch, mobile, and Windows-via-Microsoft-Store) fully crossplays together — but the version sold on STEAM is Java Edition, which does NOT crossplay with Bedrock/console at all.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2",
+   "mac",
+   "ios"
+  ],
+  "steamDeck": "verified",
+  "weightDeck": "leve",
+  "weightMacM4": "leve",
+  "weightMacIntel": "leve",
+  "macNote": "Java Edition has a native Mac launcher (leve). To crossplay with PS5/Switch Bedrock players, the Mac would instead need the Bedrock version, which isn't sold for Mac either — Bedrock is Windows/console/mobile only.",
+  "released": true,
+  "releaseDate": "2011-11-18",
+  "setupRecipe": "This is the trickiest setup on the list: the Steam Deck player must NOT buy the Steam (Java) version if they want to join PS5/Switch friends — instead they need Bedrock Edition, which means installing Windows on the Deck or running the Microsoft Store app via Windows compatibility layers (not straightforward), OR everyone instead plays Java Edition together by having the PS5 and Switch friends borrow/use a PC. Practically: easiest real setup is all three playing Bedrock — PS5 buys via PSN, Switch via eShop, and the 'PC' player uses a Windows machine or a cloud-PC/Xbox app rather than the Deck's native Steam library.",
+  "friendsPass": false,
+  "notes": "Hugely popular but genuinely awkward for a Steam-Deck-centric trio because the Deck's natural home (Steam) only has the non-crossplay Java version.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/lookup?appid=minecraft",
+   "eshop": "https://www.nintendo.com/store/products/minecraft-switch/",
+   "psn": "https://store.playstation.com/en-us/concept/10001803",
+   "official": "https://www.minecraft.net/",
+   "youtube": "https://www.youtube.com/watch?v=MmB9b5njVbA"
+  }
+ },
+ {
+  "title": "Scott Pilgrim EX",
+  "focus": "coop",
+  "genre": [
+   "Beat 'em up",
+   "Action"
+  ],
+  "vibe": [
+   "Humor",
+   "Caótico",
+   "Ação"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 3,
+  "storyCoop": "full",
+  "multiplayerModes": [
+   "online",
+   "local-couch"
+  ],
+  "onlineOnly": false,
+  "crossplay": "unknown",
+  "crossplayDetail": "Confirmed on Steam, PS4/PS5, Xbox Series X|S, and Switch, but the developer's own FAQ has not explicitly confirmed cross-platform online play as of launch — worth confirming before relying on it.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2"
+  ],
+  "steamDeck": "untested",
+  "weightDeck": "leve",
+  "weightMacM4": "média",
+  "weightMacIntel": "média",
+  "macNote": "No Mac version confirmed; a lightweight pixel-art brawler so it should run fine via Whisky/CrossOver if a Steam Mac build ever appears.",
+  "released": true,
+  "releaseDate": "2026-03-03",
+  "setupRecipe": "Buy on each platform's store. Supports 4-player drop-in/drop-out co-op, online and local. Test 3-way online crossplay in a lobby first since the studio hasn't explicitly clarified cross-platform matchmaking publicly.",
+  "friendsPass": false,
+  "notes": "A retro-style follow-up to Scott Pilgrim vs. The World: The Game — fun, funny, nostalgic brawler co-op, released just months before this research date.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/2640950/Scott_Pilgrim_EX/",
+   "eshop": "",
+   "psn": "",
+   "official": "https://www.scottpilgrimex.com/",
+   "youtube": "https://www.youtube.com/watch?v=RQhZ0K1e3Cg"
+  }
+ },
+ {
+  "title": "Witchbrook",
+  "focus": "coop",
+  "genre": [
+   "Farming Sim",
+   "Life Sim",
+   "Cozy"
+  ],
+  "vibe": [
+   "Cozy",
+   "Chill"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 3,
+  "storyCoop": "unknown",
+  "multiplayerModes": [
+   "online"
+  ],
+  "onlineOnly": false,
+  "crossplay": "unknown",
+  "crossplayDetail": "Confirmed platforms so far are Steam, Xbox, Switch, and Switch 2 — PlayStation is not yet officially confirmed, and crossplay specifics haven't been detailed by Chucklefish.",
+  "platforms": [
+   "steamdeck",
+   "switch1",
+   "switch2"
+  ],
+  "steamDeck": "n/a",
+  "weightDeck": "leve",
+  "weightMacM4": "n/a",
+  "weightMacIntel": "n/a",
+  "macNote": "No Mac build confirmed yet.",
+  "released": false,
+  "releaseDate": "2026 TBA",
+  "setupRecipe": "Not yet released as of Aug 2026 — no PS5 confirmed, so the PS5 friend may be left out unless a PlayStation version is later announced. Watch official channels for the release window and crossplay confirmation.",
+  "friendsPass": false,
+  "notes": "Cozy witch-themed farming/life-sim from Stardew Valley's publisher Chucklefish — likely to land in similar chill territory to Big Walk once released, but too early to confirm details firmly.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/1013090/Witchbrook/",
+   "eshop": "",
+   "psn": "",
+   "official": "https://witchbrook.game/",
+   "youtube": "https://www.youtube.com/watch?v=Kh1eNfhV4-8"
+  }
+ },
+ {
+  "title": "Rocket League",
+  "focus": "coop",
+  "genre": [
+   "Sports",
+   "Vehicular"
+  ],
+  "vibe": [
+   "Competitivo",
+   "Caótico"
+  ],
+  "playersMin": 1,
+  "playersMax": 4,
+  "coopPlayers": "1-4",
+  "coopSweetSpot": 3,
+  "storyCoop": "none",
+  "multiplayerModes": [
+   "online",
+   "local-couch"
+  ],
+  "onlineOnly": true,
+  "crossplay": "full",
+  "crossplayDetail": "Full crossplay across Steam/Epic (PC), PS4/PS5, Xbox, and Nintendo Switch, all through a unified Epic account.",
+  "platforms": [
+   "steamdeck",
+   "ps5",
+   "switch1",
+   "switch2"
+  ],
+  "steamDeck": "verified",
+  "weightDeck": "leve",
+  "weightMacM4": "não roda",
+  "weightMacIntel": "não roda",
+  "macNote": "Psyonix discontinued the Mac/Linux native client in 2020 — no longer purchasable or supported for new Mac installs, so don't plan on the Macs for this one.",
+  "released": true,
+  "releaseDate": "2015-07-07",
+  "setupRecipe": "Free-to-play everywhere. Everyone creates/links a free Epic Games account (this is what crossplay actually runs through). Party up as a group of 3 before queueing casual or private matches so you land in the same game together.",
+  "friendsPass": false,
+  "notes": "Technically competitive rather than pure co-op, but 3 friends teaming up against bots or another team is a very common and fun way groups actually play this — free to try.",
+  "links": {
+   "steam": "https://store.steampowered.com/app/252950/Rocket_League/",
+   "eshop": "https://www.nintendo.com/store/products/rocket-league-switch/",
+   "psn": "https://store.playstation.com/en-us/concept/10000352",
+   "official": "https://www.rocketleague.com/",
+   "youtube": "https://www.youtube.com/watch?v=eeuVzXVIJDA"
+  }
+ }
+]

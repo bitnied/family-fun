@@ -1,0 +1,19 @@
+{
+  "pessoas": [
+    {"id": "tiago", "nome": "Tiago", "idade": 43, "filmes": ["inventivo", "emocionante"], "jogos": ["coop", "criativo"]},
+    {"id": "elisa", "nome": "Elisa", "idade": 41, "filmes": ["ação", "direção"], "jogos": ["coop", "personagens"]},
+    {"id": "luna", "nome": "Luna", "idade": 9, "filmes": ["aventura", "leve"], "jogos": ["coop"]}
+  ],
+  "assinaturasVideo": ["Apple TV", "Prime Video", "Netflix", "HBO Max"],
+  "assinaturasJogos": ["Netflix", "PlayStation Plus Premium"],
+  "regiao": "Brasil",
+  "plataformas": {
+    "switch2": {"nome": "Switch 2", "controles": 8},
+    "switch1": {"nome": "Switch 1", "controles": null},
+    "ps5": {"nome": "PS5", "controles": 4},
+    "ps4": {"nome": "PS4 no PS5", "controles": 4},
+    "netflix": {"nome": "Netflix Games", "controles": null},
+    "arcade": {"nome": "Apple Arcade", "controles": null},
+    "web": {"nome": "Navegador", "controles": null}
+  }
+}

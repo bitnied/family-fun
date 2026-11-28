@@ -1,0 +1,13 @@
+# Preferências do Family Fun
+
+Os perfis, idades de referência, assinaturas e controles estão em [dados/familia.json](dados/familia.json). As idades refletem o contexto informado em 27/11/2026.
+
+- Tiago gosta de jogos cooperativos criativos e filmes com profundidade emocional e narrativa incomum.
+- Elisa gosta de filmes de ação intensos com direção marcante e de jogos cooperativos com personagens cativantes.
+- Luna prefere jogos cooperativos. Use a faixa etária confirmada ao recomendar para ela.
+- Para escolher filmes, considere a combinação exata de pessoas. A lista familiar e as hashtags são ponto de partida para a curadoria.
+- Assinaturas informadas de vídeo: Apple TV, Prime Video, Netflix e HBO Max. Para jogos: Netflix e PlayStation Plus Premium. Na PlayStation Store do Brasil o plano equivalente disponível é chamado Deluxe. Apple Arcade é uma plataforma de interesse, com assinatura ativa ainda a confirmar.
+- Aparelhos principais: Nintendo Switch 1, Nintendo Switch 2 (8 controles) e PS5 (4 controles, incluindo jogos compatíveis de PS4). O Switch 1 tem quantidade de controles a confirmar.
+- Para turmas grandes, primeiro procure jogos em que todos possam participar. Aceite rodízio, especialmente por turnos ou partidas curtas quando o grupo for revezar o cuidado do Leo. Nintendo Switch Sports Resort é uma referência para esse tipo de sessão.
+- Jogos com celular como controle são bem-vindos. A família gosta dos jogos da Netflix com celular e citou Scramble como referência. A ficha de The Jackbox Survey Scramble indica apenas as plataformas confirmadas.
+- O Family Fun já pode ser público no GitHub Pages. Dados, instruções e alterações permanecem versionados nesta pasta.
