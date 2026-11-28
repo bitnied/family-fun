@@ -41,7 +41,7 @@ main { padding-top: var(--gap); }
   border: 1px solid #5150aa;
   padding: clamp(1.25rem, 4.4vw, 3rem);
   background: linear-gradient(90deg, #252060 4%, #252060 25%, #252060a6 52%, #1615440a 82%),
-    #28246d url("assets/noite-em-familia.jpg") right 53% / 73% auto no-repeat;
+    #28246d url("assets/noite-em-familia.jpg?v=livros") right 53% / 73% auto no-repeat;
   display: flex; align-items: center;
 }
 .hero-label { color: var(--accent); font-size: .83rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 .38rem; }
@@ -128,7 +128,7 @@ details[open] > summary::after { content: "−" !important; }
   .navigation { position: fixed; z-index: 3; inset: auto 0 0; justify-content: space-around; padding: .3rem max(.3rem, env(safe-area-inset-right)) max(.38rem, env(safe-area-inset-bottom)) max(.3rem, env(safe-area-inset-left)); background: #191925; border-top: 1px solid var(--line); }
   .navigation a { min-width: 0; flex: 1; flex-direction: column; justify-content: center; gap: .13rem; font-size: .85rem; padding: .25rem .1rem; }
   .navigation .icon { font-size: 1.1rem; }
-  .hero { min-height: 172px; padding: 1rem; border-radius: 16px; background-image: linear-gradient(90deg, #252060 12%, #252060e8 38%, #25206055 73%, #16154417), url("assets/noite-em-familia.jpg"); background-size: cover, auto 115%; background-position: center, right center; }
+  .hero { min-height: 172px; padding: 1rem; border-radius: 16px; background-image: linear-gradient(90deg, #252060 12%, #252060e8 38%, #25206055 73%, #16154417), url("assets/noite-em-familia.jpg?v=livros"); background-size: cover, auto 115%; background-position: center, right center; }
   .hero p:last-child { max-width: 25ch; line-height: 1.32; }
   .controls { border-radius: 14px; padding: .9rem; }
   .controls-head { gap: .4rem; }
@@ -149,7 +149,8 @@ details[open] > summary::after { content: "−" !important; }
 }
 .hero[data-section="leitura"] {
   border-color: #7b665c;
-  background: radial-gradient(ellipse at 94% 69%, #925f79, transparent 55%), linear-gradient(120deg, #352344, #4c2b50);
+  background-image: linear-gradient(90deg, #282044 8%, #282044e0 37%, #28204457 68%, #1818371a),
+    url("assets/noite-em-familia.jpg?v=livros");
 }
 .edition-list { list-style: none; margin: .7rem 0 .15rem; padding: 0; }
 .edition-list li { border-top: 1px solid var(--line); padding: .2rem 0 .45rem; }
@@ -159,3 +160,127 @@ details[open] > summary::after { content: "−" !important; }
 @media (max-width: 365px) {
   .quick-controls { grid-template-columns: minmax(0, 1fr); }
 }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.header-content { min-height: 64px; }
+.settings-button {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--surface);
+  color: var(--text);
+  padding: .45rem .65rem;
+  font-size: .91rem;
+  font-weight: 670;
+}
+.settings-button .icon { color: var(--accent); }
+.settings-button:hover { border-color: var(--purple); }
+.global-search { display: block; position: relative; z-index: 4; padding-bottom: .8rem; }
+.global-search form {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  padding: 0 .65rem 0 .85rem;
+  min-height: 47px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.global-search form:focus-within { border-color: var(--purple); }
+.global-search form > span { color: var(--purple); }
+.global-search input {
+  width: 100%;
+  min-width: 0;
+  min-height: 45px;
+  padding: .3rem 0;
+  font-size: 1rem;
+  color: var(--text);
+  border: 0;
+  background: transparent;
+}
+.global-search input:focus { outline: none; }
+.global-search input::placeholder { color: var(--muted); }
+.global-search input::-webkit-search-cancel-button { appearance: none; }
+#limpar-busca {
+  min-width: 44px;
+  min-height: 44px;
+  background: transparent;
+  color: var(--muted);
+  border: 0;
+}
+.search-panel {
+  position: absolute;
+  inset: calc(100% - .4rem) 0 auto;
+  max-height: min(58dvh, 35rem);
+  padding: .45rem .75rem;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 14px 40px #070711c9;
+}
+.search-panel section + section { border-top: 1px solid var(--line); margin-top: .3rem; }
+.search-panel h2 { color: var(--purple); font-size: .9rem; margin: .85rem .5rem .28rem; }
+.search-panel ul { list-style: none; margin: 0; padding: 0; }
+.search-panel a {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .05rem .7rem;
+  min-height: 45px;
+  padding: .58rem .5rem;
+  border-radius: 8px;
+  color: var(--text);
+  text-decoration: none;
+}
+.search-panel a:is(:hover,:focus-visible) { background: var(--surface-raised); }
+.search-panel a span { color: var(--muted); font-size: .9rem; }
+.search-panel summary { display: flex; align-items: center; width: fit-content; min-height: 44px; padding: 0 .5rem; color: var(--purple); }
+.search-empty { margin: .75rem .5rem; color: var(--muted); }
+#configuracoes {
+  width: min(490px, 100% - 1.6rem);
+  max-height: calc(100dvh - 1.6rem);
+  padding: 1.1rem;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  color: var(--text);
+  background: var(--surface);
+}
+#configuracoes::backdrop { background: #080813b8; }
+.dialog-heading, .settings-footer { display: flex; align-items: center; justify-content: space-between; gap: .65rem; }
+.dialog-heading { margin-bottom: .85rem; }
+.dialog-heading h2 { margin: 0; }
+.dialog-heading button { min-width: 44px; padding: 0; }
+.settings-fields { margin-top: 1rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 .75rem; }
+.settings-footer { margin-top: 1rem; }
+.movie-group { margin-top: .8rem; }
+.movie-group + .movie-group { margin-top: 1.15rem; }
+.movie-group > h3 { margin: 0 0 .6rem; font-size: 1.12rem; }
+.movie-group .status { margin: 0; }
+.card-links { display: flex; flex-wrap: wrap; gap: 0 .8rem; }
+.close-selection { display: inline-flex; align-items: center; text-decoration: none; }
+@media (max-width: 640px) {
+  .header-content { min-height: 57px; }
+  .settings-button { font-size: .86rem; }
+  .global-search { padding-bottom: .6rem; }
+}
+@media (max-width: 385px) {
+  .settings-fields { grid-template-columns: 1fr; }
+}
+.search-examples { display: flex; gap: .45rem; flex-wrap: wrap; padding: .2rem 0 .45rem; }
+.search-examples h2 { flex-basis: 100%; margin-left: 0; }

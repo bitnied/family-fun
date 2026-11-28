@@ -1,4 +1,4 @@
-export const normalizar = (valor = '') => valor.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+import { interpretarBusca, normalizar, pontuarBusca } from './busca.js';
 
 const acessoJogo = { tenho: 5, incluido: 4, gratis: 4, edicao: 2, assinatura: 1, comprar: 0 };
 export const semCusto = (acesso) => ['tenho', 'incluido', 'gratis'].includes(acesso);
@@ -26,13 +26,27 @@ function combinaFilme(filme, pessoas, familia, aceitarIdade) {
   return filme.pessoas.includes('tiago');
 }
 
+function notaIMDb(filme) {
+  return filme.nota ?? -1;
+}
+
+function ordenarFilmes(a, b, ordem, desempate = () => 0) {
+  return Number(Boolean(a.extra)) - Number(Boolean(b.extra))
+    || (ordem === 'imdb' ? notaIMDb(b) - notaIMDb(a) : 0)
+    || desempate(a, b);
+}
+
+function relevanciaFilme(filme, texto) {
+  return pontuarBusca(texto, [filme.titulo, filme.tituloIngles, filme.tituloOriginal],
+    [filme.direcao, filme.ano, filme.streaming, ...(filme.climas || [])]);
+}
+
 export function separarFilmes(dados, estado) {
   const grupo = dados.familia.pessoas.filter((pessoa) => estado.pessoas.has(pessoa.id));
   const pessoas = grupo.map((pessoa) => pessoa.id);
   const ordem = dados.ordemFilmes[pessoas.join('-')] || [];
   const gostos = grupo.flatMap((pessoa) => pessoa.filmes);
-  const busca = normalizar(estado.busca.trim());
-  const achou = (filme) => normalizar([filme.titulo, filme.tituloOriginal, filme.direcao].join(' ')).includes(busca);
+  const achou = (filme) => relevanciaFilme(filme, estado.busca) > 0;
   const filtrar = (filme) => !filme.concluido && achou(filme)
     && (!estado.gratis || semCusto(filme.acesso))
     && (!estado.servico || filme.servicos.includes(estado.servico))
@@ -48,13 +62,13 @@ export function separarFilmes(dados, estado) {
     return curadoria + 4 * aderencia + 5 * etiqueta + 9 * semCusto(filme.acesso) + (filme.nota || 0);
   };
   const companhia = catalogo.filter((filme) => combinaFilme(filme, pessoas, dados.familia, estado.aceitarIdade))
-    .sort((a, b) => pontuar(b) - pontuar(a));
-  const recomendados = estado.ordenacao === 'critica' ? ordenarPorCritica(companhia) : companhia;
+    .sort((a, b) => ordenarFilmes(a, b, estado.ordenacao, (x, y) => pontuar(y) - pontuar(x)));
+  const recomendados = companhia;
   return {
     recomendados,
     lista: estado.aba === 'vistos'
       ? dados.filmes.filter((filme) => filme.concluido && achou(filme)).sort((a, b) => b.concluido.localeCompare(a.concluido))
-      : estado.aba === 'todos' ? (estado.ordenacao === 'critica' ? ordenarPorCritica(catalogo) : catalogo) : recomendados,
+      : estado.aba === 'todos' ? catalogo.sort((a, b) => ordenarFilmes(a, b, estado.ordenacao)) : recomendados,
   };
 }
 
@@ -84,7 +98,6 @@ export function separarJogos(dados, estado) {
   const menor = grupoFamilia.find((pessoa) => pessoa.id === 'luna');
   const gostos = grupoFamilia.flatMap((pessoa) => pessoa.jogos);
   const plataformas = dados.familia.plataformas;
-  const busca = normalizar(estado.busca.trim());
   const pontuar = ({ jogo, modo, encaixe: grupo }) => {
     const experiencia = estado.iniciantes && jogo.facil ? 16 : 0;
     const pausa = estado.leo === 'turnos' && modo.turnos ? 12 : 0;
@@ -95,10 +108,11 @@ export function separarJogos(dados, estado) {
   };
   const ordenar = (a, b) => pontuar(b) - pontuar(a) || a.jogo.titulo.localeCompare(b.jogo.titulo, 'pt-BR');
   const fichas = dados.jogos.flatMap((jogo) => {
-    if (!normalizar([jogo.titulo, ...jogo.generos].join(' ')).includes(busca)) return [];
+    if (!relevanciaJogo(jogo, estado.busca)) return [];
     if (estado.soCoop && !jogo.coop) return [];
     if (menor && !estado.aceitarIdade && (jogo.idade == null || jogo.idade > menor.idade)) return [];
     const modos = jogo.modos.filter((modo) => (!estado.plataforma || modo.plataforma === estado.plataforma)
+      && (!estado.plataformasBusca || estado.plataformasBusca.includes(modo.plataforma))
       && (!estado.celular || modo.controle === 'celular')
       && (!estado.gratis || semCusto(modo.acesso)));
     if (!modos.length) return [];
@@ -118,10 +132,9 @@ export function separarJogos(dados, estado) {
 
 export function separarLeitura(dados, estado) {
   const grupo = dados.familia.pessoas.filter((pessoa) => estado.pessoas.has(pessoa.id));
-  const busca = normalizar(estado.busca.trim());
   const autores = grupo.flatMap((pessoa) => pessoa.autores || []);
   const lista = dados.leitura.flatMap((obra) => {
-    if (!normalizar(obra.titulo + ' ' + obra.autor).includes(busca)) return [];
+    if (!relevanciaLeitura(obra, estado.busca)) return [];
     const edicoes = obra.edicoes.filter((edicao) => (!estado.formato || edicao.formato === estado.formato)
       && (!estado.gratis || edicao.formato !== 'audible' || semCusto(edicao.acesso)));
     return edicoes.length ? [{ ...obra, edicoes }] : [];
@@ -133,4 +146,68 @@ export function separarLeitura(dados, estado) {
   const ordenados = estado.ordenacao === 'critica' ? ordenarPorCritica(curadoria) : curadoria;
   const recomendados = ordenados.filter(encaixa);
   return { recomendados, lista: estado.aba === 'todos' ? ordenados : recomendados };
+}
+
+
+function relevanciaJogo(jogo, texto) {
+  return pontuarBusca(texto, [jogo.titulo], [...jogo.generos, ...jogo.qualidades]);
+}
+
+function relevanciaLeitura(obra, texto) {
+  return pontuarBusca(texto, [obra.titulo, obra.autor], obra.edicoes.map((edicao) => edicao.tipo));
+}
+
+function buscarFilmes(dados, pedido) {
+  const { pessoas, texto, tipo, servico, tempo, gratis } = pedido;
+  return dados.filmes.filter((filme) => (!tipo || filme.tipo === tipo)
+    && (!servico || normalizar(filme.streaming || '').includes(normalizar(servico)))
+    && (!tempo || (filme.minutos && filme.minutos <= tempo))
+    && (!gratis || (semCusto(filme.acesso) && (!servico || filme.acesso === 'gratis' || filme.servicos.includes(servico))))
+    && (!pessoas.size || (!filme.concluido && combinaFilme(filme, [...pessoas], dados.familia, false))))
+    .map((ficha) => ({ ficha, relevancia: relevanciaFilme(ficha, texto) }))
+    .filter(({ relevancia }) => relevancia);
+}
+
+function buscarJogos(dados, pedido) {
+  const { texto, plataformas, numero, tempo, celular, soCoop, gratis } = pedido;
+  const plataformasBusca = plataformas || (pedido.servico === 'Netflix' ? ['netflix'] : undefined);
+  const estado = { pessoas: pedido.pessoas, busca: texto, plataformasBusca, numero: numero || 4,
+    tempo, celular, soCoop, gratis, todos: Boolean(numero), aba: 'acervo', ordenacao: 'critica' };
+  return separarJogos(dados, estado).lista
+    .filter((item) => !numero || item.encaixe === 'todos')
+    .map((item) => ({ ficha: item.jogo, modo: item.modo, jogo: item, relevancia: relevanciaJogo(item.jogo, texto) }));
+}
+
+function buscarLeitura(dados, pedido) {
+  const estado = { pessoas: pedido.pessoas, formato: pedido.formato, busca: pedido.texto,
+    gratis: pedido.gratis, aba: 'companhia' };
+  return separarLeitura(dados, estado).lista
+    .flatMap((obra) => {
+      const edicoes = pedido.gratis ? obra.edicoes.filter((edicao) => semCusto(edicao.acesso)) : obra.edicoes;
+      return edicoes.length ? [{ ficha: { ...obra, edicoes }, relevancia: relevanciaLeitura(obra, pedido.texto) }] : [];
+    });
+}
+
+export function buscarNoCatalogo(dados, consulta) {
+  const pedido = interpretarBusca(consulta);
+  if (!pedido) return [];
+  const { secao, plataformas, numero, servico, tempo, celular, soCoop, formato } = pedido;
+  const secaoImplicita = plataformas || numero || celular || soCoop ? 'jogos' : formato ? 'leitura' : '';
+  const filtroSecao = secao || secaoImplicita;
+  const acoes = {
+    filmes: buscarFilmes,
+    jogos: buscarJogos,
+    leitura: buscarLeitura,
+  };
+  return Object.entries(acoes)
+    .filter(([nome]) => filtroSecao ? nome === filtroSecao
+      : !(servico && (nome === 'leitura' || (nome === 'jogos' && servico !== 'Netflix'))) && !(tempo && nome === 'leitura'))
+    .map(([sec, buscar]) => ({
+      secao: sec,
+      resultados: buscar(dados, pedido).sort((a, b) => sec === 'filmes'
+        ? Number(Boolean(a.ficha.extra)) - Number(Boolean(b.ficha.extra)) || b.relevancia - a.relevancia
+          || notaIMDb(b.ficha) - notaIMDb(a.ficha)
+        : b.relevancia - a.relevancia),
+    }))
+    .filter(({ resultados }) => resultados.length);
 }

@@ -1,6 +1,6 @@
 # Family Fun
 
-[Abra o Family Fun](https://bitnied.github.io/family-fun/). O site reúne filmes, séries, videogames, Audible e Kindle. Os filtros de companhia, tempo e crítica ajudam a escolher pelo celular.
+[Abra o Family Fun](https://bitnied.github.io/family-fun/). O site reúne filmes, séries, videogames, Audible e Kindle. Os filtros de companhia, tempo e avaliações ajudam a escolher pelo celular.
 
 Abra a pasta **Filmes e Jogos** no Gemini, Claude, Codex ou em outra IA com acesso aos arquivos e peça para ler o [guia do projeto](AGENTS.md). Assim, a ferramenta usa o mesmo catálogo e as mesmas preferências.
 
@@ -24,6 +24,6 @@ python3 -m http.server 8000 --directory dist
 
 Abra http://localhost:8000. O build usa a biblioteca padrão do Python 3 e gera o site a partir dos arquivos versionados. Em GitHub Pages, o workflow roda a cada push para `main`. As instruções de curadoria e manutenção ficam no [guia do projeto](AGENTS.md).
 
-A arte de abertura está em [web/assets/noite-em-familia.jpg](web/assets/noite-em-familia.jpg). Foi gerada com ImageGen com o seguinte prompt.
+A arte de abertura para as três seções está em [web/assets/noite-em-familia.jpg](web/assets/noite-em-familia.jpg). Foi editada com ImageGen a partir da arte anterior.
 
-> Decorative raster asset for Family Fun, landscape 3:2 editorial product photography. A playful home movie-and-game night still life: white popcorn in a red striped paper carton and a generic deep periwinkle game controller, on a vivid but dark indigo-blue studio set under cool ultramarine and lavender lights. Cluster objects on the right half, allow some popcorn kernels scattered in the air, deep rich navy shadows, sleek and tactile, authentic paper, smooth plastic. Dramatic directional lighting, creative premium magazine composition. Dark navy left half fading into shadow for overlay. No people, no logos, no words, no letters, no borders, no interface.
+> Edit this existing Family Fun hero photograph, same wide landscape 3:2 composition and dark ink-blue editorial studio lighting. Keep the familiar red and white popcorn carton, periwinkle game controller, and violet knit texture. Introduce a clearly recognizable pair of books into the right-hand still life: an open cream-paged hardcover leaning on one closed dusty plum clothbound novel, with no legible words. Arrange or slightly reposition the objects so all three categories (open book, popcorn, and controller) are recognizable even within a narrow crop of the right half. Keep the main cluster between 58% and 92% across the image and vertically centered; open book behind the controller on the right, with cream pages lit enough to read visually as a book. Keep the left 47% in clean, nearly solid dark navy shadow for live web text, with no objects in this area. Maintain the polished photographic style, rich indigo shadows and soft purple edge light. No people, logos, words, frames or UI.

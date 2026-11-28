@@ -16,11 +16,11 @@ Em cada atualização, procure ao menos uma boa ideia nova em cada frente **film
 
 - Cruze as opções com os gostos e com quem vai assistir, jogar, ler ou ouvir. Para Tiago e Elisa, procure especialmente Machado de Assis. Para Tiago, inclua também Murakami, Kafka, Chico Buarque e obras afins quando fizer sentido. Para Luna, confira adequação à idade e selecione histórias apropriadas.
 - Antes de salvar, confira título, autor, ano, temporada ou edição para evitar duplicatas. Use `extras` de [dados/filmes.json](dados/filmes.json) para novas sugestões de vídeo. Informe `pessoas` explicitamente, `streaming`, `fonte`, `data` e por que serve para o grupo. Use [dados/jogos.json](dados/jogos.json) e [dados/leitura.json](dados/leitura.json) para as outras sugestões.
-- Quando houver fonte crítica, registre a avaliação original, o nome da fonte e o link. Use Tomatometer no vídeo, Metascore nos jogos e as categorias do Book Marks na leitura. Identifique a tradução que recebeu as resenhas. Preserve a nota do IMDb separada e deixe em aberto fichas sem avaliação profissional.
+- Quando houver fonte crítica, registre a avaliação original, o nome da fonte e o link. Use IMDb para a ordem de filmes e séries, Metascore nos jogos e as categorias do Book Marks na leitura. Registre o título oficial em inglês quando disponível e identifique qual tradução recebeu as resenhas literárias.
 - Para filmes, registre a duração confirmada. Para séries, identifique se o tempo vale por episódio ou para um episódio específico. Nos jogos, indique a duração da partida, rodada, fase ou trecho de campanha e marque estimativas como tal.
 
 ## 3. Validar, versionar e publicar
 
-1. Rode `python3 scripts/build.py` e `git diff --check`. Confira o catálogo gerado, uma seleção com duração curta, a ordenação por crítica e o filtro Audible sem custo extra.
+1. Rode `python3 scripts/build.py` e `git diff --check`. Confira o catálogo gerado, uma seleção com duração curta, a ordenação por IMDb e Metacritic e o filtro Audible sem custo extra.
 2. Registre a data, as mudanças verificadas, as novas sugestões e as fontes ou pendências em [HISTORICO-ATUALIZACOES.md](HISTORICO-ATUALIZACOES.md). Dê acesso aos links dentro do catálogo.
 3. Faça um commit das mudanças da rotina, publique pelo repositório do Family Fun e confirme a execução do GitHub Pages e a versão servida. Resuma o que entrou, saiu ou ficou pendente.

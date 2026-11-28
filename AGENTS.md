@@ -52,7 +52,7 @@ Use `#Luna-Elisa-Tiago`, `#Luna-Tiago`, `#Elisa-Tiago` ou `#Tiago`. Quando falta
 
 ## Avaliação e tempo
 
-- Para filmes e jogos, use `critica.valor` numa escala de 0 a 100, `critica.nome` e `critica.fonte`. Em filmes, use Rotten Tomatoes. Em jogos, use Metacritic ou o Metascore já verificado na referência importada. Preserve a nota do público em campo separado.
+- Filmes e séries usam a nota do IMDb como ordem principal. Registre a nota no catálogo ou em `nota` para sugestões extras, com a fonte. Quando disponível, inclua `tituloIngles` com o título oficial de divulgação em inglês. Guarde referências de crítica em separado. Em jogos, use Metacritic como fonte principal de avaliação profissional, com `critica.valor` de 0 a 100, `critica.nome` e `critica.fonte`, ou o Metascore da referência importada.
 - Em filmes, grave `minutos` e `duracaoFonte`. Em séries, adicione `duracaoEscopo` quando o número se referir a um episódio específico. Em jogos, registre `tempo.minutos` e `tempo.contexto` por modo, com `tempo.fonte` para duração publicada ou `tempo.estimativa: true` para estimativas de sessão. O filtro de tempo exclui fichas sem duração e conta o total das baterias necessárias para o grupo.
 
 ## Atualizar o Deku Deals

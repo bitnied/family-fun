@@ -59,6 +59,7 @@ def filmes(familia):
         fonte_texto = next((linha for linha in linhas if linha.startswith("Catálogo — ")), "")
         link = LINK.search(fonte_texto)
         data = re.search(r"\d{4}-\d{2}-\d{2}", fonte_texto)
+        nota_fonte = next((LINK.search(linha) for linha in linhas if linha.startswith("Nota — ")), None)
         grupo = next(linha[1:] for linha in linhas if linha.startswith("#"))
         tipo = "serie" if "série," in ano or "Temporada" in titulo or (link and "/serie/" in link[2]) else "filme"
         acesso, inclusos = ofertas(streaming, familia["assinaturasVideo"])
@@ -66,6 +67,7 @@ def filmes(familia):
         saida.append({
             "id": chave(cabecalho), "titulo": titulo, "ano": ano[-4:], "tipo": tipo,
             "nota": float(nota.replace(",", ".")) if re.fullmatch(r"\d+(,\d+)?", nota) else None,
+            "notaFonte": nota_fonte[2] if nota_fonte else None,
             "direcao": next((linha[10:] for linha in linhas if linha.startswith("Direção — ")), ""),
             "pessoas": GRUPOS[grupo], "streaming": streaming, "acesso": acesso, "servicos": inclusos,
             "fonte": link[2] if link else None, "data": data[0] if data else None, **ficha,
@@ -85,7 +87,10 @@ def filmes(familia):
     for linha in historico.splitlines():
         if match := re.match(r"- \*\*(.+?)\*\* · #(\S+) · concluído em (\d{4}-\d{2}-\d{2})", linha):
             titulo, grupo, data = match.groups()
-            saida.append({"id": "visto-" + chave(titulo), "titulo": titulo, "pessoas": GRUPOS[grupo], "concluido": data})
+            saida.append({
+                "id": "visto-" + chave(titulo), "titulo": titulo, "pessoas": GRUPOS[grupo], "concluido": data,
+                "tituloIngles": editorial.get("titulosInglesConcluidos", {}).get(titulo),
+            })
     if len({obra["id"] for obra in saida}) != len(saida):
         raise ValueError("IDs duplicados no catálogo de filmes")
     return saida, editorial["ordem"]

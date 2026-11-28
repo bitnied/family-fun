@@ -1,6 +1,9 @@
-import { capacidade, separarFilmes, separarJogos, separarLeitura, semCusto } from './recomendacao.js';
+import { buscarNoCatalogo, capacidade, separarFilmes, separarJogos, separarLeitura, semCusto } from './recomendacao.js';
 
 const paths = {
+  search: '<circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4 4"/>',
+  close: '<path d="m6 6 12 12M18 6 6 18"/>',
+  settings: '<circle cx="12" cy="12" r="3"/><path d="M10 3.6h4l.6 2.2 1.4.8 2.2-.6 2 3.5-1.6 1.6v1.7l1.6 1.6-2 3.5-2.2-.6-1.4.8-.6 2.3h-4l-.6-2.3-1.4-.8-2.2.6-2-3.5 1.6-1.6v-1.7L3.8 9.5l2-3.5 2.2.6 1.4-.8.6-2.2Z"/>',
   film: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4m-4 6h4m10-6h4m-4 6h4"/>',
   game: '<path d="M7.5 7h9a4.2 4.2 0 0 1 4.1 3.4l1 5.5a2.2 2.2 0 0 1-3.6 2l-3-2.4H9l-3 2.4a2.2 2.2 0 0 1-3.6-2l1-5.5A4.2 4.2 0 0 1 7.5 7Z"/><path d="M6 11h5m-2.5-2.5v5m7-1.5h.02m3-1.5h.02"/>',
   book: '<path d="M12 6c-2.8-2-6-2.5-9-1v14c3-1.5 6.2-1 9 1 2.8-2 6-2.5 9-1V5c-3-1.5-6.2-1-9 1Zm0 0v14"/>',
@@ -19,18 +22,91 @@ const tipoNome = { filme: 'Filme', serie: 'Série' };
 const acessoNome = { tenho: 'Já temos', incluido: 'Incluído na assinatura', gratis: 'Grátis', edicao: 'Edição a confirmar', assinatura: 'Requer assinatura', comprar: 'Consultar preço e assinatura' };
 const controleNome = { celular: 'Celular como controle', compartilhado: 'Controle compartilhado', individual: 'Um controle por pessoa', dispositivos: 'Dispositivos do grupo' };
 const titulos = {
-  filmes: ['Filmes e séries', 'O que vamos<br>assistir?', 'Escolha a companhia e encontre uma boa sessão para hoje.'],
+  filmes: ['Filmes e séries', 'O que vamos<br>assistir?', 'Combine companhia e tempo.'],
   jogos: ['Videogames', 'O que vamos<br>jogar?', 'Encontre um jogo que comporte a turma, com espaço para revezar.'],
   leitura: ['Leitura', 'O que vamos<br>ler ou ouvir?', 'Escolha um audiolivro, uma série em áudio ou um livro para o Kindle.'],
 };
 const elementos = $('#app');
 const estados = {
-  filmes: { pessoas: new Set(['tiago', 'elisa', 'luna']), gratis: true, aceitarIdade: false, aba: 'companhia', busca: '', tipo: '', servico: '', tempo: 0, ordenacao: '', clima: '', offset: 0, limite: 12 },
-  jogos: { pessoas: new Set(), gratis: false, aceitarIdade: false, aba: 'encaixe', busca: '', numero: 4, leo: '', iniciantes: false, todos: false, soCoop: false, celular: false, plataforma: '', tempo: 0, ordenacao: '', offset: 0, limite: 12 },
+  filmes: { pessoas: new Set(['tiago', 'elisa', 'luna']), gratis: true, aceitarIdade: false, aba: 'companhia', busca: '', tipo: '', servico: '', tempo: 0, ordenacao: 'imdb', clima: '', offset: 0, limite: 12 },
+  jogos: { pessoas: new Set(), gratis: false, aceitarIdade: false, aba: 'encaixe', busca: '', numero: 4, leo: '', iniciantes: false, todos: false, soCoop: false, celular: false, plataforma: '', tempo: 0, ordenacao: 'critica', offset: 0, limite: 12 },
   leitura: { pessoas: new Set(), gratis: true, formato: '', ordenacao: '', aba: 'companhia', busca: '', offset: 0, limite: 12 },
 };
 let pagina = '';
+let tituloSelecionado = '';
+let gruposBusca = [];
 let dados;
+
+const camposFilme = {
+  ano: 'Ano',
+  nota: 'Nota do IMDb',
+  minutos: 'Duração',
+  idade: 'Classificação indicativa',
+  streaming: 'Onde assistir e custo',
+  direcao: 'Direção',
+  motivo: 'Por que assistir',
+};
+const padraoConfiguracoes = {
+  idioma: 'pt', ano: true, nota: true, minutos: true, idade: true,
+  streaming: true, direcao: false, motivo: true,
+};
+const chaveConfiguracoes = 'family-fun-configuracoes';
+const dialogo = $('#configuracoes');
+let configuracoes = lerConfiguracoes();
+
+function lerConfiguracoes() {
+  try {
+    const salvas = JSON.parse(localStorage.getItem(chaveConfiguracoes)) || {};
+    return Object.fromEntries(Object.entries(padraoConfiguracoes).map(([chave, valor]) => [
+      chave, (chave === 'idioma' ? salvas[chave] === 'en' : typeof salvas[chave] === 'boolean') ? salvas[chave] : valor,
+    ]));
+  } catch {
+    return { ...padraoConfiguracoes };
+  }
+}
+
+function salvarConfiguracoes() {
+  try {
+    localStorage.setItem(chaveConfiguracoes, JSON.stringify(configuracoes));
+  } catch {
+    // As configurações continuam válidas durante a sessão.
+  }
+  if (dados) {
+    atualizarResultados();
+    exibirSelecao();
+    if (!$('#painel-busca').hidden) mostrarBusca();
+  }
+}
+
+function mostrarConfiguracoes() {
+  $('#opcoes-configuracoes').innerHTML = `
+    ${select('idioma', 'Idioma dos títulos', [['pt', 'Português (Brasil)'], ['en', 'Inglês']], configuracoes)}
+    <fieldset class="settings-fields">
+      <legend>Nos cards de filmes e séries</legend>
+      ${Object.entries(camposFilme).map(([chave, label]) => toggle(chave, label, configuracoes)).join('')}
+    </fieldset>
+    <p class="help">Os detalhes completos continuam disponíveis em cada ficha.</p>`;
+}
+
+$('#abrir-configuracoes').addEventListener('click', () => {
+  mostrarConfiguracoes();
+  dialogo.showModal();
+});
+$('#opcoes-configuracoes').addEventListener('change', ({ target }) => {
+  const campo = target.dataset.setting;
+  if (!Object.hasOwn(padraoConfiguracoes, campo)) return;
+  configuracoes[campo] = target.type === 'checkbox' ? target.checked : target.value;
+  salvarConfiguracoes();
+});
+$('#restaurar-configuracoes').addEventListener('click', () => {
+  configuracoes = { ...padraoConfiguracoes };
+  mostrarConfiguracoes();
+  salvarConfiguracoes();
+});
+
+function tituloFilme(filme) {
+  return configuracoes.idioma === 'en' ? (filme.tituloIngles || filme.titulo) : filme.titulo;
+}
 
 document.querySelectorAll('[data-icon]').forEach((no) => { no.innerHTML = icon(no.dataset.icon); });
 
@@ -48,13 +124,13 @@ function select(id, label, opcoes, estado) {
 
 const formatos = { audible: 'Audible', kindle: 'Kindle' };
 const grauCritica = { rave: 'Entusiasmada', positive: 'Positiva', mixed: 'Dividida', pan: 'Negativa' };
-const temposFilmes = [[0, 'Qualquer tempo'], [30, 'Até 30 min'], [60, 'Até 1 hora'], [90, 'Até 1h30'], [120, 'Até 2 horas'], [180, 'Até 3 horas']];
-const temposJogos = [[0, 'Qualquer tempo'], [10, 'Até 10 min'], [15, 'Até 15 min'], [30, 'Até 30 min'], [45, 'Até 45 min'], [60, 'Até 1 hora'], [90, 'Até 1h30'], [120, 'Até 2 horas']];
+const temposFilmes = [[0, 'Sem limite'], [30, 'Até 30 min'], [60, 'Até 1 hora'], [90, 'Até 1h30'], [120, 'Até 2 horas'], [180, 'Até 3 horas']];
+const temposJogos = [[0, 'Sem limite'], [10, 'Até 10 min'], [15, 'Até 15 min'], [30, 'Até 30 min'], [45, 'Até 45 min'], [60, 'Até 1 hora'], [90, 'Até 1h30'], [120, 'Até 2 horas']];
 
-function filtrosRapidos(estado, opcoesTempo) {
+function filtrosRapidos(estado, opcoesTempo, ordem) {
   return `<div class="quick-controls">
     ${opcoesTempo ? select('tempo', 'Quanto tempo temos?', opcoesTempo, estado) : ''}
-    ${select('ordenacao', 'Ordenar por', [['', 'Recomendação'], ['critica', 'Crítica']], estado)}
+    ${select('ordenacao', 'Ordenar por', ordem, estado)}
   </div>`;
 }
 
@@ -88,7 +164,7 @@ function filtrosFilmes(estado) {
       <fieldset><legend>Quem vai assistir?</legend><div class="chips">${pessoas(estado)}</div></fieldset>
       ${toggle('gratis', 'Sem custo extra', estado)}
     </div>
-    ${filtrosRapidos(estado, temposFilmes)}
+    ${filtrosRapidos(estado, temposFilmes, [['imdb', 'IMDb'], ['', 'Para a companhia']])}
     <details class="more">
       <summary>${icon('sliders')} Mais filtros</summary>
       <div class="advanced">
@@ -123,7 +199,7 @@ function filtrosJogos(estado) {
       ${toggle('iniciantes', 'Tem iniciantes', estado)}
       ${toggle('todos', 'Todos na partida', estado)}
     </div>
-    ${filtrosRapidos(estado, temposJogos)}
+    ${filtrosRapidos(estado, temposJogos, [['critica', 'Metacritic'], ['', 'Para o grupo']])}
     <details class="more">
       <summary>${icon('sliders')} Mais filtros</summary>
       <div class="advanced">
@@ -144,7 +220,7 @@ function filtrosLeitura(estado) {
       ${toggle('gratis', 'Audible sem custo extra', estado)}
     </div>
     <div class="quick-controls">
-      ${select('formato', 'Onde ler ou ouvir?', [['', 'Audible e Kindle'], ...Object.entries(formatos)], estado)}
+      ${select('formato', 'Onde ler ou ouvir?', [['', 'Ambos'], ...Object.entries(formatos)], estado)}
       ${select('ordenacao', 'Ordenar por', [['', 'Recomendação'], ['critica', 'Crítica']], estado)}
     </div>
   </section>`;
@@ -159,31 +235,43 @@ function idade(valor) {
 }
 
 function filmeCard(filme, destaque, index) {
-  const origem = filme.extra ? 'Sugestão fora do catálogo' : tipoNome[filme.tipo];
+  const titulo = tituloFilme(filme);
+  const origem = filme.extra ? 'Sugestão extra' : tipoNome[filme.tipo];
   if (filme.concluido) {
-    return `<article class="card"><h3>${escapar(filme.titulo)}</h3><p class="availability">Visto em ${dataBR(filme.concluido)}</p>
+    return `<article class="card" data-id="${escapar(filme.id)}"><h3>${escapar(titulo)}</h3><p class="availability">Visto em ${dataBR(filme.concluido)}</p>
       <p class="reason">${pontos(...dados.familia.pessoas.filter((pessoa) => filme.pessoas.includes(pessoa.id)).map((pessoa) => pessoa.nome))}</p></article>`;
   }
   const nota = filme.nota == null ? '' : `IMDb ${filme.nota.toFixed(1).replace('.', ',')}`;
+  const tempo = filme.minutos ? `${filme.minutos} min${filme.tipo === 'serie' ? `/${filme.duracaoEscopo || 'ep.'}` : ''}` : '';
   const motivo = filme.motivo || `Da lista de ${dados.familia.pessoas.filter((pessoa) => filme.pessoas.includes(pessoa.id)).map((pessoa) => pessoa.nome).join(', ')}.`;
-  const fonte = link(filme.fonte, 'Ver no catálogo');
-  return `<article class="card" data-id="${filme.id}" data-rank="${index}">
+  const temBadges = (configuracoes.nota && nota) || (configuracoes.idade && idade(filme.idade))
+    || (configuracoes.minutos && tempo) || (configuracoes.streaming && semCusto(filme.acesso));
+  const alternativo = titulo === filme.titulo ? filme.tituloIngles : filme.titulo;
+  return `<article class="card" data-id="${escapar(filme.id)}" data-rank="${index}" data-extra="${Boolean(filme.extra)}">
     ${destaque ? cartaz(origem, 'film') : ''}
     <div class="card-body">
       ${destaque ? '' : `<p class="eyebrow">${escapar(origem)}</p>`}
-      <h3>${escapar(filme.titulo)} <span class="year">${escapar(filme.ano)}</span></h3>
-      <div class="badges">${badge(notaCritica(filme.critica))}${badge(nota)}${badge(idade(filme.idade))}${badge(filme.minutos ? `${filme.minutos} min${filme.tipo === 'serie' ? `/${filme.duracaoEscopo || 'ep.'}` : ''}` : '')}${badge(semCusto(filme.acesso) ? 'Sem custo extra' : '', 'ready')}</div>
-      <p class="availability">${escapar(filme.streaming)}</p>
-      ${destaque || filme.motivo ? `<p class="reason">${escapar(motivo)}</p>` : ''}
+      <h3>${escapar(titulo)}${configuracoes.ano ? ` <span class="year">${escapar(filme.ano)}</span>` : ''}</h3>
+      ${temBadges ? `<div class="badges">${badge(configuracoes.nota && nota)}${badge(configuracoes.idade && idade(filme.idade))}${badge(configuracoes.minutos && tempo)}${badge(configuracoes.streaming && semCusto(filme.acesso) ? 'Sem custo extra' : '', 'ready')}</div>` : ''}
+      ${configuracoes.streaming ? `<p class="availability">${escapar(filme.streaming)}</p>` : ''}
+      ${configuracoes.direcao && filme.direcao ? `<p class="reason">Direção · ${escapar(filme.direcao)}</p>` : ''}
+      ${configuracoes.motivo && (destaque || filme.motivo) ? `<p class="reason">${escapar(motivo)}</p>` : ''}
       <details>
         <summary>Detalhes</summary>
+        <p>${pontos(alternativo && alternativo !== titulo ? alternativo : '', filme.ano, nota, tempo)}</p>
         ${filme.direcao ? `<p>Direção · ${escapar(filme.direcao)}</p>` : ''}
+        <p>${escapar(motivo)}</p>
         ${filme.acessibilidade ? `<p>${escapar(filme.acessibilidade)}</p>` : ''}
         <p>${filme.idade == null ? 'Classificação indicativa a confirmar.' : `Classificação · ${idade(filme.idade)}`}</p>
-        ${filme.idadeFonte ? link(filme.idadeFonte, 'Fonte da classificação') : ''}
-        ${fonteCritica(filme.critica)}
-        ${filme.duracaoFonte !== filme.critica?.fonte ? link(filme.duracaoFonte, 'Fonte de duração') : ''}
-        ${filme.data ? `<p>Streaming consultado em ${dataBR(filme.data)}.</p>` : ''}${fonte}
+        <p>${escapar(filme.streaming)}</p>
+        ${filme.data ? `<p>Streaming consultado em ${dataBR(filme.data)}.</p>` : ''}
+        <div class="card-links">
+          ${link(filme.fonte, 'Onde assistir')}
+          ${link(filme.notaFonte, 'Conferir no IMDb')}
+          ${link(filme.idadeFonte, 'Fonte da classificação')}
+          ${link(filme.duracaoFonte, 'Fonte de duração')}
+          ${fonteCritica(filme.critica)}
+        </div>
       </details>
     </div>
   </article>`;
@@ -272,15 +360,15 @@ function catalogoTemplate(secao, estado) {
       <div><h2 id="sugestoes">${icon('star')} Para hoje</h2><p id="contexto"></p></div>
       <button type="button" class="secondary" data-action="variar">Outras ideias</button>
     </div>
-    <div id="destaques" class="spotlights"></div>
+    <div id="destaques" class="${pagina === 'filmes' ? 'film-highlights' : 'spotlights'}"></div>
   </section>
   <section class="section" aria-labelledby="catalogo">
     <div class="section-head">
       <div><h2 id="catalogo">Catálogo</h2><p id="contagem" role="status"></p></div>
-      <label class="field"><span>Buscar por título</span><input class="search" data-setting="busca" type="search" placeholder="${exemplo}" value="${escapar(estado.busca)}"></label>
+      <label class="field"><span>Filtrar este catálogo</span><input class="search" data-setting="busca" type="search" placeholder="${exemplo}" value="${escapar(estado.busca)}"></label>
     </div>
     <div class="chips catalog-tabs" aria-label="Visualização do catálogo">${abas.map(([id, titulo]) => chip('aba', id, titulo, id === estado.aba)).join('')}</div>
-    <div id="resultados" class="catalog-grid"></div>
+    <div id="resultados" class="catalog-grid"></div><div id="resultados-extras"></div>
     <div class="catalog-more"><button type="button" class="secondary" data-action="mostrar">Ver mais</button></div>
     ${pagina === 'jogos' ? `<p class="help">Deku Deals · ${dados.deku.colecao} na coleção e ${dados.deku.desejos} na lista de desejos · consulta em ${dataBR(dados.deku.consultadoEm)}.</p>` : ''}
   </section>`;
@@ -292,28 +380,66 @@ function atualizarResultados() {
   const { separar, card } = secoes[pagina];
   const { recomendados, lista } = separar(dados, estado);
   const nomes = dados.familia.pessoas.filter((pessoa) => estado.pessoas.has(pessoa.id)).map((pessoa) => pessoa.nome);
-  const min = Math.min(3, recomendados.length);
-  const inicio = estado.offset % (recomendados.length || 1);
-  const destaques = Array.from({ length: min }, (_, index) => recomendados[(inicio + index) % recomendados.length]);
+  const filmes = pagina === 'filmes';
+  const principais = filmes ? recomendados.filter((item) => !item.extra) : recomendados;
+  const extras = filmes ? recomendados.filter((item) => item.extra) : [];
+  const min = Math.min(3, principais.length);
+  const inicio = estado.offset % (principais.length || 1);
+  const destaques = Array.from({ length: min }, (_, index) => principais[(inicio + index) % principais.length]);
   const contexto = jogos ? `${estado.numero} ${estado.numero === 1 ? 'jogador' : 'jogadores'}${estado.leo === 'turnos' ? ' · com pausas ou turnos' : ''}${estado.iniciantes ? ' · com iniciantes' : ''}`
     : nomes.length ? nomes.join(' + ') : 'Qualquer companhia';
   $('#contexto').textContent = [contexto, estado.tempo ? `até ${minutosTexto(estado.tempo)}` : ''].filter(Boolean).join(' · ');
-  $('[data-action="variar"]').hidden = recomendados.length <= 3;
-  $('#destaques').innerHTML = destaques.length
-    ? destaques.map((item, index) => card(item, true, index)).join('')
-    : '<p class="status">Nenhuma sugestão para esta combinação. Experimente ajustar os filtros.</p>';
+  $('[data-action="variar"]').hidden = principais.length <= 3;
+  const desenhar = (itens, destaque) => itens.map((item, index) => card(item, destaque, index)).join('');
+  const vazio = '<p class="status">Nenhuma sugestão para esta combinação. Experimente ajustar os filtros.</p>';
+  if (filmes) {
+    $('#destaques').innerHTML = `<section class="movie-group"><h3>Do catálogo</h3>
+      ${destaques.length ? `<div class="spotlights">${desenhar(destaques, true)}</div>`
+        : '<p class="status">Nenhum título do catálogo combina com os filtros atuais.</p>'}</section>
+      ${extras.length ? `<section class="movie-group"><h3>Sugestões extras</h3><div class="spotlights">${desenhar(extras.slice(0, 3), true)}</div></section>` : ''}`;
+  } else {
+    $('#destaques').innerHTML = destaques.length ? desenhar(destaques, true) : vazio;
+  }
   $('#contagem').textContent = `${lista.length} ${lista.length === 1 ? 'resultado' : 'resultados'}`;
-  $('#resultados').innerHTML = lista.length ? lista.slice(0, estado.limite).map((item, index) => card(item, false, index)).join('')
-    : '<p class="status">Nenhum resultado com os filtros atuais.</p>';
+  const visiveis = lista.slice(0, estado.limite);
+  const regulares = filmes ? visiveis.filter((item) => !item.extra) : visiveis;
+  const adicionais = filmes ? visiveis.filter((item) => item.extra) : [];
+  $('#resultados').innerHTML = regulares.length ? desenhar(regulares, false)
+    : !lista.length ? '<p class="status">Nenhum resultado com os filtros atuais.</p>' : '';
+  $('#resultados-extras').innerHTML = adicionais.length
+    ? `<section class="movie-group"><h3>Sugestões extras</h3><div class="catalog-grid">${desenhar(adicionais, false)}</div></section>` : '';
   $('[data-action="mostrar"]').hidden = lista.length <= estado.limite;
 }
 
+function resultadoSelecionado() {
+  const daBusca = gruposBusca.find((grupo) => grupo.secao === pagina)?.resultados
+    .find((resultado) => resultado.ficha.id === tituloSelecionado);
+  if (daBusca) return daBusca.jogo || daBusca.ficha;
+  if (pagina === 'filmes' || pagina === 'leitura') {
+    return dados[pagina].find((ficha) => ficha.id === tituloSelecionado);
+  }
+  return separarJogos(dados, { ...estados.jogos, busca: '', pessoas: new Set(), plataforma: '', gratis: false,
+    tempo: 0, celular: false, soCoop: false, aba: 'acervo' }).lista.find(({ jogo }) => jogo.id === tituloSelecionado);
+}
+
+function exibirSelecao() {
+  const destino = $('#ficha-selecionada');
+  if (!destino) return;
+  const ficha = tituloSelecionado && resultadoSelecionado();
+  destino.hidden = !ficha;
+  destino.innerHTML = ficha ? `<div class="section-head"><h2 tabindex="-1">Resultado da busca</h2>
+    <a class="secondary close-selection" href="#${pagina}">Fechar ficha</a></div>
+    ${secoes[pagina].card(ficha, false, 0)}` : '';
+  destino.querySelector('details')?.setAttribute('open', '');
+}
+
 function mudarPagina() {
-  const hash = location.hash === '#tabuleiro' ? 'leitura' : location.hash.slice(1);
-  if (hash === 'conteudo') return;
-  const nova = Object.hasOwn(titulos, hash) ? hash : 'filmes';
-  if (nova === pagina) return;
+  const [rota, id = ''] = location.hash.slice(1).split('/');
+  if (rota === 'conteudo') return;
+  const nova = rota === 'tabuleiro' ? 'leitura' : Object.hasOwn(titulos, rota) ? rota : 'filmes';
+  if (nova === pagina && id === tituloSelecionado) return;
   pagina = nova;
+  tituloSelecionado = id;
   const [label, titulo, texto] = titulos[pagina];
   $('.hero').dataset.section = pagina;
   $('#hero-label').textContent = label;
@@ -325,9 +451,14 @@ function mudarPagina() {
   });
   const estado = estados[pagina];
   const secao = secoes[pagina];
-  elementos.innerHTML = secao.filtros(estado) + catalogoTemplate(secao, estado);
+  elementos.innerHTML = '<section id="ficha-selecionada" class="section" hidden></section>'
+    + secao.filtros(estado) + catalogoTemplate(secao, estado);
+  exibirSelecao();
   atualizarResultados();
-  window.scrollTo(0, 0);
+  if (id && !$('#ficha-selecionada').hidden) {
+    $('#ficha-selecionada h2').focus({ preventScroll: true });
+    $('#ficha-selecionada').scrollIntoView();
+  } else window.scrollTo(0, 0);
 }
 
 function trocarPressionado(botao, ativo) {
@@ -382,6 +513,87 @@ function ajustarFiltro(event) {
 }
 elementos.addEventListener('change', ajustarFiltro);
 elementos.addEventListener('input', ajustarFiltro);
+
+const campoBusca = $('#termo-busca');
+const painelBusca = $('#painel-busca');
+const botaoLimpar = $('#limpar-busca');
+
+function fecharBusca() {
+  painelBusca.hidden = true;
+  $('#contagem-busca').textContent = '';
+}
+
+function mostrarBusca() {
+  const termo = campoBusca.value.trim();
+  botaoLimpar.hidden = !termo;
+  fecharBusca();
+  if (!dados) return;
+  if (!termo && document.activeElement === campoBusca) {
+    const exemplos = ['Filmes da Netflix até 90 min', 'Jogos para 8 no Switch', 'Kafka no Audible'];
+    painelBusca.innerHTML = `<section class="search-examples"><h2>Experimente buscar</h2>
+      ${exemplos.map((exemplo) => `<button type="button" class="secondary" data-exemplo="${escapar(exemplo)}">${escapar(exemplo)}</button>`).join('')}
+    </section>`;
+    painelBusca.hidden = false;
+    return;
+  }
+  if (termo.length < 2) return;
+  gruposBusca = buscarNoCatalogo(dados, termo);
+  const linhas = (secao, items) => `<ul>${items.map(({ ficha, modo }) => {
+    const titulo = secao === 'filmes' ? tituloFilme(ficha) : ficha.titulo;
+    const meta = secao === 'filmes' ? pontos(ficha.ano, ficha.extra ? 'Sugestão extra' : tipoNome[ficha.tipo])
+      : secao === 'jogos' ? pontos(dados.familia.plataformas[modo.plataforma].nome)
+        : pontos(ficha.autor, ...new Set(ficha.edicoes.map((edicao) => formatos[edicao.formato])));
+    return `<li><a href="#${secao}/${encodeURIComponent(ficha.id)}"><strong>${escapar(titulo)}</strong>${meta ? `<span>${meta}</span>` : ''}</a></li>`;
+  }).join('')}</ul>`;
+  painelBusca.innerHTML = gruposBusca.length ? gruposBusca.map(({ secao, resultados }) => `
+    <section><h2>${titulos[secao][0]}</h2>${linhas(secao, resultados.slice(0, 4))}
+      ${resultados.length > 4 ? `<details><summary>Mais ${resultados.length - 4} ${resultados.length === 5 ? 'resultado' : 'resultados'}</summary>
+        ${linhas(secao, resultados.slice(4))}</details>` : ''}
+    </section>`).join('') : '<p class="search-empty">Nenhum resultado para essa busca.</p>';
+  painelBusca.hidden = false;
+  const quantidade = gruposBusca.reduce((total, grupo) => total + grupo.resultados.length, 0);
+  $('#contagem-busca').textContent = `${quantidade} ${quantidade === 1 ? 'resultado' : 'resultados'} na busca`;
+}
+
+campoBusca.addEventListener('input', mostrarBusca);
+campoBusca.addEventListener('focus', mostrarBusca);
+$('#form-busca').addEventListener('submit', (event) => {
+  event.preventDefault();
+  mostrarBusca();
+  painelBusca.querySelector('a')?.focus();
+});
+botaoLimpar.addEventListener('click', () => {
+  campoBusca.value = '';
+  campoBusca.focus();
+  mostrarBusca();
+});
+painelBusca.addEventListener('click', ({ target }) => {
+  const exemplo = target.closest('[data-exemplo]');
+  if (exemplo) {
+    campoBusca.value = exemplo.dataset.exemplo;
+    campoBusca.focus();
+    mostrarBusca();
+    return;
+  }
+  const resultado = target.closest('a');
+  if (!resultado) return;
+  fecharBusca();
+  if (location.hash === resultado.hash) {
+    exibirSelecao();
+    $('#ficha-selecionada h2')?.focus();
+    $('#ficha-selecionada').scrollIntoView();
+  }
+});
+document.addEventListener('click', (event) => {
+  if (!event.composedPath().includes($('#busca-global'))) fecharBusca();
+});
+$('#busca-global').addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && !painelBusca.hidden) {
+    event.preventDefault();
+    campoBusca.focus();
+    fecharBusca();
+  }
+});
 
 try {
   const resposta = await fetch('catalogo.json');
