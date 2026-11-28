@@ -94,7 +94,7 @@ function filtrosFilmes(estado) {
       <div class="advanced">
         ${select('tipo', 'Tipo', [['', 'Filmes e séries'], ['filme', 'Somente filmes'], ['serie', 'Somente séries']], estado)}
         ${select('servico', 'Minhas assinaturas', [['', 'Todos os serviços'], ...dados.familia.assinaturasVideo.map((nome) => [nome, nome])], estado)}
-        ${select('clima', 'Clima', [['', 'Qualquer clima'], ['leve', 'Leve'], ['ação', 'Ação'], ['inventivo', 'Inventivo'], ['emocionante', 'Emocionante'], ['aventura', 'Aventura']], estado)}
+        ${select('clima', 'Clima', [['', 'Qualquer clima'], ['leve', 'Leve'], ['ação', 'Ação'], ['inventivo', 'Inventivo'], ['emocionante', 'Emocionante'], ['aventura', 'Aventura'], ['humor absurdo', 'Humor absurdo']], estado)}
         ${toggle('aceitarIdade', 'Incluir faixas etárias a revisar', estado)}
       </div>
     </details>

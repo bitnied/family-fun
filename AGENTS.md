@@ -34,7 +34,7 @@ Leia este guia e [PREFERENCIAS.md](PREFERENCIAS.md) antes de sugerir ou editar. 
 - Catálogo — [Fonte](URL) · consulta em AAAA-MM-DD
 ```
 
-Use `#Luna-Elisa-Tiago`, `#Elisa-Tiago` ou `#Tiago`. Quando faltarem informações sobre a companhia para uma adição, confirme com a família. Para a ficha editorial, use como chave o cabeçalho completo, incluindo ano e temporada quando houver.
+Use `#Luna-Elisa-Tiago`, `#Luna-Tiago`, `#Elisa-Tiago` ou `#Tiago`. Quando faltarem informações sobre a companhia para uma adição, confirme com a família. Para a ficha editorial, use como chave o cabeçalho completo, incluindo ano e temporada quando houver.
 
 ## Videogames
 

@@ -13,6 +13,7 @@ MULTIPLAYER = RAIZ / "referencias/multiplayer-games/data/games.json"
 LINK = re.compile(r"\[([^\]]+)\]\((https://[^\s)]+)\)")
 GRUPOS = {
     "Luna-Elisa-Tiago": ["luna", "elisa", "tiago"],
+    "Luna-Tiago": ["luna", "tiago"],
     "Elisa-Tiago": ["elisa", "tiago"],
     "Tiago": ["tiago"],
 }

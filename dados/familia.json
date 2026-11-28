@@ -1,6 +1,6 @@
 {
   "pessoas": [
-    {"id": "tiago", "nome": "Tiago", "idade": 43, "autores": ["Machado de Assis", "Haruki Murakami", "Franz Kafka", "Chico Buarque"], "filmes": ["inventivo", "emocionante"], "jogos": ["coop", "criativo"]},
+    {"id": "tiago", "nome": "Tiago", "idade": 43, "autores": ["Machado de Assis", "Haruki Murakami", "Franz Kafka", "Chico Buarque"], "filmes": ["inventivo", "emocionante", "humor absurdo"], "criadoresFavoritos": ["Charlie Kaufman", "Spike Jonze", "Nathan Fielder"], "jogos": ["coop", "criativo"]},
     {"id": "elisa", "nome": "Elisa", "idade": 41, "autores": ["Machado de Assis"], "filmes": ["ação", "direção"], "jogos": ["coop", "personagens"]},
     {"id": "luna", "nome": "Luna", "idade": 9, "filmes": ["aventura", "leve"], "jogos": ["coop"]}
   ],

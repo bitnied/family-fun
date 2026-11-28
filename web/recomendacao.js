@@ -17,7 +17,8 @@ function ordenarPorCritica(itens, ficha = (item) => item) {
 function combinaFilme(filme, pessoas, familia, aceitarIdade) {
   const menor = familia.pessoas.find((pessoa) => pessoas.includes(pessoa.id) && pessoa.id === 'luna');
   if (menor) {
-    return filme.pessoas.includes('luna') && (aceitarIdade || (filme.idade != null && filme.idade <= menor.idade));
+    return pessoas.every((id) => filme.pessoas.includes(id))
+      && (aceitarIdade || (filme.idade != null && filme.idade <= menor.idade));
   }
   if (pessoas.length === 0) return true;
   if (pessoas.length === 2) return pessoas.every((id) => filme.pessoas.includes(id));
@@ -31,7 +32,7 @@ export function separarFilmes(dados, estado) {
   const ordem = dados.ordemFilmes[pessoas.join('-')] || [];
   const gostos = grupo.flatMap((pessoa) => pessoa.filmes);
   const busca = normalizar(estado.busca.trim());
-  const achou = (filme) => normalizar(filme.titulo + ' ' + (filme.direcao || '')).includes(busca);
+  const achou = (filme) => normalizar([filme.titulo, filme.tituloOriginal, filme.direcao].join(' ')).includes(busca);
   const filtrar = (filme) => !filme.concluido && achou(filme)
     && (!estado.gratis || semCusto(filme.acesso))
     && (!estado.servico || filme.servicos.includes(estado.servico))

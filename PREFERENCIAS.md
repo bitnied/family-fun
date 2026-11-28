@@ -2,7 +2,7 @@
 
 Os perfis, idades de referência, assinaturas e controles estão em [dados/familia.json](dados/familia.json). As idades refletem o contexto informado em 27/11/2026.
 
-- Tiago gosta de jogos cooperativos criativos e filmes com profundidade emocional e narrativa incomum.
+- Tiago gosta de jogos cooperativos criativos e filmes com profundidade emocional e narrativa incomum. Adora os trabalhos de Charlie Kaufman, Spike Jonze e Nathan Fielder, além das paródias absurdas da época de *Apertem os Cintos, o Piloto Sumiu!*.
 - Elisa gosta de filmes de ação intensos com direção marcante e de jogos cooperativos com personagens cativantes.
 - Tiago e Elisa adoram Machado de Assis. Os autores favoritos de Tiago são Machado de Assis, Haruki Murakami, Franz Kafka e Chico Buarque.
 - Para escutar no Audible, dê prioridade a audiolivros e séries em áudio incluídos na assinatura mensal. Para ler, considere edições Kindle da Amazon Brasil.

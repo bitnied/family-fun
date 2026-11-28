@@ -6,6 +6,8 @@ Os títulos para assistir seguem a nota do IMDb em ordem decrescente. Use as has
 
 ## Para assistir
 
+Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Matrix Revolutions** e **De Volta para o Futuro → De Volta para o Futuro II → De Volta para o Futuro III**. Confira a classificação de cada filme na ficha.
+
 ### Família Soprano (1999)
 
 - HBO Max (incluído na assinatura)
@@ -55,6 +57,14 @@ Os títulos para assistir seguem a nota do IMDb em ordem decrescente. Use as has
 - #Elisa-Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/filme/goodfellas) · consulta em 2026-11-25
 
+### Matrix (1999)
+
+- HBO Max (incluído na assinatura)
+- IMDb — 8,7/10
+- Direção — Lana Wachowski e Lilly Wachowski
+- #Luna-Tiago
+- Catálogo — [JustWatch Brasil](https://br.justwatch.com/br/filme/matrix) · consulta em 2026-11-28
+
 ### Planeta dos Abutres (2023)
 
 - HBO Max (incluído na assinatura)
@@ -63,13 +73,21 @@ Os títulos para assistir seguem a nota do IMDb em ordem decrescente. Use as has
 - #Elisa-Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/serie/scavengers-reign) · consulta em 2026-11-25
 
+### O Ensaio (2022)
+
+- HBO Max (incluído na assinatura)
+- IMDb — 8,5/10
+- Direção — Nathan Fielder
+- #Tiago
+- Catálogo — [HBO Max](https://www.hbomax.com/br/pt/show/609d8b4c-f0a6-4a5d-b9d3-bb0f2e207efb) · consulta em 2026-11-28
+
 ### De Volta para o Futuro (1985)
 
 - Telecine ou Universal+ pelo Prime Video (canais adicionais). Aluguel na Apple TV Store ou Amazon Video.
 - IMDb — 8,5/10
 - Direção — Robert Zemeckis
-- #Luna-Elisa-Tiago
-- Catálogo — [Fonte](https://www.justwatch.com/br/filme/de-volta-para-o-futuro) · consulta em 2026-11-25
+- #Luna-Tiago
+- Catálogo — [Prime Video](https://www.primevideo.com/-/pt/detail/0I1BQWAZR1UCT8MQWMGZ1J3O6O?tr=br) · consulta em 2026-11-28
 
 ### Homem-Aranha: No Aranhaverso (2018)
 
@@ -199,6 +217,22 @@ Os títulos para assistir seguem a nota do IMDb em ordem decrescente. Use as has
 - #Elisa-Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/filme/dunkirk) · consulta em 2026-11-25
 
+### De Volta para o Futuro II (1989)
+
+- Telecine ou Universal+ pelo Prime Video (canais adicionais). Aluguel na Apple TV Store ou Amazon Video.
+- IMDb — 7,8/10
+- Direção — Robert Zemeckis
+- #Luna-Tiago
+- Catálogo — [Prime Video](https://www.primevideo.com/-/pt/detail/0NU6XFILW3TI4JVGNRUTQUQDDS?tr=br) · consulta em 2026-11-28
+
+### Os Caça-Fantasmas (1984)
+
+- HBO Max (incluído na assinatura)
+- IMDb — 7,8/10
+- Direção — Ivan Reitman
+- #Tiago
+- Catálogo — [HBO Max](https://www.hbomax.com/br/pt/movie/56592450-70ff-4eb0-918b-f00737394d0d) · consulta em 2026-11-28
+
 ### Playtime: Tempo de Diversão (1967)
 
 - NetMovies (grátis com anúncios) ou Looke (assinatura).
@@ -255,6 +289,22 @@ Os títulos para assistir seguem a nota do IMDb em ordem decrescente. Use as has
 - #Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/filme/sr-ninguem) · consulta em 2026-11-25
 
+### Beastie Boys Story (2020)
+
+- Apple TV (incluído na assinatura)
+- IMDb — 7,7/10
+- Direção — Spike Jonze
+- #Tiago
+- Catálogo — [Apple TV](https://tv.apple.com/br/movie/beastie-boys-story/umc.cmc.6d0mrskjsusw2jd2d228p88c2) · consulta em 2026-11-28
+
+### Apertem os Cintos, o Piloto Sumiu! (1980)
+
+- Aluguel ou compra digital na Apple TV Store e Amazon Video.
+- IMDb — 7,7/10
+- Direção — Jim Abrahams, David Zucker e Jerry Zucker
+- #Tiago
+- Catálogo — [JustWatch Brasil](https://br.justwatch.com/br/filme/apertem-os-cintos-o-piloto-sumiu) · consulta em 2026-11-28
+
 ### Uma Batalha Após a Outra (2025)
 
 - HBO Max (incluído na assinatura)
@@ -278,6 +328,22 @@ Os títulos para assistir seguem a nota do IMDb em ordem decrescente. Use as has
 - Direção — Mary Harron
 - #Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/filme/psicopata-americano) · consulta em 2026-11-25
+
+### Adaptação (2002)
+
+- HBO Max (incluído na assinatura)
+- IMDb — 7,6/10
+- Direção — Spike Jonze
+- #Tiago
+- Catálogo — [HBO Max](https://www.hbomax.com/br/pt/movie/afa5409d-6ca5-4adb-bad8-7746f21828a6) · consulta em 2026-11-28
+
+### Corra que a Polícia Vem Aí! (1988)
+
+- Paramount+ pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.
+- IMDb — 7,6/10
+- Direção — David Zucker
+- #Tiago
+- Catálogo — [JustWatch Brasil](https://br.justwatch.com/br/filme/corra-que-a-policia-vem-ai) · consulta em 2026-11-28
 
 ### Os Dinossauros (2026)
 
@@ -327,6 +393,14 @@ Os títulos para assistir seguem a nota do IMDb em ordem decrescente. Use as has
 - #Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/filme/perfume-the-story-of-a-murderer) · consulta em 2026-11-25
 
+### De Volta para o Futuro III (1990)
+
+- Telecine ou Universal+ pelo Prime Video (canais adicionais). Aluguel na Apple TV Store ou Amazon Video.
+- IMDb — 7,5/10
+- Direção — Robert Zemeckis
+- #Luna-Tiago
+- Catálogo — [JustWatch Brasil](https://br.justwatch.com/br/filme/de-volta-para-o-futuro-iii) · consulta em 2026-11-28
+
 ### Trama Fantasma (2017)
 
 - Telecine pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.
@@ -358,6 +432,22 @@ Os títulos para assistir seguem a nota do IMDb em ordem decrescente. Use as has
 - Direção — Tylor Norwood
 - #Elisa-Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/filme/robins-wish) · consulta em 2026-11-25
+
+### Matrix Reloaded (2003)
+
+- HBO Max (incluído na assinatura)
+- IMDb — 7,2/10
+- Direção — Lana Wachowski e Lilly Wachowski
+- #Luna-Tiago
+- Catálogo — [HBO Max](https://www.hbomax.com/br/pt/movie/15f1f852-5a97-4e78-b509-e045dbc1ba37) · consulta em 2026-11-28
+
+### Ultra Secreto (1984)
+
+- Aluguel ou compra digital na Apple TV Store e Amazon Video.
+- IMDb — 7,2/10
+- Direção — Jim Abrahams, David Zucker e Jerry Zucker
+- #Tiago
+- Catálogo — [JustWatch Brasil](https://br.justwatch.com/br/filme/ultra-secreto) · consulta em 2026-11-28
 
 ### Uma Babá Quase Perfeita (1993)
 
@@ -398,6 +488,14 @@ Os títulos para assistir seguem a nota do IMDb em ordem decrescente. Use as has
 - Direção — James Hawes e outros
 - #Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/serie/snowpiercer) · consulta em 2026-11-25
+
+### Matrix Revolutions (2003)
+
+- HBO Max (incluído na assinatura)
+- IMDb — 6,8/10
+- Direção — Lana Wachowski e Lilly Wachowski
+- #Luna-Tiago
+- Catálogo — [HBO Max](https://www.hbomax.com/br/pt/movie/7f34ec0d-34d9-42bb-96ac-251a42009f2d) · consulta em 2026-11-28
 
 ### O Senhor das Moscas (2026)
 
@@ -446,6 +544,14 @@ Os títulos para assistir seguem a nota do IMDb em ordem decrescente. Use as has
 - Direção — Fede Álvarez
 - #Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/filme/a-morte-do-demonio) · consulta em 2026-11-25
+
+### Estou Pensando em Acabar com Tudo (2020)
+
+- Netflix (incluído na assinatura)
+- IMDb — 6,5/10
+- Direção — Charlie Kaufman
+- #Tiago
+- Catálogo — [Netflix](https://www.netflix.com/br/title/80211559) · consulta em 2026-11-28
 
 ### Orion e o Escuro (2024)
 
