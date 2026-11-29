@@ -103,6 +103,12 @@ def indice_deku(lista):
             indice.setdefault(identificador, []).append(item)
     return indice
 
+def assinatura_ativa(servico, familia):
+    if not servico:
+        return False
+    nome = "PlayStation Plus" if servico.startswith("PlayStation Plus") else servico
+    return any(ativa.startswith(nome) for ativa in familia["assinaturasJogos"])
+
 def jogos(familia):
     origem = carregar(MULTIPLAYER)
     editorial = carregar(CAMINHO_DADOS / "jogos.json")
@@ -129,18 +135,33 @@ def jogos(familia):
             "controle": "celular" if importado.get("phoneController") else "individual",
             "setup": importado.get("setupRecipe", ""),
             "aConfirmar": True,
+            "multiplayer": "local",
+            "conexao": "dispositivos" if importado.get("phoneController") else "console",
         }
+        modos = list(ficha.get("modos", [modo_base] if modo_base["max"] else []))
+        if "online" in importado.get("multiplayerModes", []) and not any(m.get("multiplayer") == "online" for m in modos):
+            modos.append({
+                "plataformas": modo_base["plataformas"], "multiplayer": "online", "conexao": "internet",
+                "min": max(2, importado.get("playersMin") or 2), "max": importado.get("playersMax") or 0,
+                "controle": "dispositivos", "aConfirmar": True,
+                "setup": "Modo online da referência importada. Confiram a edição, os participantes, as cópias e a assinatura para jogar pela internet.",
+            })
         saida_modos = []
-        for modo in ficha.get("modos", [modo_base]):
+        for modo in modos:
             for plataforma in modo["plataformas"]:
                 acesso = modo.get("acesso")
-                if acesso != "gratis" and plataforma in possuidas:
+                plataformas_licenca = modo.get("licencaPlataformas", [plataforma])
+                if acesso != "gratis" and any(id_p in possuidas for id_p in plataformas_licenca):
                     acesso = "tenho"
+                elif acesso == "incluido" and not assinatura_ativa(modo.get("servico", ""), familia):
+                    acesso = "assinatura"
                 elif not acesso:
                     acesso = "edicao" if licencas and any(not i.get("platform") for i in licencas) else "comprar"
                 saida_modos.append({
                     **{k: v for k, v in modo.items() if k != "plataformas"},
                     "plataforma": plataforma, "acesso": acesso,
+                    "custoOnline": bool(modo.get("assinaturaOnline") and not assinatura_ativa(modo["assinaturaOnline"], familia))
+                    or (modo.get("multiplayer") == "online" and modo.get("aConfirmar", False)),
                     "fonte": modo.get("fonte") or ficha.get("fonte") or importado.get("links", {}).get("eshop")
                     or importado.get("links", {}).get("official") or f"https://www.dekudeals.com/search?q={id_jogo}",
                     "data": modo.get("data") or ficha.get("data")

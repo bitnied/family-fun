@@ -76,7 +76,10 @@ details[open] > summary::after { content: "−" !important; }
 .steppers input { width: 4.5rem; appearance: textfield; }
 .steppers input::-webkit-inner-spin-button { appearance: none; }
 .game-toggles { display: flex; flex-wrap: wrap; gap: .15rem 1.1rem; margin-top: .5rem; }
-.help { color: var(--muted); font-size: .9rem; margin: .35rem 0 0; }
+.platform-filters { margin-top: 1rem; }
+.multiplayer-filters { display: flex; flex-wrap: wrap; align-items: end; gap: .5rem 1.2rem; margin-top: 1rem; }
+.multiplayer-filters .field { width: min(100%, 260px); }
+.help { color: var(--muted); font-size: .9rem; margin: .35rem 0 0; overflow-wrap: anywhere; }
 .section { margin-block: 1.8rem 2.35rem; }
 .section-head { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: .6rem 1rem; margin-bottom: .85rem; }
 .section-head h2 { font-size: clamp(1.45rem, 3vw, 1.95rem); margin: 0; }

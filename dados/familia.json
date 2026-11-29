@@ -5,7 +5,8 @@
     {"id": "luna", "nome": "Luna", "idade": 9, "filmes": ["aventura", "leve"], "jogos": ["coop"]}
   ],
   "assinaturasVideo": ["Apple TV", "Prime Video", "Netflix", "HBO Max"],
-  "assinaturasJogos": ["Netflix", "PlayStation Plus Premium"],
+  "assinaturasJogos": ["Netflix"],
+  "filtros": {"restringirIdade": false},
   "regiao": "Brasil",
   "plataformas": {
     "switch2": {"nome": "Switch 2", "controles": 8},

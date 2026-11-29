@@ -80,18 +80,24 @@ export function interpretarBusca(entrada) {
     filtros.tempo = Number(duracao[1]) * (horas ? 60 : 1) + Number(duracao[2] || 0);
     if (duracao[0].startsWith('menos de')) filtros.tempo = Math.max(1, filtros.tempo - 1);
   }
-  const [jogadores] = extrair(/\b(?:(?:para|pra|com)\s+)?(\d{1,3})\s+(?:jogadores?|pessoas?)\b/g);
-  if (jogadores) filtros.numero = Math.max(1, Math.min(100, Number(jogadores[1])));
+  const [jogadores] = extrair(/\b(?:(?:para|pra|com)\s+)?(\d{1,3}|dois|duas)\s+(?:jogadores?|pessoas?)\b/g);
+  if (jogadores) filtros.numero = Math.max(1, Math.min(100, /dois|duas/.test(jogadores[1]) ? 2 : Number(jogadores[1])));
   if (!filtros.numero && (filtros.secao === 'jogos' || filtros.plataformas)) {
     const [grupo] = extrair(/\b(?:para|pra|com)\s+(\d{1,3})\b/g);
     if (grupo) filtros.numero = Math.max(1, Math.min(100, Number(grupo[1])));
   }
-  for (const [, id] of extrair(/\b(?:com|para|pra)\s+(?:(?:a|o)\s+)?(luna|tiago|elisa)\b/g)) filtros.pessoas.add(id);
+  for (const [, id] of extrair(/\b(luna|tiago|elisa)\b/g)) filtros.pessoas.add(id);
   filtros.gratis = extrair(/\b(?:sem custo(?: extra)?|sem pagar(?: a mais)?|gratuit[oa]s?|inclu[ií]d[oa]s?|gratis)\b/g).length > 0;
   filtros.celular = extrair(/\b(?:com|pelo) (?:o )?celular(?: como controle)?\b/g).length > 0;
   filtros.soCoop = extrair(/\b(?:cooperativ[oa]s?|co[\s-]?op)\b/g).length > 0;
+  filtros.gameshare = extrair(/\bgame\s*share(?:\s+local)?\b/g).length > 0;
+  if (filtros.gameshare) filtros.multiplayer = 'local';
+  if (filtros.secao === 'jogos' || filtros.plataformas || filtros.soCoop || filtros.gameshare) {
+    const [modo] = extrair(/\b(?:multiplayer\s+)?(local|online)\b/g);
+    if (modo) filtros.multiplayer = modo[1];
+  }
   filtros.texto = chaves(texto).filter((palavra) => !palavrasVazias.has(palavra)).join(' ');
   const temPedido = entrada.trim().length >= 2 && (filtros.texto || filtros.secao || filtros.plataformas
-    || filtros.servico || filtros.numero || filtros.tempo || filtros.pessoas.size || filtros.gratis || filtros.soCoop || filtros.celular);
+    || filtros.servico || filtros.numero || filtros.tempo || filtros.pessoas.size || filtros.gratis || filtros.soCoop || filtros.celular || filtros.gameshare);
   return temPedido ? filtros : null;
 }

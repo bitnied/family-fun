@@ -28,8 +28,8 @@ const titulos = {
 };
 const elementos = $('#app');
 const estados = {
-  filmes: { pessoas: new Set(['tiago', 'elisa', 'luna']), gratis: true, aceitarIdade: false, aba: 'companhia', busca: '', tipo: '', servico: '', tempo: 0, ordenacao: 'imdb', clima: '', offset: 0, limite: 12 },
-  jogos: { pessoas: new Set(), gratis: false, aceitarIdade: false, aba: 'encaixe', busca: '', numero: 4, leo: '', iniciantes: false, todos: false, soCoop: false, celular: false, plataforma: '', tempo: 0, ordenacao: 'critica', offset: 0, limite: 12 },
+  filmes: { pessoas: new Set(['tiago', 'elisa', 'luna']), gratis: true, restringirIdade: false, aba: 'companhia', busca: '', tipo: '', servico: '', tempo: 0, ordenacao: 'imdb', clima: '', offset: 0, limite: 12 },
+  jogos: { pessoas: new Set(), gratis: false, restringirIdade: false, aba: 'encaixe', busca: '', numero: 4, leo: '', iniciantes: false, todos: false, soCoop: false, celular: false, plataformas: new Set(), multiplayer: '', gameshare: false, tempo: 0, ordenacao: 'critica', offset: 0, limite: 12 },
   leitura: { pessoas: new Set(), gratis: true, formato: '', ordenacao: '', aba: 'companhia', busca: '', offset: 0, limite: 12 },
 };
 let pagina = '';
@@ -154,6 +154,11 @@ function pessoas(estado) {
   return dados.familia.pessoas.map(({ id, nome }) => chip('pessoa', id, nome, estado.pessoas.has(id))).join('');
 }
 
+function filtroIdade(estado) {
+  const luna = dados.familia.pessoas.find((pessoa) => pessoa.id === 'luna');
+  return toggle('restringirIdade', `Restringir à idade da Luna (${luna.idade} anos)`, estado);
+}
+
 function badge(texto, classe = '') {
   return texto ? `<span class="badge ${classe}">${escapar(texto)}</span>` : '';
 }
@@ -171,7 +176,7 @@ function filtrosFilmes(estado) {
         ${select('tipo', 'Tipo', [['', 'Filmes e séries'], ['filme', 'Somente filmes'], ['serie', 'Somente séries']], estado)}
         ${select('servico', 'Minhas assinaturas', [['', 'Todos os serviços'], ...dados.familia.assinaturasVideo.map((nome) => [nome, nome])], estado)}
         ${select('clima', 'Clima', [['', 'Qualquer clima'], ['leve', 'Leve'], ['ação', 'Ação'], ['inventivo', 'Inventivo'], ['emocionante', 'Emocionante'], ['aventura', 'Aventura'], ['humor absurdo', 'Humor absurdo']], estado)}
-        ${toggle('aceitarIdade', 'Incluir faixas etárias a revisar', estado)}
+        ${filtroIdade(estado)}
       </div>
     </details>
   </section>`;
@@ -200,14 +205,25 @@ function filtrosJogos(estado) {
       ${toggle('todos', 'Todos na partida', estado)}
     </div>
     ${filtrosRapidos(estado, temposJogos, [['critica', 'Metacritic'], ['', 'Para o grupo']])}
+    <fieldset class="platform-filters"><legend>Plataformas</legend>
+      <div class="chips">
+        ${chip('plataforma', '', 'Todos os aparelhos', !estado.plataformas.size)}
+        ${Object.entries(dados.familia.plataformas).map(([id, info]) => chip('plataforma', id, info.nome, estado.plataformas.has(id))).join('')}
+      </div>
+      <p class="help">Selecione uma ou mais plataformas. Sem seleção, entram todos os aparelhos.</p>
+    </fieldset>
+    <div class="multiplayer-filters">
+      ${select('multiplayer', 'Multiplayer', [['', 'Local e online'], ['local', 'Local'], ['online', 'Online']], estado)}
+      ${toggle('gameshare', 'GameShare local · Switch 2 + Switch 1', estado)}
+    </div>
+    <p class="help">GameShare usa os dois consoles próximos, com uma cópia no Switch 2. Inclua os dois aparelhos ou selecione todos.</p>
     <details class="more">
       <summary>${icon('sliders')} Mais filtros</summary>
       <div class="advanced">
-        ${select('plataforma', 'Plataforma', [['', 'Todos os aparelhos'], ...Object.entries(dados.familia.plataformas).map(([id, info]) => [id, info.nome])], estado)}
         ${toggle('celular', 'Celular como controle', estado)}
         ${toggle('soCoop', 'Só cooperativos', estado)}
         ${toggle('gratis', 'Sem custo extra', estado)}
-        ${toggle('aceitarIdade', 'Incluir faixas etárias a revisar', estado)}
+        ${filtroIdade(estado)}
       </div>
     </details>
   </section>`;
@@ -279,19 +295,26 @@ function filmeCard(filme, destaque, index) {
 
 function vagas(modo) {
   const q = capacidade(modo, dados.familia.plataformas[modo.plataforma]);
-  if (modo.aConfirmar) return q ? `Até ${q} locais · a confirmar` : 'Modo local a confirmar';
+  if (modo.aConfirmar) return q ? `Até ${q} · a confirmar` : 'Participantes a confirmar';
   if (q === Infinity) return 'Equipe sem limite fixo';
   return `${modo.min === q ? q : `${modo.min}–${q}`} ${q === 1 ? 'jogador' : 'jogadores'}`;
 }
 
+function multiplayerNome(modo) {
+  if (modo.gameshare) return 'Local · GameShare · Switch 2 + Switch 1';
+  if (modo.multiplayer === 'online') return 'Online · pela internet';
+  return modo.conexao === 'sem-fio' ? 'Local · entre consoles' : modo.conexao === 'dispositivos' ? 'Local · dispositivos do grupo' : 'Local · mesmo console';
+}
+
 function descricaoModo(modo) {
   const dispositivo = dados.familia.plataformas[modo.plataforma].nome;
-  return pontos(dispositivo, vagas(modo), modo.aConfirmar ? '' : controleNome[modo.controle], modo.servico || acessoNome[modo.acesso]);
+  return `${pontos(dispositivo, multiplayerNome(modo), vagas(modo), modo.aConfirmar ? '' : controleNome[modo.controle], acessoNome[modo.acesso], modo.servico,
+    modo.assinaturaOnline ? `${modo.assinaturaOnline} para jogar online` : '')}${modo.setup ? `<br>${escapar(modo.setup)}` : ''} ${link(modo.fonte, 'Fonte')}${modo.data ? ` · ${escapar(dataBR(modo.data))}` : ''}`;
 }
 
 function jogoCard({ jogo, modo, modos, encaixe, minutos }, destaque, index) {
   const rotulo = encaixe === 'todos' ? (modo.turnos ? 'Todos, por turnos' : 'Todos na partida') : encaixe === 'rodizio' ? 'Dá para revezar' : 'Confira o modo';
-  const acesso = modo.acesso === 'incluido' ? `Incluído · ${modo.servico}` : acessoNome[modo.acesso];
+  const acesso = modo.acesso === 'incluido' ? `Incluído · ${modo.servico}` : modo.acesso === 'assinatura' ? `Requer ${modo.servico || 'assinatura'}` : acessoNome[modo.acesso];
   const consulta = modo.acesso === 'tenho' || modo.acesso === 'edicao' ? dados.deku.consultadoEm : modo.data;
   const outros = modos.filter((opcao) => opcao !== modo);
   return `<article class="card" data-id="${jogo.id}" data-rank="${index}" data-fit="${encaixe}">
@@ -300,13 +323,14 @@ function jogoCard({ jogo, modo, modos, encaixe, minutos }, destaque, index) {
       ${destaque ? '' : `<p class="eyebrow">${escapar(jogo.lancado ? rotulo : 'Lançamento a confirmar')}</p>`}
       <h3>${escapar(jogo.titulo)}</h3>
       <div class="badges">${badge(vagas(modo))}${badge(minutos ? `${modo.tempo.estimativa || encaixe === 'rodizio' ? '≈ ' : ''}${minutosTexto(minutos)}` : '')}${badge(notaCritica(jogo.critica))}${badge(idade(jogo.idade))}${badge(acesso, semCusto(modo.acesso) ? 'ready' : 'caution')}${badge(jogo.desejado ? 'Na lista de desejos' : '')}</div>
-      <p class="availability">${pontos(dados.familia.plataformas[modo.plataforma].nome, modo.aConfirmar ? '' : controleNome[modo.controle])}</p>
+      <p class="availability">${pontos(dados.familia.plataformas[modo.plataforma].nome, multiplayerNome(modo), modo.aConfirmar ? '' : controleNome[modo.controle])}</p>
+      ${modo.assinaturaOnline ? `<p class="reason">${escapar(modo.assinaturaOnline)} para jogar online${modo.custoOnline ? ' · assinatura não registrada como ativa' : ''}.</p>` : ''}
       ${jogo.motivo ? `<p class="reason">${escapar(jogo.motivo)}</p>` : ''}
       ${encaixe === 'rodizio' || estados.jogos.leo === 'turnos' ? `<p class="reason">${escapar(modo.rodadas || '')}</p>` : ''}
       <details>
         <summary>Como jogar</summary>
         <p>${escapar(modo.setup || 'Consulte a fonte para conferir o modo e os controles.')}</p>
-        ${modo.aConfirmar ? '<p>Ficha importada. Confira o modo local e a disponibilidade na loja.</p>' : ''}
+        ${modo.aConfirmar ? '<p>Modo importado, a confirmar. Confira os participantes, os aparelhos e a disponibilidade na fonte.</p>' : ''}
         ${modo.controle === 'individual' && dados.familia.plataformas[modo.plataforma].controles == null ? '<p>Confiram quantos controles compatíveis estão disponíveis.</p>' : ''}
         ${modo.rodadas && encaixe !== 'rodizio' && estados.jogos.leo !== 'turnos' ? `<p>${escapar(modo.rodadas)}</p>` : ''}
         ${jogo.acessibilidade ? `<p>${escapar(jogo.acessibilidade)}</p>` : ''}
@@ -418,7 +442,7 @@ function resultadoSelecionado() {
   if (pagina === 'filmes' || pagina === 'leitura') {
     return dados[pagina].find((ficha) => ficha.id === tituloSelecionado);
   }
-  return separarJogos(dados, { ...estados.jogos, busca: '', pessoas: new Set(), plataforma: '', gratis: false,
+  return separarJogos(dados, { ...estados.jogos, busca: '', pessoas: new Set(), plataformas: new Set(), multiplayer: '', gameshare: false, gratis: false,
     tempo: 0, celular: false, soCoop: false, aba: 'acervo' }).lista.find(({ jogo }) => jogo.id === tituloSelecionado);
 }
 
@@ -489,6 +513,12 @@ elementos.addEventListener('click', (event) => {
       else estado.pessoas.add(value);
       trocarPressionado(botao, estado.pessoas.has(value));
       if (pagina === 'jogos' && estado.pessoas.size > estado.numero) novoTamanho(estado, estado.pessoas.size);
+    } else if (action === 'plataforma') {
+      if (!value) estado.plataformas.clear();
+      else if (estado.plataformas.has(value)) estado.plataformas.delete(value);
+      else estado.plataformas.add(value);
+      document.querySelectorAll('[data-action="plataforma"]').forEach((no) => trocarPressionado(no,
+        no.dataset.value ? estado.plataformas.has(no.dataset.value) : !estado.plataformas.size));
     } else if (action === 'aba' || action === 'leo') {
       estado[action] = action === 'leo' && estado[action] === value ? '' : value;
       document.querySelectorAll(`[data-action="${action}"]`).forEach((no) => trocarPressionado(no, no.dataset.value === estado[action]));
@@ -507,6 +537,13 @@ function ajustarFiltro(event) {
   if (chave === 'numero') novoTamanho(estado, Math.max(estado.pessoas.size, Number(campo.value) || estado.numero));
   else if (campo.type === 'checkbox') estado[chave] = campo.checked;
   else estado[chave] = chave === 'tempo' ? Number(campo.value) : campo.value;
+  if (chave === 'gameshare' && estado.gameshare) {
+    estado.multiplayer = 'local';
+    $('[data-setting="multiplayer"]').value = 'local';
+  } else if (chave === 'multiplayer' && estado.multiplayer === 'online') {
+    estado.gameshare = false;
+    $('[data-setting="gameshare"]').checked = false;
+  }
   estado.offset = 0;
   estado.limite = 12;
   atualizarResultados();
@@ -599,6 +636,7 @@ try {
   const resposta = await fetch('catalogo.json');
   if (!resposta.ok) throw new Error(`HTTP ${resposta.status}`);
   dados = await resposta.json();
+  estados.filmes.restringirIdade = estados.jogos.restringirIdade = dados.familia.filtros?.restringirIdade ?? false;
   mudarPagina();
   addEventListener('hashchange', mudarPagina);
 } catch (erro) {

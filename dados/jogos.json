@@ -21,7 +21,9 @@
             "minutos": 20,
             "contexto": "Sessão curta do modo Disputa em Equipes.",
             "fonte": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Everybody-1-2-Switch--2392520.html"
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "dispositivos"
         },
         {
           "plataformas": [
@@ -37,7 +39,9 @@
             "minutos": 20,
             "contexto": "Sessão curta do modo Disputa em Equipes.",
             "fonte": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Everybody-1-2-Switch--2392520.html"
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
         }
       ],
       "fonte": "https://www.nintendo.com/us/store/products/everybody-1-2-switch-switch/",
@@ -64,7 +68,9 @@
             "minutos": 10,
             "contexto": "Estimativa para uma partida curta, incluindo instruções.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
         }
       ],
       "fonte": "https://www.nintendo.com/us/store/products/12-orbits-switch/",
@@ -92,7 +98,9 @@
             "minutos": 20,
             "contexto": "Estimativa para uma partida curta no boliche ou arco e flecha, conforme regras e número de jogadores.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
         }
       ],
       "fonte": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71856/p/1095/c/871",
@@ -118,7 +126,9 @@
             "minutos": 10,
             "contexto": "Estimativa para uma partida com poucas rodadas.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
         }
       ],
       "fonte": "https://www.nintendo.com/pt-br/store/products/boomerang-fu-switch/",
@@ -147,7 +157,9 @@
             "minutos": 15,
             "contexto": "Estimativa para experimentar algumas fases, com pausa entre elas.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
         }
       ],
       "fonte": "https://www.nintendo.com/pt-br/store/products/pico-park-switch/",
@@ -176,7 +188,9 @@
             "minutos": 15,
             "contexto": "Estimativa para experimentar algumas fases, com pausa entre elas.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
         }
       ],
       "fonte": "https://www.nintendo.com/pt-br/store/products/pico-park-2-switch/",
@@ -207,7 +221,9 @@
             "minutos": 10,
             "contexto": "Duração publicada para uma partida.",
             "fonte": "https://www.jackboxgames.com/games/the-jackbox-survey-scramble"
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "dispositivos"
         }
       ],
       "fonte": "https://support.jackboxgames.com/hc/en-us/articles/15794756085015-How-many-players-can-join-each-game"
@@ -231,7 +247,9 @@
             "minutos": 30,
             "contexto": "Estimativa para uma sessão curta. Com mais pessoas, a partida pode demorar mais.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "online",
+          "conexao": "internet"
         }
       ],
       "fonte": "https://garticphone.com/pt"
@@ -259,7 +277,9 @@
             "minutos": 15,
             "contexto": "Estimativa para uma bomba introdutória e a leitura inicial do manual.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
         }
       ],
       "fonte": "https://keeptalkinggame.com/"
@@ -287,7 +307,24 @@
             "minutos": 20,
             "contexto": "Estimativa para uma fase e saída pelo mapa.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
+        },
+        {
+          "plataformas": [
+            "ps5",
+            "ps4"
+          ],
+          "min": 2,
+          "max": 4,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Convidem amigos para a campanha online; requer cópias/licenças e PS Plus para os participantes.",
+          "fonte": "https://store.playstation.com/pt-br/product/UP9000-PPSA01289_00-SACKBOYADVENTURE",
+          "data": "2026-11-28",
+          "assinaturaOnline": "PlayStation Plus"
         }
       ],
       "fonte": "https://store.playstation.com/pt-br/product/UP9000-PPSA01289_00-SACKBOYADVENTURE",
@@ -320,7 +357,9 @@
             "minutos": 15,
             "contexto": "Estimativa para uma cozinha e a pausa entre fases.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "dispositivos"
         },
         {
           "plataformas": [
@@ -339,7 +378,9 @@
             "minutos": 15,
             "contexto": "Estimativa para uma cozinha e a pausa entre fases.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
         },
         {
           "plataformas": [
@@ -355,7 +396,9 @@
             "minutos": 15,
             "contexto": "Estimativa para uma cozinha e a pausa entre fases.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
         }
       ],
       "fonte": "https://www.playstation.com/pt-br/editorial/best-couch-multiplayer-games-ps-plus-game-catalog/",
@@ -383,7 +426,9 @@
             "minutos": 15,
             "contexto": "Estimativa para uma cozinha, incluindo a organização inicial.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
         }
       ],
       "fonte": "https://www.nintendo.com/pt-br/store/products/overcooked-2-switch/",
@@ -413,7 +458,9 @@
             "minutos": 45,
             "contexto": "Estimativa para uma missão curta. Reservem mais tempo para a configuração inicial.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "dispositivos"
         }
       ],
       "fonte": "https://sunderfolk.com/",
@@ -446,7 +493,9 @@
             "minutos": 15,
             "contexto": "Estimativa para uma tentativa curta da torre.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
         },
         {
           "plataformas": [
@@ -463,7 +512,9 @@
             "minutos": 15,
             "contexto": "Estimativa para uma tentativa curta da torre.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
         }
       ],
       "fonte": "https://www.crossyroadcastle.com/",
@@ -493,7 +544,9 @@
             "minutos": 15,
             "contexto": "Estimativa para uma rodada com uma lista de músicas.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "dispositivos"
         }
       ],
       "fonte": "https://apps.apple.com/br/app/songpop-party/id1551639567"
@@ -521,7 +574,9 @@
             "minutos": 20,
             "contexto": "Estimativa para uma partida de três rodadas, com mais tempo se o grupo for grande.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "dispositivos"
         }
       ],
       "fonte": "https://help.netflix.com/pt/node/485833267901029"
@@ -548,7 +603,9 @@
             "minutos": 10,
             "contexto": "Estimativa para uma partida curta de caça-palavras.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "dispositivos"
         }
       ],
       "fonte": "https://help.netflix.com/pt/node/486016964629093"
@@ -575,7 +632,9 @@
             "minutos": 15,
             "contexto": "Estimativa para uma partida curta, escolhendo duas rodadas.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "dispositivos"
         }
       ],
       "fonte": "https://www.netflix.com/tudum/articles/netflix-party-games-play-on-tv",
@@ -604,7 +663,9 @@
             "minutos": 10,
             "contexto": "Estimativa para uma partida curta.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "dispositivos"
         }
       ],
       "fonte": "https://www.netflix.com/tudum/articles/netflix-party-games-play-on-tv"
@@ -631,7 +692,9 @@
             "minutos": 15,
             "contexto": "Estimativa para alguns minijogos avulsos.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "dispositivos"
         }
       ],
       "fonte": "https://help.netflix.com/pt/node/484677684925028"
@@ -657,7 +720,9 @@
             "minutos": 15,
             "contexto": "Estimativa para algumas corridas. Usem uma pista curta para uma sessão rápida.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
         }
       ],
       "fonte": "https://www.nintendo.com/pt-br/store/products/mario-kart-8-deluxe-switch/"
@@ -686,7 +751,55 @@
             "minutos": 45,
             "contexto": "Estimativa para um trecho curto de campanha até um ponto de pausa.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
+        },
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "local",
+          "conexao": "gameshare",
+          "setup": "Dupla com um jogador em cada aparelho. Requer a edição de Split Fiction para Switch 2 no anfitrião; o Switch 1 recebe o jogo sem precisar de outra cópia. No Switch 2, iniciem o GameShare local; no Switch 1, abram GameShare no menu HOME e entrem na sessão. O convidado joga somente durante a sessão.",
+          "fonte": "https://www.nintendo.com/us/store/products/split-fiction-switch-2/",
+          "data": "2026-11-28",
+          "gameshare": true,
+          "aparelhos": [
+            "switch2",
+            "switch1"
+          ]
+        },
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Uma pessoa precisa do jogo completo e a outra pode usar o Passe de Amigo. Requer internet e contas das plataformas.",
+          "fonte": "https://www.ea.com/games/split-fiction/split-fiction/news/out-now-on-nintendo-switch-2",
+          "data": "2026-11-28",
+          "assinaturaOnline": "Nintendo Switch Online"
+        },
+        {
+          "plataformas": [
+            "ps5"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Uma pessoa precisa do jogo completo e a outra pode usar o Passe de Amigo. Requer internet e contas das plataformas.",
+          "fonte": "https://www.ea.com/games/split-fiction/split-fiction/news/out-now-on-nintendo-switch-2",
+          "data": "2026-11-28",
+          "assinaturaOnline": "PlayStation Plus"
         }
       ],
       "fonte": "https://www.ea.com/pt-br/games/split-fiction/split-fiction/features/nintendo-switch-2"
@@ -718,10 +831,410 @@
             "minutos": 45,
             "contexto": "Estimativa para um trecho curto de campanha até um ponto de pausa.",
             "estimativa": true
-          }
+          },
+          "multiplayer": "local",
+          "conexao": "console"
+        },
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "local",
+          "conexao": "gameshare",
+          "setup": "Dupla com um jogador em cada aparelho. Usem a edição para Switch 2. Quem possui a edição de Switch pode obter o upgrade gratuito; uma licença de PS5 não dá esse upgrade. No Switch 2, iniciem o GameShare local; no Switch 1, abram GameShare no menu HOME e entrem na sessão. O convidado joga somente durante a sessão.",
+          "fonte": "https://help.ea.com/pt-br/articles/it-takes-two/it-takes-two/nintendo-switch-two/",
+          "data": "2026-11-28",
+          "gameshare": true,
+          "aparelhos": [
+            "switch2",
+            "switch1"
+          ],
+          "licencaPlataformas": [
+            "switch2",
+            "switch1"
+          ]
+        },
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Convidem a outra pessoa pelo Passe de Amigo; confiram a edição e a compatibilidade entre as plataformas.",
+          "fonte": "https://help.ea.com/pt-br/articles/it-takes-two/it-takes-two/nintendo-switch-two/",
+          "data": "2026-11-28",
+          "assinaturaOnline": "Nintendo Switch Online"
+        },
+        {
+          "plataformas": [
+            "ps5",
+            "ps4"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Convidem a outra pessoa pelo Passe de Amigo; confiram a edição e a compatibilidade entre as plataformas.",
+          "fonte": "https://help.ea.com/pt-br/articles/it-takes-two/it-takes-two/nintendo-switch-two/",
+          "data": "2026-11-28",
+          "assinaturaOnline": "PlayStation Plus"
+        },
+        {
+          "plataformas": [
+            "switch1"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Usem a edição de Switch nos dois aparelhos e convidem pelo Passe de Amigo; a edição de Switch 2 precisa fazer downgrade para jogar online com Switch 1.",
+          "fonte": "https://www.ea.com/games/it-takes-two/it-takes-two/faq",
+          "data": "2026-11-28",
+          "assinaturaOnline": "Nintendo Switch Online"
         }
       ],
       "fonte": "https://help.ea.com/pt-br/articles/it-takes-two/it-takes-two/how-to-play/"
+    },
+    "pokemon-pokopia": {
+      "titulo": "Pokémon Pokopia",
+      "coop": true,
+      "curadoria": 8,
+      "motivo": "Construção e exploração cooperativa para fazer descobertas juntos, sem dividir uma tela.",
+      "fonte": "https://www.nintendo.com/us/store/products/pokemon-pokopia-switch-2/",
+      "data": "2026-11-28",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "local",
+          "conexao": "gameshare",
+          "setup": "Dupla com um jogador em cada aparelho. Requer Pokémon Pokopia para Switch 2. O Switch 1 participa como visitante por GameShare, sem edição própria do jogo. No Switch 2, iniciem o GameShare local; no Switch 1, abram GameShare no menu HOME e entrem na sessão. O convidado joga somente durante a sessão.",
+          "fonte": "https://www.nintendo.com/us/store/products/pokemon-pokopia-switch-2/",
+          "data": "2026-11-28",
+          "gameshare": true,
+          "aparelhos": [
+            "switch2",
+            "switch1"
+          ]
+        },
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 4,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Após liberar as visitas, convidem amigos pela internet. Cada participante usa um Switch 2; Switch 1 participa somente do GameShare local.",
+          "fonte": "https://www.nintendo.com/us/store/products/pokemon-pokopia-switch-2/",
+          "data": "2026-11-28",
+          "assinaturaOnline": "Nintendo Switch Online"
+        }
+      ]
+    },
+    "super-mario-3d-world-plus-bowsers-fury": {
+      "titulo": "Super Mario 3D World + Bowser’s Fury",
+      "coop": true,
+      "curadoria": 9,
+      "qualidades": [
+        "criativo",
+        "personagens"
+      ],
+      "motivo": "Plataformas cooperativas; em Bowser’s Fury, a segunda pessoa ajuda como Bowser Jr.",
+      "fonte": "https://www.nintendo.com/us/store/products/super-mario-3d-world-plus-bowsers-fury-switch/",
+      "data": "2026-11-28",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Na campanha Super Mario 3D World, usem um controle por pessoa; Bowser’s Fury permite dois jogadores.",
+          "fonte": "https://www.nintendo.com/us/store/products/super-mario-3d-world-plus-bowsers-fury-switch/",
+          "data": "2026-11-28"
+        },
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "local",
+          "conexao": "gameshare",
+          "setup": "Dupla com um jogador em cada aparelho. Atualizem o jogo gratuitamente no Switch 2. Escolham Super Mario 3D World ou a dupla Mario e Bowser Jr. em Bowser’s Fury. No Switch 2, iniciem o GameShare local; no Switch 1, abram GameShare no menu HOME e entrem na sessão. O convidado joga somente durante a sessão.",
+          "fonte": "https://www.nintendo.com/us/store/products/super-mario-3d-world-plus-bowsers-fury-switch/",
+          "data": "2026-11-28",
+          "gameshare": true,
+          "aparelhos": [
+            "switch2",
+            "switch1"
+          ]
+        },
+        {
+          "plataformas": [
+            "switch2",
+            "switch1"
+          ],
+          "min": 2,
+          "max": 4,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Em Super Mario 3D World, escolham Local/Online e convidem amigos; cada aparelho precisa de acesso ao jogo. Bowser’s Fury não faz parte deste modo online convencional.",
+          "fonte": "https://www.nintendo.com/us/store/products/super-mario-3d-world-plus-bowsers-fury-switch/",
+          "data": "2026-11-28",
+          "assinaturaOnline": "Nintendo Switch Online"
+        }
+      ]
+    },
+    "super-mario-odyssey": {
+      "titulo": "Super Mario Odyssey",
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "criativo",
+        "personagens"
+      ],
+      "motivo": "Cooperação assimétrica: uma pessoa controla Mario e a outra ajuda como Cappy.",
+      "fonte": "https://www.nintendo.com/us/store/products/super-mario-odyssey-switch/",
+      "data": "2026-11-28",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Ativem Dois jogadores: Mario para uma pessoa e Cappy para a outra.",
+          "fonte": "https://www.nintendo.com/us/store/products/super-mario-odyssey-switch/",
+          "data": "2026-11-28"
+        },
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "local",
+          "conexao": "gameshare",
+          "setup": "Dupla com um jogador em cada aparelho. Atualizem o jogo gratuitamente no Switch 2 e escolham Dois jogadores. Uma pessoa controla Mario e a outra controla Cappy. No Switch 2, iniciem o GameShare local; no Switch 1, abram GameShare no menu HOME e entrem na sessão. O convidado joga somente durante a sessão.",
+          "fonte": "https://www.nintendo.com/us/store/products/super-mario-odyssey-switch/",
+          "data": "2026-11-28",
+          "gameshare": true,
+          "aparelhos": [
+            "switch2",
+            "switch1"
+          ]
+        }
+      ]
+    },
+    "captain-toad-treasure-tracker": {
+      "titulo": "Captain Toad: Treasure Tracker",
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "criativo",
+        "personagens"
+      ],
+      "motivo": "Pequenos dioramas com enigmas para resolver em dupla e pausas entre fases.",
+      "fonte": "https://www.nintendo.com/us/store/products/captain-toad-treasure-tracker-switch/",
+      "data": "2026-11-28",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Atualizem o jogo e ativem o modo para dois jogadores, com um controle por pessoa.",
+          "fonte": "https://www.nintendo.com/us/store/products/captain-toad-treasure-tracker-switch/",
+          "data": "2026-11-28"
+        },
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "local",
+          "conexao": "gameshare",
+          "setup": "Dupla com um jogador em cada aparelho. Atualizem o jogo gratuitamente no Switch 2; os percursos podem ser jogados em dupla. No Switch 2, iniciem o GameShare local; no Switch 1, abram GameShare no menu HOME e entrem na sessão. O convidado joga somente durante a sessão.",
+          "fonte": "https://www.nintendo.com/us/store/products/captain-toad-treasure-tracker-switch/",
+          "data": "2026-11-28",
+          "gameshare": true,
+          "aparelhos": [
+            "switch2",
+            "switch1"
+          ]
+        }
+      ]
+    },
+    "clubhouse-games-51-worldwide-classics": {
+      "titulo": "Clubhouse Games: 51 Worldwide Classics",
+      "coop": false,
+      "facil": true,
+      "curadoria": 8,
+      "motivo": "Jogos de mesa para disputar em dupla, com pausas naturais entre partidas. Não é uma campanha cooperativa.",
+      "fonte": "https://www.nintendo.com/us/store/products/clubhouse-games-51-worldwide-classics-switch/",
+      "data": "2026-11-28",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Escolham um jogo de mesa para dois. Controles e uso da tela tátil dependem do minijogo.",
+          "fonte": "https://www.nintendo.com/us/store/products/clubhouse-games-51-worldwide-classics-switch/",
+          "data": "2026-11-28"
+        },
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "local",
+          "conexao": "gameshare",
+          "setup": "Dupla com um jogador em cada aparelho. Atualizem o jogo gratuitamente no Switch 2. GameShare compartilha 34 jogos compatíveis; escolham um para dois jogadores. No Switch 2, iniciem o GameShare local; no Switch 1, abram GameShare no menu HOME e entrem na sessão. O convidado joga somente durante a sessão.",
+          "fonte": "https://www.nintendo.com/us/store/products/clubhouse-games-51-worldwide-classics-switch/",
+          "data": "2026-11-28",
+          "gameshare": true,
+          "aparelhos": [
+            "switch2",
+            "switch1"
+          ]
+        },
+        {
+          "plataformas": [
+            "switch2",
+            "switch1"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Escolham um dos jogos com multiplayer online; a quantidade de participantes varia por minijogo.",
+          "fonte": "https://www.nintendo.com/us/store/products/clubhouse-games-51-worldwide-classics-switch/",
+          "data": "2026-11-28",
+          "assinaturaOnline": "Nintendo Switch Online"
+        }
+      ]
+    },
+    "super-mario-wonder-switch-2-edition": {
+      "titulo": "Super Mario Bros. Wonder – Nintendo Switch 2 Edition + Meetup in Bellabel Park",
+      "coop": true,
+      "facil": true,
+      "curadoria": 9,
+      "qualidades": [
+        "criativo",
+        "personagens"
+      ],
+      "motivo": "Campanha cooperativa e atrações de Bellabel Park; o modo de assistência ajuda iniciantes.",
+      "fonte": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Super-Mario-Bros-Wonder-Nintendo-Switch-2-Edition-Meetup-in-Bellabel-Park-2915162.html",
+      "data": "2026-11-28",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Na edição Switch 2, escolham a campanha com um controle por pessoa; ativem o modo de assistência se preferirem.",
+          "fonte": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Super-Mario-Bros-Wonder-Nintendo-Switch-2-Edition-Meetup-in-Bellabel-Park-2915162.html",
+          "data": "2026-11-28"
+        },
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "local",
+          "conexao": "gameshare",
+          "setup": "Dupla com um jogador em cada aparelho. Requer a edição Switch 2 ou o jogo base com o pacote de upgrade pago. Podem compartilhar a aventura principal, os desafios e a Local Multiplayer Plaza; a Game Room Plaza não faz parte deste compartilhamento. No Switch 2, iniciem o GameShare local; no Switch 1, abram GameShare no menu HOME e entrem na sessão. O convidado joga somente durante a sessão.",
+          "fonte": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Super-Mario-Bros-Wonder-Nintendo-Switch-2-Edition-Meetup-in-Bellabel-Park-2915162.html",
+          "data": "2026-11-28",
+          "gameshare": true,
+          "aparelhos": [
+            "switch2",
+            "switch1"
+          ]
+        }
+      ]
+    },
+    "super-mario-party-jamboree-nintendo-switch-2-edition": {
+      "titulo": "Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV",
+      "coop": false,
+      "facil": true,
+      "curadoria": 8,
+      "motivo": "Tabuleiros e minijogos competitivos. A edição Switch 2 permite compartilhar uma partida com o Switch 1.",
+      "fonte": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Super-Mario-Party-Jamboree-Nintendo-Switch-2-Edition-Jamboree-TV-2785806.html",
+      "data": "2026-11-28",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "local",
+          "conexao": "gameshare",
+          "setup": "Dupla com um jogador em cada aparelho. Requer a edição Switch 2 com Jamboree TV. O compartilhamento inclui os sete tabuleiros do modo Mario Party e mais de 60 minijogos dentro das partidas; não permite jogar apenas minijogos. No Switch 2, iniciem o GameShare local; no Switch 1, abram GameShare no menu HOME e entrem na sessão. O convidado joga somente durante a sessão.",
+          "fonte": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Super-Mario-Party-Jamboree-Nintendo-Switch-2-Edition-Jamboree-TV-2785806.html",
+          "data": "2026-11-28",
+          "gameshare": true,
+          "aparelhos": [
+            "switch2",
+            "switch1"
+          ],
+          "licencaPlataformas": [
+            "switch2"
+          ]
+        }
+      ]
     }
   }
 }

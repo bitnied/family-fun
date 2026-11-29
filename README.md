@@ -19,10 +19,13 @@ Exemplos de pedidos
 ```sh
 python3 scripts/atualizar-deku.py  # quando quiser consultar mudanças na coleção e nos desejos
 python3 scripts/build.py
+node scripts/verificar-filtros.mjs  # regressões de idade, plataformas, multiplayer e assinaturas
 python3 -m http.server 8000 --directory dist
 ```
 
 Abra http://localhost:8000. O build usa a biblioteca padrão do Python 3 e gera o site a partir dos arquivos versionados. Em GitHub Pages, o workflow roda a cada push para `main`. As instruções de curadoria e manutenção ficam no [guia do projeto](AGENTS.md).
+
+Nos videogames, os botões de plataformas aceitam várias seleções. O filtro Multiplayer distingue local de online, e GameShare local considera Switch 2 como anfitrião e Switch 1 como convidado. As fichas desse compartilhamento descrevem uma dupla, um jogador por aparelho, mesmo quando o jogo admite grupos maiores. As edições conferidas têm fonte e data em `dados/jogos.json`; modos da base original ainda não conferidos por edição permanecem identificados como “a confirmar”. A classificação da Luna fica visível, com restrição de idade opcional e desativada por padrão em filmes e jogos.
 
 A arte de abertura para as três seções está em [web/assets/noite-em-familia.jpg](web/assets/noite-em-familia.jpg). Foi editada com ImageGen a partir da arte anterior.
 

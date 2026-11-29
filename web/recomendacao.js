@@ -14,11 +14,11 @@ function ordenarPorCritica(itens, ficha = (item) => item) {
 }
 
 
-function combinaFilme(filme, pessoas, familia, aceitarIdade) {
+function combinaFilme(filme, pessoas, familia, restringirIdade) {
   const menor = familia.pessoas.find((pessoa) => pessoas.includes(pessoa.id) && pessoa.id === 'luna');
   if (menor) {
     return pessoas.every((id) => filme.pessoas.includes(id))
-      && (aceitarIdade || (filme.idade != null && filme.idade <= menor.idade));
+      && (!restringirIdade || (filme.idade != null && filme.idade <= menor.idade));
   }
   if (pessoas.length === 0) return true;
   if (pessoas.length === 2) return pessoas.every((id) => filme.pessoas.includes(id));
@@ -61,7 +61,8 @@ export function separarFilmes(dados, estado) {
     const etiqueta = filme.pessoas.length === pessoas.length && filme.pessoas.every((id) => pessoas.includes(id));
     return curadoria + 4 * aderencia + 5 * etiqueta + 9 * semCusto(filme.acesso) + (filme.nota || 0);
   };
-  const companhia = catalogo.filter((filme) => combinaFilme(filme, pessoas, dados.familia, estado.aceitarIdade))
+  const companhia = catalogo.filter((filme) => combinaFilme(filme, pessoas, dados.familia,
+    estado.restringirIdade ?? dados.familia.filtros?.restringirIdade ?? false))
     .sort((a, b) => ordenarFilmes(a, b, estado.ordenacao, (x, y) => pontuar(y) - pontuar(x)));
   const recomendados = companhia;
   return {
@@ -74,6 +75,7 @@ export function separarFilmes(dados, estado) {
 
 export function capacidade(modo, plataforma) {
   if (modo.max === null) return Infinity;
+  if (modo.multiplayer === 'online' || modo.aparelhos) return modo.max;
   if (modo.controle !== 'individual' || plataforma.controles === null) return modo.max;
   return Math.min(modo.max, plataforma.controles);
 }
@@ -110,11 +112,16 @@ export function separarJogos(dados, estado) {
   const fichas = dados.jogos.flatMap((jogo) => {
     if (!relevanciaJogo(jogo, estado.busca)) return [];
     if (estado.soCoop && !jogo.coop) return [];
-    if (menor && !estado.aceitarIdade && (jogo.idade == null || jogo.idade > menor.idade)) return [];
-    const modos = jogo.modos.filter((modo) => (!estado.plataforma || modo.plataforma === estado.plataforma)
+    if (menor && (estado.restringirIdade ?? dados.familia.filtros?.restringirIdade ?? false)
+      && (jogo.idade == null || jogo.idade > menor.idade)) return [];
+    const selecionadas = estado.plataformas || new Set();
+    const modos = jogo.modos.filter((modo) => (!selecionadas.size
+      || (modo.aparelhos ? modo.aparelhos.every((id) => selecionadas.has(id)) : selecionadas.has(modo.plataforma)))
       && (!estado.plataformasBusca || estado.plataformasBusca.includes(modo.plataforma))
+      && (!estado.multiplayer || modo.multiplayer === estado.multiplayer)
+      && (!estado.gameshare || modo.gameshare === true)
       && (!estado.celular || modo.controle === 'celular')
-      && (!estado.gratis || semCusto(modo.acesso)));
+      && (!estado.gratis || (semCusto(modo.acesso) && !modo.custoOnline)));
     if (!modos.length) return [];
     const opcoes = modos.map((modo) => ({
       jogo, modo, modos, encaixe: jogo.lancado ? encaixe(modo, estado, plataformas[modo.plataforma]) : '',
@@ -163,16 +170,17 @@ function buscarFilmes(dados, pedido) {
     && (!servico || normalizar(filme.streaming || '').includes(normalizar(servico)))
     && (!tempo || (filme.minutos && filme.minutos <= tempo))
     && (!gratis || (semCusto(filme.acesso) && (!servico || filme.acesso === 'gratis' || filme.servicos.includes(servico))))
-    && (!pessoas.size || (!filme.concluido && combinaFilme(filme, [...pessoas], dados.familia, false))))
+    && (!pessoas.size || (!filme.concluido && combinaFilme(filme, [...pessoas], dados.familia,
+      dados.familia.filtros?.restringirIdade ?? false))))
     .map((ficha) => ({ ficha, relevancia: relevanciaFilme(ficha, texto) }))
     .filter(({ relevancia }) => relevancia);
 }
 
 function buscarJogos(dados, pedido) {
-  const { texto, plataformas, numero, tempo, celular, soCoop, gratis } = pedido;
+  const { texto, plataformas, numero, tempo, celular, soCoop, gratis, multiplayer, gameshare } = pedido;
   const plataformasBusca = plataformas || (pedido.servico === 'Netflix' ? ['netflix'] : undefined);
   const estado = { pessoas: pedido.pessoas, busca: texto, plataformasBusca, numero: numero || 4,
-    tempo, celular, soCoop, gratis, todos: Boolean(numero), aba: 'acervo', ordenacao: 'critica' };
+    tempo, celular, soCoop, gratis, multiplayer, gameshare, todos: Boolean(numero), aba: 'acervo', ordenacao: 'critica' };
   return separarJogos(dados, estado).lista
     .filter((item) => !numero || item.encaixe === 'todos')
     .map((item) => ({ ficha: item.jogo, modo: item.modo, jogo: item, relevancia: relevanciaJogo(item.jogo, texto) }));
@@ -191,8 +199,8 @@ function buscarLeitura(dados, pedido) {
 export function buscarNoCatalogo(dados, consulta) {
   const pedido = interpretarBusca(consulta);
   if (!pedido) return [];
-  const { secao, plataformas, numero, servico, tempo, celular, soCoop, formato } = pedido;
-  const secaoImplicita = plataformas || numero || celular || soCoop ? 'jogos' : formato ? 'leitura' : '';
+  const { secao, plataformas, numero, servico, tempo, celular, soCoop, formato, multiplayer, gameshare } = pedido;
+  const secaoImplicita = plataformas || numero || celular || soCoop || multiplayer || gameshare ? 'jogos' : formato ? 'leitura' : '';
   const filtroSecao = secao || secaoImplicita;
   const acoes = {
     filmes: buscarFilmes,
