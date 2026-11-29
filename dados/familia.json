@@ -5,7 +5,7 @@
     {"id": "luna", "nome": "Luna", "idade": 9, "filmes": ["aventura", "leve"], "jogos": ["coop"]}
   ],
   "assinaturasVideo": ["Apple TV", "Prime Video", "Netflix", "HBO Max"],
-  "assinaturasJogos": ["Netflix"],
+  "assinaturasJogos": ["Netflix", "PlayStation Plus Essential"],
   "filtros": {"restringirIdade": false},
   "regiao": "Brasil",
   "plataformas": {

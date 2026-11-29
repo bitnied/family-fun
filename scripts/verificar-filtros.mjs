@@ -64,10 +64,19 @@ assert(gameshareGratis.some(({ jogo }) => jogo.id === 'super-mario-wonder-switch
 assert(!gameshareGratis.some(({ jogo }) => jogo.id === 'split-fiction'), 'Coleção sem plataforma não comprova licença Switch 2');
 assert(!gameshareGratis.some(({ jogo }) => jogo.id === 'captain-toad-treasure-tracker'), 'GameShare ainda exige o jogo no anfitrião');
 
-assert(!dados.familia.assinaturasJogos.some((s) => s.startsWith('PlayStation Plus')));
-const plus = dados.jogos.flatMap((j) => j.modos).filter((m) => m.servico?.startsWith('PlayStation Plus'));
-assert(plus.length > 0);
-assert(plus.every((m) => m.acesso !== 'incluido'));
+assert(dados.familia.assinaturasJogos.includes('PlayStation Plus Essential'));
+const plusEssential = dados.jogos.flatMap((j) => j.modos).filter((m) => m.servico?.startsWith('PlayStation Plus Essential'));
+assert(plusEssential.length > 0);
+assert(plusEssential.every((m) => m.acesso === 'incluido'));
+const sackboyPs = dados.jogos.find((j) => j.id === 'sackboy-a-big-adventure')?.modos.filter((m) => ['ps4', 'ps5'].includes(m.plataforma)) ?? [];
+assert(sackboyPs.length > 0 && sackboyPs.every((m) => m.acesso === 'incluido'));
+const plusExtra = dados.jogos.flatMap((j) => j.modos).filter((m) => m.servico?.startsWith('PlayStation Plus Extra'));
+assert(plusExtra.length > 0);
+assert(plusExtra.every((m) => m.acesso !== 'incluido'));
+const onlinePs = dados.jogos.flatMap((j) => j.modos).filter((m) => m.assinaturaOnline === 'PlayStation Plus');
+assert(onlinePs.length > 0 && onlinePs.every((m) => !m.custoOnline));
+const splitPs5 = dados.jogos.find((j) => j.id === 'split-fiction')?.modos.filter((m) => m.plataforma === 'ps5') ?? [];
+assert(splitPs5.length > 0 && splitPs5.every((m) => m.acesso === 'tenho'));
 assert(!listar({ gratis: true, multiplayer: 'online' }).some(({ modo }) => modo.custoOnline));
 assert(dados.jogos.some((j) => j.modos.some((m) => m.plataforma === 'netflix' && m.acesso === 'incluido')));
 assert(dados.jogos.every((j) => j.modos.every((m) => ['local', 'online'].includes(m.multiplayer))));

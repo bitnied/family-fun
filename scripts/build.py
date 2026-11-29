@@ -103,17 +103,101 @@ def indice_deku(lista):
             indice.setdefault(identificador, []).append(item)
     return indice
 
+def nivel_ps_plus(nome):
+    texto = nome.lower()
+    if "deluxe" in texto or "premium" in texto:
+        return 3
+    if "extra" in texto:
+        return 2
+    if "playstation plus" in texto:
+        return 1
+    return 0
+
 def assinatura_ativa(servico, familia):
     if not servico:
         return False
-    nome = "PlayStation Plus" if servico.startswith("PlayStation Plus") else servico
-    return any(ativa.startswith(nome) for ativa in familia["assinaturasJogos"])
+    if servico.startswith("PlayStation Plus"):
+        necessario = nivel_ps_plus(servico)
+        return any(nivel_ps_plus(ativa) >= necessario for ativa in familia["assinaturasJogos"])
+    return any(ativa.startswith(servico) for ativa in familia["assinaturasJogos"])
+
+PSN_IGNORAR = {
+    "tearaway-unfolded-trilha-sonora",
+    "detroit-become-human-trilha-sonora-digital-deluxe",
+    "a-arte-de-detroit-become-human",
+    "pubg-public-test-server",
+}
+
+PSN_ALIASES = {
+    "sackboy-uma-grande-aventura": "sackboy-a-big-adventure",
+    "lego-star-wars-a-saga-skywalker": "lego-star-wars-the-skywalker-saga",
+    "fall-guys-ultimate-knockout": "fall-guys",
+    "conhecimento-e-poder": "knowledge-is-power",
+    "terra-media-sombras-da-guerra": "middle-earth-shadow-of-war",
+    "o-escudeiro-valente": "the-plucky-squire",
+    "bob-esponja-calca-quadrada-the-cosmic-shake": "spongebob-squarepants-the-cosmic-shake",
+    "ratchet-clank-em-uma-outra-dimensao": "ratchet-clank-rift-apart",
+}
+
+def chave_psn(texto):
+    texto = texto.replace("®", "").replace("™", "").replace("’", "'").replace("–", "-").replace("—", "-")
+    texto = re.sub(r"\s*\((PS4|PS5)\)\s*$", "", texto, flags=re.I)
+    return chave(texto)
+
+def carregar_psn():
+    itens_por_id = {}
+    prioridade = {"comprado": 4, "gratis": 3, "ps-plus-essential": 2, "ps-plus-extra-catalogo": 1}
+    caminho_psn = CAMINHO_DADOS / "psn/biblioteca.json"
+    if caminho_psn.exists():
+        for item in carregar(caminho_psn).get("itens", []):
+            iid = PSN_ALIASES.get(item["id"], item["id"])
+            itens_por_id[iid] = {**item, "id": iid}
+    caminho_plus = CAMINHO_DADOS / "psn/psn-ps-plus-importado.json"
+    if caminho_plus.exists():
+        raw = carregar(caminho_plus)
+        idx_split = next((i for i, x in enumerate(raw) if "Destruction AllStars" in x["titulo"]), len(raw) - 1)
+        for i, entry in enumerate(raw):
+            k = chave_psn(entry["titulo"])
+            if not k or k in PSN_IGNORAR:
+                continue
+            iid = PSN_ALIASES.get(k, k)
+            tipo_novo = "ps-plus-essential" if i <= idx_split else "ps-plus-extra-catalogo"
+            plats_novas = [p for p in entry.get("plataformas", []) if p in ("ps4", "ps5")]
+            if iid in itens_por_id:
+                ex = itens_por_id[iid]
+                ex["plataformas"] = sorted(set(ex.get("plataformas", [])) | set(plats_novas), reverse=True)
+                if prioridade.get(tipo_novo, 0) > prioridade.get(ex.get("tipo"), 0):
+                    ex["tipo"] = tipo_novo
+                if k != iid:
+                    ex["aliases"] = sorted(set(ex.get("aliases", [])) | {k})
+            else:
+                novo = {
+                    "id": iid,
+                    "titulo": re.sub(r"\s*\((PS4|PS5)\)\s*$", "", entry["titulo"], flags=re.I).strip(),
+                    "plataformas": sorted(set(plats_novas), reverse=True),
+                    "tipo": tipo_novo,
+                    "fonte": "https://library.playstation.com/ps-plus",
+                }
+                if k != iid:
+                    novo["aliases"] = [k]
+                itens_por_id[iid] = novo
+    return list(itens_por_id.values())
+
+def indice_psn(lista):
+    indice = {}
+    for item in lista:
+        identificadores = {item.get("id", ""), chave_psn(item.get("titulo", "")), *item.get("aliases", [])} - {""}
+        for identificador in identificadores:
+            indice.setdefault(identificador, []).append(item)
+    return indice
 
 def jogos(familia):
     origem = carregar(MULTIPLAYER)
     editorial = carregar(CAMINHO_DADOS / "jogos.json")
     caminho_avaliacoes = CAMINHO_DADOS / "deku/avaliacoes.json"
     avaliacoes = carregar(caminho_avaliacoes).get("fichas", {}) if caminho_avaliacoes.exists() else {}
+    psn_itens = carregar_psn()
+    indice_biblioteca_psn = indice_psn(psn_itens)
     base = {item["id"]: item for item in origem["games"]}
     fichas = editorial["fichas"]
     colecao = carregar(CAMINHO_DADOS / "deku/collection.json")["items"]
@@ -128,8 +212,14 @@ def jogos(familia):
         titulo = ficha.get("titulo") or importado["title"]
         ids_deku = [id_jogo, *ficha.get("idsDeku", [])]
         licencas = [item for id_deku in ids_deku for item in indice_colecao.get(id_deku, [])]
+        licencas_psn = [item for id_deku in ids_deku for item in indice_biblioteca_psn.get(id_deku, [])]
         desejado = any(id_deku in indice_desejos for id_deku in ids_deku)
         possuidas = set().union(*(PLATAFORMAS_DEKU.get(item.get("platform"), set()) for item in licencas))
+        possuidas_psn = set().union(*(set(item.get("plataformas", [])) for item in licencas_psn if item.get("tipo") == "comprado"))
+        plus_essential_psn = set().union(*(set(item.get("plataformas", [])) for item in licencas_psn if item.get("tipo") == "ps-plus-essential"))
+        plus_extra_psn = set().union(*(set(item.get("plataformas", [])) for item in licencas_psn if item.get("tipo") == "ps-plus-extra-catalogo"))
+        gratis_psn = set().union(*(set(item.get("plataformas", [])) for item in licencas_psn if item.get("tipo") == "gratis"))
+        possuidas |= possuidas_psn
         modo_base = {
             "plataformas": [id_p for id_p in importado.get("platforms", []) if id_p in plataformas],
             "min": None,
@@ -152,15 +242,25 @@ def jogos(familia):
         for modo in modos:
             for plataforma in modo["plataformas"]:
                 acesso = modo.get("acesso")
+                servico = modo.get("servico")
                 plataformas_licenca = modo.get("licencaPlataformas", [plataforma])
                 if acesso != "gratis" and any(id_p in possuidas for id_p in plataformas_licenca):
                     acesso = "tenho"
-                elif acesso == "incluido" and not assinatura_ativa(modo.get("servico", ""), familia):
+                elif acesso != "gratis" and any(id_p in gratis_psn for id_p in plataformas_licenca):
+                    acesso = "gratis"
+                elif acesso != "gratis" and any(id_p in plus_essential_psn for id_p in plataformas_licenca):
+                    servico = "PlayStation Plus Essential (resgate mensal)"
+                    acesso = "incluido" if assinatura_ativa("PlayStation Plus Essential", familia) else "assinatura"
+                elif acesso != "gratis" and any(id_p in plus_extra_psn for id_p in plataformas_licenca):
+                    servico = "PlayStation Plus Extra ou superior"
+                    acesso = "incluido" if assinatura_ativa("PlayStation Plus Extra", familia) else "assinatura"
+                elif acesso == "incluido" and not assinatura_ativa(servico or "", familia):
                     acesso = "assinatura"
                 elif not acesso:
                     acesso = "edicao" if licencas and any(not i.get("platform") for i in licencas) else "comprar"
                 saida_modos.append({
                     **{k: v for k, v in modo.items() if k != "plataformas"},
+                    **({"servico": servico} if servico else {}),
                     "plataforma": plataforma, "acesso": acesso,
                     "custoOnline": bool(modo.get("assinaturaOnline") and not assinatura_ativa(modo["assinaturaOnline"], familia))
                     or (modo.get("multiplayer") == "online" and modo.get("aConfirmar", False)),

@@ -1277,6 +1277,359 @@
       "ano": 2025,
       "anoFonte": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Super-Mario-Party-Jamboree-Nintendo-Switch-2-Edition-Jamboree-TV-2785806.html",
       "anoConsultadoEm": "2026-11-29"
+    },
+    "lovers-in-a-dangerous-spacetime": {
+      "titulo": "Lovers in a Dangerous Spacetime",
+      "coop": true,
+      "facil": true,
+      "curadoria": 9,
+      "qualidades": [
+        "criativo",
+        "personagens"
+      ],
+      "motivo": "Cooperativo criativo em que cada pessoa opera uma estação diferente da nave (escudos, armas, motores e mapa) ao mesmo tempo.",
+      "critica": {
+        "valor": 84,
+        "nome": "Metacritic",
+        "fonte": "https://www.dekudeals.com/items/lovers-in-a-dangerous-spacetime"
+      },
+      "ano": 2015,
+      "anoFonte": "https://www.dekudeals.com/items/lovers-in-a-dangerous-spacetime",
+      "anoConsultadoEm": "2026-11-29",
+      "fonte": "https://store.playstation.com/pt-br/product/UP0045-CUSA04075_00-LOVERS0000000000",
+      "data": "2026-11-29",
+      "modos": [
+        {
+          "plataformas": [
+            "ps4"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "rodadas": "Parem entre fases da campanha para trocar funções ou participantes.",
+          "setup": "Conectem até quatro controles no PS5 (versão PS4). Combinem quem começa nos motores e nos escudos; dá para trocar de estação correndo dentro da nave.",
+          "tempo": {
+            "minutos": 20,
+            "contexto": "Estimativa para uma fase completa no espaço.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "tricky-towers": {
+      "titulo": "Tricky Towers",
+      "coop": false,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "criativo"
+      ],
+      "motivo": "Quebra-cabeça rápido com física de blocos no estilo Tetris e magias entre os jogadores. Fácil de explicar e ótimo para rodadas curtas.",
+      "critica": {
+        "valor": 74,
+        "nome": "Metacritic",
+        "fonte": "https://www.dekudeals.com/items/tricky-towers"
+      },
+      "ano": 2016,
+      "anoFonte": "https://www.dekudeals.com/items/tricky-towers",
+      "anoConsultadoEm": "2026-11-29",
+      "fonte": "https://store.playstation.com/pt-br/product/UP0999-CUSA05186_00-0TRICKYTOWERSPS4",
+      "data": "2026-11-29",
+      "modos": [
+        {
+          "plataformas": [
+            "ps4"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "rodadas": "Partidas curtas e independentes. Troquem os participantes no fim de cada disputa.",
+          "setup": "Um controle por pessoa no modo local. Escolham Corrida, Sobrevivência ou Quebra-cabeça conforme o ritmo do grupo.",
+          "tempo": {
+            "minutos": 10,
+            "contexto": "Estimativa para uma partida curta de poucas rodadas.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "ps4"
+          ],
+          "min": 2,
+          "max": 4,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Partidas online para 2 a 4 jogadores com PlayStation Plus.",
+          "assinaturaOnline": "PlayStation Plus"
+        }
+      ]
+    },
+    "rayman-legends": {
+      "titulo": "Rayman Legends",
+      "coop": true,
+      "facil": true,
+      "curadoria": 9,
+      "qualidades": [
+        "criativo",
+        "personagens"
+      ],
+      "motivo": "Plataforma 2D cooperativa com fases musicais memoráveis, ritmo leve e resgate imediato em bolhas quando alguém cai.",
+      "critica": {
+        "valor": 90,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/browse/game/ps4/"
+      },
+      "ano": 2013,
+      "anoFonte": "https://store.playstation.com/pt-br/product/UP0001-CUSA00069_00-RAYMANLEGENDS001",
+      "anoConsultadoEm": "2026-11-29",
+      "fonte": "https://store.playstation.com/pt-br/product/UP0001-CUSA00069_00-RAYMANLEGENDS001",
+      "data": "2026-11-29",
+      "modos": [
+        {
+          "plataformas": [
+            "ps4"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "rodadas": "Fases curtas e independentes na galeria de quadros; ótimo para alternar quem joga entre telas.",
+          "setup": "Conectem até quatro controles no PS5 (versão PS4). Qualquer pessoa pode entrar ou sair da fase pressionando um botão.",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para duas ou três fases curtas.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "horizon-chase-turbo": {
+      "titulo": "Horizon Chase Turbo",
+      "coop": false,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "criativo"
+      ],
+      "motivo": "Corrida arcade brasileira inspirada em Top Gear, com tela dividida para até quatro pessoas no sofá e pistas curtas.",
+      "critica": {
+        "valor": 82,
+        "nome": "Metacritic",
+        "fonte": "https://www.dekudeals.com/items/horizon-chase-turbo"
+      },
+      "ano": 2018,
+      "anoFonte": "https://www.dekudeals.com/items/horizon-chase-turbo",
+      "anoConsultadoEm": "2026-11-29",
+      "fonte": "https://store.playstation.com/pt-br/concept/231717",
+      "data": "2026-11-29",
+      "modos": [
+        {
+          "plataformas": [
+            "ps4"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "rodadas": "Corridas de poucos minutos. Alternem pilotos no fim de cada pista ou campeonato curto.",
+          "setup": "Um controle por pessoa na tela dividida local (versão PS4 no PS5). O modo Volta ao Mundo também pode ser jogado em grupo.",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para três a quatro corridas.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "lego-star-wars-the-skywalker-saga": {
+      "titulo": "LEGO Star Wars: The Skywalker Saga",
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "personagens"
+      ],
+      "motivo": "Aventura cooperativa em dupla com humor leve pelos nove filmes da saga e entrada/saída livre a qualquer momento.",
+      "critica": {
+        "valor": 82,
+        "nome": "Metacritic",
+        "fonte": "https://www.dekudeals.com/items/lego-star-wars-the-skywalker-saga"
+      },
+      "ano": 2022,
+      "anoFonte": "https://www.dekudeals.com/items/lego-star-wars-the-skywalker-saga",
+      "anoConsultadoEm": "2026-11-29",
+      "fonte": "https://store.playstation.com/pt-br/product/UP1018-PPSA01864_00-LEGOSWTSS0000000/",
+      "data": "2026-11-29",
+      "modos": [
+        {
+          "plataformas": [
+            "ps5",
+            "ps4"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "rodadas": "Parem entre missões ou ao voltar ao mapa da galáxia para trocar a dupla.",
+          "setup": "Dois controles no mesmo console. A segunda pessoa pode entrar a qualquer momento na tela dividida.",
+          "tempo": {
+            "minutos": 25,
+            "contexto": "Estimativa para uma missão de episódio e exploração curta.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "teenage-mutant-ninja-turtles-the-cowabunga-collection": {
+      "titulo": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "personagens"
+      ],
+      "motivo": "Coletânea com 13 clássicos das Tartarugas Ninja, incluindo os arcades cooperativos para até quatro jogadores e recurso de retroceder.",
+      "critica": {
+        "valor": 79,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/teenage-mutant-ninja-turtles-the-cowabunga/critic-reviews/"
+      },
+      "ano": 2022,
+      "anoFonte": "https://store.playstation.com/pt-br/concept/10003357",
+      "anoConsultadoEm": "2026-11-29",
+      "fonte": "https://store.playstation.com/pt-br/concept/10003357",
+      "data": "2026-11-29",
+      "modos": [
+        {
+          "plataformas": [
+            "ps5",
+            "ps4"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "rodadas": "Fases curtas de fliperama com salvamento instantâneo; fácil pausar ou trocar jogadores entre fases.",
+          "setup": "Conectem até quatro controles e escolham os jogos de arcade (TMNT ou Turtles in Time) para coop em grupo. Há opções de vidas extras e retrocesso.",
+          "tempo": {
+            "minutos": 20,
+            "contexto": "Estimativa para algumas fases dos jogos de arcade.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "ps5",
+            "ps4"
+          ],
+          "min": 2,
+          "max": 4,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Jogos selecionados da coletânea permitem até 4 pessoas online com PlayStation Plus.",
+          "assinaturaOnline": "PlayStation Plus"
+        }
+      ]
+    },
+    "heavenly-bodies": {
+      "titulo": "Heavenly Bodies",
+      "coop": true,
+      "facil": false,
+      "curadoria": 8,
+      "qualidades": [
+        "criativo"
+      ],
+      "motivo": "Quebra-cabeça espacial com física de gravidade zero em que cada analógico controla um braço do astronauta. Rende muitas risadas em dupla.",
+      "acessibilidade": "Permite ajustar o nível de assistência dos movimentos, remapear controles e pausar a qualquer momento.",
+      "ano": 2021,
+      "anoFonte": "https://store.playstation.com/pt-br/product/UP8006-PPSA04246_00-8686193781203235",
+      "anoConsultadoEm": "2026-11-29",
+      "fonte": "https://store.playstation.com/pt-br/product/UP8006-PPSA04246_00-8686193781203235",
+      "data": "2026-11-29",
+      "modos": [
+        {
+          "plataformas": [
+            "ps5",
+            "ps4"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "rodadas": "Parem entre missões na estação espacial para alternar participantes.",
+          "setup": "Um controle por pessoa no modo local (2 jogadores na campanha base; até 4 conforme edição/DLC). Ativem o modo de movimento assistido se quiserem controles mais acessíveis.",
+          "tempo": {
+            "minutos": 30,
+            "contexto": "Estimativa para uma missão espacial em dupla.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "nobody-saves-the-world": {
+      "titulo": "Nobody Saves the World",
+      "coop": true,
+      "facil": false,
+      "curadoria": 8,
+      "qualidades": [
+        "criativo",
+        "personagens"
+      ],
+      "motivo": "RPG de ação cooperativo dos criadores de Guacamelee! em que a dupla troca entre mais de 15 formas e combina habilidades criativas.",
+      "critica": {
+        "valor": 83,
+        "nome": "Metacritic",
+        "fonte": "https://www.dekudeals.com/items/nobody-saves-the-world"
+      },
+      "ano": 2022,
+      "anoFonte": "https://www.dekudeals.com/items/nobody-saves-the-world",
+      "anoConsultadoEm": "2026-11-29",
+      "fonte": "https://store.playstation.com/pt-br/product/UP2045-PPSA03332_00-6824837102800807",
+      "data": "2026-11-29",
+      "modos": [
+        {
+          "plataformas": [
+            "ps5",
+            "ps4"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "rodadas": "Parem ao concluir uma masmorra ou voltar ao mapa principal.",
+          "setup": "Dois controles no modo cooperativo local na mesma tela.",
+          "tempo": {
+            "minutos": 30,
+            "contexto": "Estimativa para explorar o mapa e concluir uma masmorra.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "ps5",
+            "ps4"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Cooperativo online para 2 jogadores com PlayStation Plus.",
+          "assinaturaOnline": "PlayStation Plus"
+        }
+      ]
     }
   }
 }

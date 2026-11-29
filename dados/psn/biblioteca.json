@@ -1,0 +1,143 @@
+{
+  "conta": "BitNied",
+  "regiao": "Brasil",
+  "consultadoEm": "2026-11-29",
+  "origem": "Recibos da PlayStation Store no Gmail (abr/2024 a nov/2026); resgates anteriores a abr/2024 pendentes de exportacao da biblioteca web da PSN",
+  "itens": [
+    {
+      "id": "roblox",
+      "titulo": "Roblox",
+      "plataformas": ["ps4"],
+      "tipo": "gratis",
+      "data": "2026-11-02",
+      "pedido": "787096953341889",
+      "fonte": "https://mail.google.com/mail/?authuser=tiagopn@gmail.com#all/thread-f:1880771463108303518"
+    },
+    {
+      "id": "split-fiction",
+      "titulo": "Split Fiction",
+      "plataformas": ["ps5"],
+      "tipo": "comprado",
+      "data": "2026-08-28",
+      "pedido": "787095182613160",
+      "fonte": "https://mail.google.com/mail/?authuser=tiagopn@gmail.com#all/thread-f:1874790984543981805"
+    },
+    {
+      "id": "astro-bot",
+      "titulo": "ASTRO BOT",
+      "plataformas": ["ps5"],
+      "tipo": "comprado",
+      "data": "2025-11-29",
+      "pedido": "786972093191493",
+      "fonte": "https://mail.google.com/mail/?authuser=tiagopn@gmail.com#all/thread-f:1850155608384411173"
+    },
+    {
+      "id": "unruly-heroes",
+      "titulo": "Unruly Heroes",
+      "plataformas": ["ps4"],
+      "tipo": "comprado",
+      "data": "2025-06-07",
+      "pedido": "786881224610246",
+      "fonte": "https://mail.google.com/mail/?authuser=tiagopn@gmail.com#all/thread-f:1834284125240868189"
+    },
+    {
+      "id": "3on3-freestyle",
+      "titulo": "3on3 FreeStyle",
+      "plataformas": ["ps4"],
+      "tipo": "gratis",
+      "data": "2025-05-13",
+      "pedido": "786868790102150",
+      "fonte": "https://mail.google.com/mail/?authuser=tiagopn@gmail.com#all/thread-f:1832043106643686771"
+    },
+    {
+      "id": "horizon-chase-2",
+      "titulo": "Horizon Chase 2",
+      "plataformas": ["ps5", "ps4"],
+      "tipo": "comprado",
+      "data": "2025-04-04",
+      "pedido": "786848487998085",
+      "fonte": "https://mail.google.com/mail/?authuser=tiagopn@gmail.com#all/thread-f:1828517867445466241"
+    },
+    {
+      "id": "minecraft",
+      "titulo": "Minecraft",
+      "plataformas": ["ps5", "ps4"],
+      "tipo": "comprado",
+      "data": "2025-02-02",
+      "pedido": "786814004718277",
+      "fonte": "https://mail.google.com/mail/?authuser=tiagopn@gmail.com#all/thread-f:1822964626662174150"
+    },
+    {
+      "id": "ufl",
+      "titulo": "UFL",
+      "plataformas": ["ps5"],
+      "tipo": "gratis",
+      "data": "2024-12-16",
+      "pedido": "786782750524934",
+      "fonte": "https://mail.google.com/mail/?authuser=tiagopn@gmail.com#all/thread-f:1818635459439678599"
+    },
+    {
+      "id": "ea-sports-fc-25",
+      "titulo": "EA SPORTS FC 25",
+      "plataformas": ["ps5", "ps4"],
+      "tipo": "comprado",
+      "data": "2024-11-15",
+      "pedido": "786763824898373",
+      "fonte": "https://mail.google.com/mail/?authuser=tiagopn@gmail.com#all/thread-f:1815787881461376440"
+    },
+    {
+      "id": "lego-star-wars-the-skywalker-saga",
+      "titulo": "LEGO Star Wars: The Skywalker Saga",
+      "plataformas": ["ps5", "ps4"],
+      "tipo": "ps-plus-essential",
+      "data": "2024-08-06",
+      "pedido": "786710778129861",
+      "fonte": "https://mail.google.com/mail/?authuser=tiagopn@gmail.com#all/thread-f:1806658716234592312"
+    },
+    {
+      "id": "five-nights-at-freddy-s-security-breach",
+      "titulo": "Five Nights at Freddy's: Security Breach",
+      "plataformas": ["ps5", "ps4"],
+      "tipo": "ps-plus-essential",
+      "data": "2024-08-06",
+      "pedido": "786710831461573",
+      "fonte": "https://mail.google.com/mail/?authuser=tiagopn@gmail.com#all/thread-f:1806664800135625570"
+    },
+    {
+      "id": "ender-lilies-quietus-of-the-knights",
+      "titulo": "ENDER LILIES: Quietus of the Knights",
+      "plataformas": ["ps4"],
+      "tipo": "ps-plus-essential",
+      "data": "2024-08-06",
+      "pedido": "786710793577606",
+      "fonte": "https://mail.google.com/mail/?authuser=tiagopn@gmail.com#all/thread-f:1806658716234592312"
+    },
+    {
+      "id": "cake-bash",
+      "titulo": "Cake Bash",
+      "plataformas": ["ps4"],
+      "tipo": "comprado",
+      "data": "2024-06-20",
+      "pedido": "786628244915693",
+      "fonte": "https://mail.google.com/mail/?authuser=tiagopn@gmail.com#all/thread-f:1802391610772594920"
+    },
+    {
+      "id": "plateup",
+      "titulo": "PlateUp!",
+      "plataformas": ["ps5", "ps4"],
+      "tipo": "comprado",
+      "data": "2024-06-19",
+      "pedido": "786628734937872",
+      "fonte": "https://mail.google.com/mail/?authuser=tiagopn@gmail.com#all/thread-f:1802334373361262632"
+    },
+    {
+      "id": "manic-mechanics",
+      "titulo": "Manic Mechanics",
+      "plataformas": ["ps5", "ps4"],
+      "tipo": "comprado",
+      "data": "2024-05-19",
+      "pedido": "786610048966659",
+      "fonte": "https://mail.google.com/mail/?authuser=tiagopn@gmail.com#all/thread-f:1799507123084382771"
+    }
+  ]
+}
