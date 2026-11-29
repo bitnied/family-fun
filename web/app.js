@@ -197,7 +197,7 @@ function filtrosJogos(estado) {
       ${toggle('iniciantes', 'Tem iniciantes', estado)}
       ${toggle('todos', 'Todos na partida', estado)}
     </div>
-    ${filtrosRapidos(estado, temposJogos, [['critica', 'Metacritic'], ['', 'Para o grupo']])}
+    ${filtrosRapidos(estado, temposJogos, [['critica', 'Metacritic · crítica'], ['opencritic', 'OpenCritic · crítica'], ['comunidade', 'Deku Deals · comunidade'], ['usuarios', 'Metacritic · jogadores'], ['', 'Para o grupo']])}
     <fieldset class="platform-filters"><legend>Plataformas</legend>
       <div class="chips">
         ${chip('plataforma', '', 'Todos os aparelhos', !estado.plataformas.size)}
@@ -318,17 +318,21 @@ function jogoCard({ jogo, modo, modos, encaixe, minutos }, destaque, index) {
   const plataformas = [...new Set(modos.flatMap((opcao) => opcao.aparelhos || [opcao.plataforma]))];
   const nomesPlataformas = plataformas.map((id) => dados.familia.plataformas[id].nome);
   const acessoRotulo = plataformas.length > 1 ? `${dados.familia.plataformas[modo.plataforma].nome} · ${acesso}` : acesso;
+  const critica = notaCritica(jogo.critica);
+  const opencritic = notaCritica(jogo.opencritic);
+  const comunidade = jogo.comunidadeDeku ? `Deku ${jogo.comunidadeDeku.valor.toFixed(1).replace('.', ',')}/5` : '';
   return `<article class="card" data-id="${jogo.id}" data-rank="${index}" data-fit="${encaixe}">
     ${destaque ? cartaz(rotulo, modo.controle === 'celular' ? 'phone' : 'game') : ''}
     <div class="card-body">
       <h3>${escapar(jogo.titulo)} <span class="year">${escapar(jogo.ano || 'Ano a confirmar')}</span></h3>
-      <div class="badges game-rating">${badge(notaCritica(jogo.critica) || 'Metacritic a confirmar')}</div>
+      <div class="badges game-rating">${badge(critica)}${badge(opencritic)}${badge(comunidade)}${!critica && !opencritic && !comunidade ? badge(jogo.avaliacoesConsultadas ? 'Sem avaliação no Deku' : 'Sem avaliação cadastrada') : ''}</div>
       <p class="availability game-platforms">${pontos(...nomesPlataformas)}</p>
       <div class="badges">${badge(vagas(modo))}${badge(minutos ? `${modo.tempo.estimativa || encaixe === 'rodizio' ? '≈ ' : ''}${minutosTexto(minutos)}` : '')}${badge(acessoRotulo, semCusto(modo.acesso) && !modo.custoOnline ? 'ready' : 'caution')}${badge(jogo.desejado ? 'Na lista de desejos' : '')}</div>
       <p class="reason">${pontos(jogo.lancado ? rotulo : 'Lançamento a confirmar', multiplayerNome(modo), modo.aConfirmar ? '' : controleNome[modo.controle])}</p>
       ${modo.assinaturaOnline ? `<p class="reason">${escapar(modo.assinaturaOnline)} para jogar online${modo.custoOnline ? ' · assinatura não registrada como ativa' : ''}.</p>` : ''}
       ${jogo.motivo ? `<p class="reason">${escapar(jogo.motivo)}</p>` : ''}
       ${encaixe === 'rodizio' || estados.jogos.leo === 'turnos' ? `<p class="reason">${escapar(modo.rodadas || '')}</p>` : ''}
+      <div class="card-links game-links"><a class="secondary" href="https://www.youtube.com/results?search_query=${encodeURIComponent(jogo.titulo)}" target="_blank" rel="noopener noreferrer" aria-label="${escapar(`Buscar ${jogo.titulo} no YouTube`)}">Buscar no YouTube ↗</a>${link(jogo.deku, 'Deku Deals ↗')}</div>
       <details>
         <summary>Como jogar</summary>
         <p>${escapar(modo.setup || 'Consulte a fonte para conferir o modo e os controles.')}</p>
@@ -339,6 +343,9 @@ function jogoCard({ jogo, modo, modos, encaixe, minutos }, destaque, index) {
         ${minutos ? `<p>${escapar(modo.tempo.contexto)}${encaixe === 'rodizio' ? ' O tempo exibido inclui uma bateria para cada grupo.' : ''}</p>` : ''}
         ${link(modo.tempo?.fonte, 'Fonte de duração')}
         ${fonteCritica(jogo.critica)}
+        ${fonteCritica(jogo.opencritic)}
+        ${jogo.usuariosMetacritic ? `<p>Metacritic · jogadores: ${escapar(jogo.usuariosMetacritic.valor)}/10.</p>` : ''}
+        ${jogo.comunidadeDeku ? `<p>Deku Deals · comunidade: ${escapar(jogo.comunidadeDeku.valor)}/5${jogo.comunidadeDeku.votos ? ` · ${jogo.comunidadeDeku.votos} avaliações` : ''}. Consulta em ${dataBR(jogo.comunidadeDeku.data)}.</p>` : ''}
         ${link(jogo.anoFonte, 'Fonte do ano de lançamento')}
         ${outros.length ? `<p>Outros modos e plataformas</p><ul>${outros.map((outro) => `<li>${descricaoModo(outro)}</li>`).join('')}</ul>` : ''}
         ${consulta ? `<p>Dados consultados em ${dataBR(consulta)}.</p>` : ''}${link(modo.fonte, 'Conferir fonte')}

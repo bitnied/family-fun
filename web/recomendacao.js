@@ -126,7 +126,9 @@ export function separarJogos(dados, estado) {
     const melhor = opcoes.sort(ordenar)[0];
     return [{ ...melhor, modos: opcoes.filter((opcao) => !melhor.encaixe || opcao.encaixe).map((opcao) => opcao.modo) }];
   }).sort(ordenar);
-  const lista = (estado.ordenacao ?? 'critica') === 'critica' ? ordenarPorCritica(fichas, (ficha) => ficha.jogo) : fichas;
+  const ordem = estado.ordenacao ?? 'critica';
+  const campoNota = { critica: 'critica', opencritic: 'opencritic', comunidade: 'comunidadeDeku', usuarios: 'usuariosMetacritic' }[ordem];
+  const lista = campoNota ? [...fichas].sort((a, b) => (b.jogo[campoNota]?.valor ?? -1) - (a.jogo[campoNota]?.valor ?? -1)) : fichas;
   const recomendados = lista.filter((ficha) => ficha.encaixe);
   return { recomendados, lista: estado.aba === 'acervo' ? lista : recomendados };
 }

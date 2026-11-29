@@ -112,6 +112,8 @@ def assinatura_ativa(servico, familia):
 def jogos(familia):
     origem = carregar(MULTIPLAYER)
     editorial = carregar(CAMINHO_DADOS / "jogos.json")
+    caminho_avaliacoes = CAMINHO_DADOS / "deku/avaliacoes.json"
+    avaliacoes = carregar(caminho_avaliacoes).get("fichas", {}) if caminho_avaliacoes.exists() else {}
     base = {item["id"]: item for item in origem["games"]}
     fichas = editorial["fichas"]
     colecao = carregar(CAMINHO_DADOS / "deku/collection.json")["items"]
@@ -170,13 +172,18 @@ def jogos(familia):
         if not saida_modos:
             continue
         meta = importado.get("metacritic") or {}
-        critica = ficha.get("critica")
+        avaliacao = avaliacoes.get(id_jogo, {})
+        critica = avaliacao.get("metacritic") or ficha.get("critica")
         if critica is None and meta.get("criticScore") is not None and meta.get("url"):
             critica = {"valor": meta["criticScore"], "fonte": meta["url"], "nome": "Metacritic"}
         data_lancamento = ficha.get("dataLancamento") or importado.get("releaseDate")
         ano = ficha.get("ano") or (int(data_lancamento[:4]) if data_lancamento and re.match(r"^\d{4}", data_lancamento) else None)
         saida.append({
             "critica": critica, "id": id_jogo, "titulo": titulo, "modos": saida_modos,
+            "opencritic": avaliacao.get("opencritic"), "comunidadeDeku": avaliacao.get("comunidade"),
+            "usuariosMetacritic": avaliacao.get("usuariosMetacritic"),
+            "avaliacoesConsultadas": avaliacao.get("situacao") == "consultado",
+            "deku": avaliacao.get("fonte"),
             "ano": ano, "anoFonte": ficha.get("anoFonte"), "facil": ficha.get("facil", False),
             "coop": ficha.get("coop", importado.get("coopMainMode", False)),
             "curadoria": ficha.get("curadoria", 0), "motivo": ficha.get("motivo"),

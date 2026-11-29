@@ -1,0 +1,44 @@
+{
+  "solicitadoEm": "2026-11-29",
+  "escopoSolicitado": "Todo o catálogo público do Deku Deals, não apenas coleção e desejos",
+  "situacao": "importacao_integral_pendente",
+  "indice": {
+    "fonte": "https://www.dekudeals.com/sitemap.txt",
+    "data": "2026-11-29",
+    "paginasDeItens": 401475,
+    "contexto": "URLs de itens incluem edições, plataformas, DLCs e outros produtos; não são uma contagem de jogos únicos. O índice não contém as avaliações."
+  },
+  "listagemGeral": {
+    "fontes": [
+      "https://www.dekudeals.com/games",
+      "https://www.dekudeals.com/games?page_size=all"
+    ],
+    "data": "2026-11-29",
+    "http": 403,
+    "contexto": "A importação automática da listagem geral foi bloqueada. Fichas individuais e algumas listas públicas permaneceram acessíveis. Não foi realizada cópia integral do catálogo."
+  },
+  "api": {
+    "fonte": "https://www.dekudeals.com/feature-requests",
+    "data": "2026-11-29",
+    "contexto": "A página pública lista Public API entre os recursos solicitados; não foi localizada exportação oficial integral com avaliações."
+  },
+  "alternativaConcluida": "Importação das avaliações acessíveis dos jogos locais sem nota, em dados/deku/avaliacoes.json",
+  "navegador": {
+    "data": "2026-11-29",
+    "fonte": "https://www.dekudeals.com/games?page_size=all&view=list&sort=metacritic",
+    "acesso": "A verificação automática do site terminou e a listagem pôde ser lida no navegador.",
+    "plataformas": [
+      "Nintendo Switch 2",
+      "Nintendo Switch",
+      "PlayStation 5",
+      "PlayStation 4",
+      "Xbox Series X|S",
+      "Xbox One",
+      "Steam"
+    ],
+    "entradasExibidas": 290713,
+    "paginas": 582,
+    "porPagina": 500,
+    "contexto": "Escopo observado após selecionar todas as plataformas na sessão anônima. O acesso pelo navegador não disponibilizou exportação integral nem os modos locais, cooperativos e GameShare de todas as edições. A importação integral continua pendente."
+  }
+}

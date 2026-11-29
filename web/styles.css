@@ -276,6 +276,8 @@ details[open] > summary::after { content: "−" !important; }
 .movie-group > h3 { margin: 0 0 .6rem; font-size: 1.12rem; }
 .movie-group .status { margin: 0; }
 .card-links { display: flex; flex-wrap: wrap; gap: 0 .8rem; }
+.game-links { margin-top: .7rem; }
+.game-links a { display: inline-flex; align-items: center; text-decoration: none; }
 .close-selection { display: inline-flex; align-items: center; text-decoration: none; }
 @media (max-width: 640px) {
   .header-content { min-height: 57px; }

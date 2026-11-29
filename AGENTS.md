@@ -57,6 +57,8 @@ Use `#Luna-Elisa-Tiago`, `#Luna-Tiago`, `#Elisa-Tiago` ou `#Tiago`. Quando falta
 
 ## Atualizar o Deku Deals
 
+- `dados/deku/avaliacoes.json` guarda as notas públicas consultadas, as respectivas escalas, votos, fontes e datas. Rode `python3 scripts/importar-avaliacoes-deku.py` após o build para consultar jogos locais sem Metacritic; `--todos` consulta todos os jogos locais. Preserve a última consulta válida quando houver falha e nunca transfira notas entre edições sem correspondência de título. Não confunda esse procedimento com importar todo o catálogo público, solicitado pela família e ainda pendente conforme `dados/deku/catalogo-publico.json`.
+- Em cada card de jogo, deixe a busca no YouTube pelo título visível fora dos detalhes. Metacritic e OpenCritic são avaliações profissionais /100, Metacritic de jogadores é /10 e a comunidade do Deku Deals é /5; mostre e ordene essas escalas separadamente.
 - Para trazer mudanças da conta ao projeto, rode `python3 scripts/atualizar-deku.py`. O script consulta as duas listas compartilhadas, valida os retornos e atualiza os arquivos versionados. Rode o build e confira as alterações antes de publicar.
 - Se o pedido for alterar jogos na própria conta, use a sessão autenticada no Deku Deals para editar a coleção ou a lista de desejos conforme os títulos, edições e plataformas indicados. Confira a mudança na interface, importe as listas novamente e publique quando aplicável. Se o navegador autenticado estiver inacessível, indique o que ficou pendente. Os links compartilhados fornecem dados para leitura. Guarde somente dados das listas e mantenha credenciais na sessão autenticada.
 

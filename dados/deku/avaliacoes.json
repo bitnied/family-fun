@@ -1,0 +1,814 @@
+{
+  "consultadoEm": "2026-11-29",
+  "escopo": "Avaliações dos jogos locais do Family Fun",
+  "fichas": {
+    "12-orbits": {
+      "titulo": "12 orbits",
+      "fonte": "https://www.dekudeals.com/items/12-orbits",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 2.6,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/12-orbits",
+        "data": "2026-11-29",
+        "votos": 17
+      },
+      "opencritic": {
+        "valor": 67,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/5940/12-orbits",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/12-orbits"
+      }
+    },
+    "awaysis": {
+      "titulo": "Awaysis",
+      "fonte": "https://www.dekudeals.com/items/awaysis",
+      "data": "2026-11-29",
+      "situacao": "consultado"
+    },
+    "barony": {
+      "titulo": "Barony",
+      "fonte": "https://www.dekudeals.com/items/barony",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 3.6,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/barony",
+        "data": "2026-11-29",
+        "votos": 31
+      },
+      "usuariosMetacritic": {
+        "valor": 7.5,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/barony-2015/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/barony"
+      }
+    },
+    "captain-toad-treasure-tracker": {
+      "titulo": "Captain Toad: Treasure Tracker",
+      "fonte": "https://www.dekudeals.com/items/captain-toad-treasure-tracker",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 4.1,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/captain-toad-treasure-tracker",
+        "data": "2026-11-29",
+        "votos": 1529
+      },
+      "metacritic": {
+        "valor": 82,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/captain-toad-treasure-tracker/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/captain-toad-treasure-tracker"
+      },
+      "usuariosMetacritic": {
+        "valor": 8.5,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/captain-toad-treasure-tracker/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/captain-toad-treasure-tracker"
+      },
+      "opencritic": {
+        "valor": 82,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/722/captain-toad-treasure-tracker",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/captain-toad-treasure-tracker"
+      }
+    },
+    "chained-together": {
+      "titulo": "Chained Together",
+      "fonte": "https://www.dekudeals.com/items/chained-together",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 3.6,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/chained-together",
+        "data": "2026-11-29",
+        "votos": 5
+      },
+      "usuariosMetacritic": {
+        "valor": 6.3,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/chained-together/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/chained-together"
+      }
+    },
+    "clubhouse-games-51-worldwide-classics": {
+      "titulo": "Clubhouse Games: 51 Worldwide Classics",
+      "fonte": "https://www.dekudeals.com/items/clubhouse-games-51-worldwide-classics",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 4.0,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/clubhouse-games-51-worldwide-classics",
+        "data": "2026-11-29",
+        "votos": 923
+      },
+      "metacritic": {
+        "valor": 82,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/clubhouse-games-51-worldwide-classics/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/clubhouse-games-51-worldwide-classics"
+      },
+      "usuariosMetacritic": {
+        "valor": 7.8,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/clubhouse-games-51-worldwide-classics/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/clubhouse-games-51-worldwide-classics"
+      },
+      "opencritic": {
+        "valor": 81,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/9569/clubhouse-games-51-worldwide-classics",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/clubhouse-games-51-worldwide-classics"
+      }
+    },
+    "content-warning": {
+      "titulo": "Content Warning",
+      "fonte": "https://www.dekudeals.com/items/content-warning",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 3.1,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/content-warning",
+        "data": "2026-11-29",
+        "votos": 13
+      },
+      "usuariosMetacritic": {
+        "valor": 6.8,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/content-warning/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/content-warning"
+      }
+    },
+    "crossy-road-castle": {
+      "titulo": "Crossy Road Castle",
+      "fonte": "https://www.dekudeals.com/items/crossy-road-castle",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 4.1,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/crossy-road-castle",
+        "data": "2026-11-29",
+        "votos": 18
+      },
+      "usuariosMetacritic": {
+        "valor": 8.8,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/crossy-road-castle/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/crossy-road-castle"
+      },
+      "opencritic": {
+        "valor": 77,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/17271/crossy-road-castle",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/crossy-road-castle"
+      }
+    },
+    "fling-to-the-finish": {
+      "titulo": "Fling to the Finish",
+      "fonte": "https://www.dekudeals.com/items/fling-to-the-finish",
+      "data": "2026-11-29",
+      "situacao": "consultado"
+    },
+    "gangs-of-asia": {
+      "titulo": "Gangs Of Asia",
+      "fonte": "https://www.dekudeals.com/items/gangs-of-asia",
+      "data": "2026-11-29",
+      "situacao": "consultado"
+    },
+    "hela-of-mice-magic": {
+      "titulo": "Hela: of Mice & Magic",
+      "fonte": "https://www.dekudeals.com/items/hela",
+      "data": "2026-11-29",
+      "situacao": "consultado"
+    },
+    "hello-kitty-party-land": {
+      "titulo": "Hello Kitty Party Land",
+      "fonte": "https://www.dekudeals.com/items/hello-kitty-party-land",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "metacritic": {
+        "valor": 70,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/hello-kitty-party-land/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/hello-kitty-party-land"
+      },
+      "usuariosMetacritic": {
+        "valor": 8.1,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/hello-kitty-party-land/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/hello-kitty-party-land"
+      }
+    },
+    "it-takes-two": {
+      "titulo": "It Takes Two",
+      "fonte": "https://www.dekudeals.com/items/it-takes-two",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 4.5,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/it-takes-two",
+        "data": "2026-11-29",
+        "votos": 1296
+      },
+      "metacritic": {
+        "valor": 82,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/it-takes-two/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/it-takes-two"
+      },
+      "usuariosMetacritic": {
+        "valor": 8.8,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/it-takes-two/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/it-takes-two"
+      },
+      "opencritic": {
+        "valor": 88,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/10974/it-takes-two",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/it-takes-two"
+      }
+    },
+    "nintendo-switch-sports-resort": {
+      "titulo": "Nintendo Switch Sports Resort",
+      "fonte": "https://www.dekudeals.com/items/nintendo-switch-sports-resort",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 4.4,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/nintendo-switch-sports-resort",
+        "data": "2026-11-29",
+        "votos": 88
+      },
+      "metacritic": {
+        "valor": 79,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/nintendo-switch-sports-resort/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/nintendo-switch-sports-resort"
+      },
+      "usuariosMetacritic": {
+        "valor": 8.2,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/nintendo-switch-sports-resort/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/nintendo-switch-sports-resort"
+      },
+      "opencritic": {
+        "valor": 80,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/20827/nintendo-switch-sports-resort",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/nintendo-switch-sports-resort"
+      }
+    },
+    "nour-play-with-your-food": {
+      "titulo": "Nour: Play With Your Food",
+      "fonte": "https://www.dekudeals.com/items/nour-play-with-your-food",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 2.4,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/nour-play-with-your-food",
+        "data": "2026-11-29",
+        "votos": 10
+      },
+      "usuariosMetacritic": {
+        "valor": 3.8,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/nour-play-with-your-food/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/nour-play-with-your-food"
+      },
+      "opencritic": {
+        "valor": 65,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/15485/nour-play-with-your-food",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/nour-play-with-your-food"
+      }
+    },
+    "oblin-party": {
+      "titulo": "Oblin Party",
+      "fonte": "https://www.dekudeals.com/items/oblin-party",
+      "data": "2026-11-29",
+      "situacao": "consultado"
+    },
+    "out-of-space-couch-edition": {
+      "titulo": "Out of Space: Couch Edition",
+      "fonte": "https://www.dekudeals.com/items/out-of-space-couch-edition",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 3.5,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/out-of-space-couch-edition",
+        "data": "2026-11-29",
+        "votos": 34
+      },
+      "usuariosMetacritic": {
+        "valor": 5.8,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/out-of-space/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/out-of-space-couch-edition"
+      }
+    },
+    "pico-park": {
+      "titulo": "PICO PARK",
+      "fonte": "https://www.dekudeals.com/items/pico-park",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 3.9,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/pico-park",
+        "data": "2026-11-29",
+        "votos": 138
+      },
+      "usuariosMetacritic": {
+        "valor": 6.8,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/pico-park/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/pico-park"
+      }
+    },
+    "pico-park-2": {
+      "titulo": "PICO PARK 2",
+      "fonte": "https://www.dekudeals.com/items/pico-park-2",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 4.2,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/pico-park-2",
+        "data": "2026-11-29",
+        "votos": 50
+      },
+      "usuariosMetacritic": {
+        "valor": 8.3,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/pico-park-2/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/pico-park-2"
+      }
+    },
+    "plateup": {
+      "titulo": "PlateUp!",
+      "fonte": "https://www.dekudeals.com/items/plateup",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 4.0,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/plateup",
+        "data": "2026-11-29",
+        "votos": 59
+      },
+      "usuariosMetacritic": {
+        "valor": 7.3,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/plateup/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/plateup"
+      },
+      "opencritic": {
+        "valor": 73,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/13554/plateup-",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/plateup"
+      }
+    },
+    "plunder-panic": {
+      "titulo": "Plunder Panic",
+      "fonte": "https://www.dekudeals.com/items/plunder-panic",
+      "data": "2026-11-29",
+      "situacao": "consultado"
+    },
+    "rayman-legends-retold": {
+      "titulo": "Rayman Legends Retold",
+      "fonte": "https://www.dekudeals.com/items/rayman-legends-retold",
+      "data": "2026-11-29",
+      "situacao": "consultado"
+    },
+    "rubber-bandits": {
+      "titulo": "Rubber Bandits",
+      "fonte": "https://www.dekudeals.com/items/rubber-bandits",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 3.1,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/rubber-bandits",
+        "data": "2026-11-29",
+        "votos": 48
+      },
+      "usuariosMetacritic": {
+        "valor": 6.9,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/rubber-bandits/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/rubber-bandits"
+      },
+      "opencritic": {
+        "valor": 82,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/12461/rubber-bandits",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/rubber-bandits"
+      }
+    },
+    "sedap-a-culinary-adventure": {
+      "titulo": "SEDAP! A Culinary Adventure",
+      "fonte": "https://www.dekudeals.com/items/sedap",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "usuariosMetacritic": {
+        "valor": 6.8,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/sedap-a-culinary-adventure/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/sedap"
+      }
+    },
+    "songpop-party": {
+      "titulo": "SongPop Party",
+      "fonte": "https://www.dekudeals.com/items/songpop-party-switch",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 3.8,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/songpop-party-switch",
+        "data": "2026-11-29",
+        "votos": 27
+      }
+    },
+    "speed-crew": {
+      "titulo": "Speed Crew",
+      "fonte": "https://www.dekudeals.com/items/speed-crew",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 3.6,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/speed-crew",
+        "data": "2026-11-29",
+        "votos": 5
+      },
+      "usuariosMetacritic": {
+        "valor": 8.0,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/speed-crew/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/speed-crew"
+      },
+      "opencritic": {
+        "valor": 70,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/15079/speed-crew",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/speed-crew"
+      }
+    },
+    "spiderheck": {
+      "titulo": "SpiderHeck",
+      "fonte": "https://www.dekudeals.com/items/spiderheck",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 3.5,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/spiderheck",
+        "data": "2026-11-29",
+        "votos": 34
+      },
+      "usuariosMetacritic": {
+        "valor": 7.3,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/spiderheck/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/spiderheck"
+      },
+      "opencritic": {
+        "valor": 85,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/13713/spiderheck",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/spiderheck"
+      }
+    },
+    "stick-fight-the-game": {
+      "titulo": "Stick Fight: The Game",
+      "fonte": "https://www.dekudeals.com/items/stick-fight-the-game",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 3.9,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/stick-fight-the-game",
+        "data": "2026-11-29",
+        "votos": 117
+      },
+      "usuariosMetacritic": {
+        "valor": 7.3,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/stick-fight-the-game/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/stick-fight-the-game"
+      }
+    },
+    "super-mario-3d-world-plus-bowsers-fury": {
+      "titulo": "Super Mario 3D World + Bowser’s Fury",
+      "fonte": "https://www.dekudeals.com/items/super-mario-3d-world-plus-bowsers-fury",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 4.5,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/super-mario-3d-world-plus-bowsers-fury",
+        "data": "2026-11-29",
+        "votos": 3265
+      },
+      "metacritic": {
+        "valor": 89,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/super-mario-3d-world-plus-bowsers-fury/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/super-mario-3d-world-plus-bowsers-fury"
+      },
+      "usuariosMetacritic": {
+        "valor": 8.6,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/super-mario-3d-world-plus-bowsers-fury/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/super-mario-3d-world-plus-bowsers-fury"
+      },
+      "opencritic": {
+        "valor": 89,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/10643/super-mario-3d-world-bowsers-fury",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/super-mario-3d-world-plus-bowsers-fury"
+      }
+    },
+    "super-mario-odyssey": {
+      "titulo": "Super Mario Odyssey",
+      "fonte": "https://www.dekudeals.com/items/super-mario-odyssey",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 4.7,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/super-mario-odyssey",
+        "data": "2026-11-29",
+        "votos": 8585
+      },
+      "metacritic": {
+        "valor": 97,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/super-mario-odyssey/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/super-mario-odyssey"
+      },
+      "usuariosMetacritic": {
+        "valor": 9.0,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/super-mario-odyssey/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/super-mario-odyssey"
+      },
+      "opencritic": {
+        "valor": 97,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/4504/super-mario-odyssey",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/super-mario-odyssey"
+      }
+    },
+    "super-mario-party-jamboree-nintendo-switch-2-edition": {
+      "titulo": "Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV",
+      "fonte": "https://www.dekudeals.com/items/super-mario-party-jamboree-nintendo-switch-2-edition",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 4.0,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/super-mario-party-jamboree-nintendo-switch-2-edition",
+        "data": "2026-11-29",
+        "votos": 87
+      },
+      "metacritic": {
+        "valor": 76,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/super-mario-party-jamboree-nintendo-switch-2/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/super-mario-party-jamboree-nintendo-switch-2-edition"
+      },
+      "usuariosMetacritic": {
+        "valor": 6.5,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/super-mario-party-jamboree-nintendo-switch-2/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/super-mario-party-jamboree-nintendo-switch-2-edition"
+      },
+      "opencritic": {
+        "valor": 78,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/18963/super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/super-mario-party-jamboree-nintendo-switch-2-edition"
+      }
+    },
+    "super-mario-wonder-switch-2-edition": {
+      "titulo": "Super Mario Bros. Wonder – Nintendo Switch 2 Edition + Meetup in Bellabel Park",
+      "fonte": "https://www.dekudeals.com/items/super-mario-wonder-switch-2-edition",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 4.7,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/super-mario-wonder-switch-2-edition",
+        "data": "2026-11-29",
+        "votos": 75
+      },
+      "metacritic": {
+        "valor": 85,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/super-mario-bros-wonder-nintendo-switch-2-edition/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/super-mario-wonder-switch-2-edition"
+      },
+      "usuariosMetacritic": {
+        "valor": 7.8,
+        "nome": "Metacritic (jogadores)",
+        "fonte": "https://www.metacritic.com/game/super-mario-bros-wonder-nintendo-switch-2-edition/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/super-mario-wonder-switch-2-edition"
+      },
+      "opencritic": {
+        "valor": 86,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/20256/super-mario-bros-wonder-nintendo-switch-2-edition-meetup-in-bellabel-park",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/super-mario-wonder-switch-2-edition"
+      }
+    },
+    "the-jackbox-party-pack-12": {
+      "titulo": "The Jackbox Party Pack 12",
+      "fonte": "https://www.dekudeals.com/items/the-jackbox-party-pack-12",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "metacritic": {
+        "valor": 74,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/the-jackbox-party-pack-12/",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/the-jackbox-party-pack-12"
+      },
+      "opencritic": {
+        "valor": 76,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/21509/the-jackbox-party-pack-12",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/the-jackbox-party-pack-12"
+      }
+    },
+    "the-jackbox-party-starter": {
+      "titulo": "The Jackbox Party Starter",
+      "fonte": "https://www.dekudeals.com/items/the-jackbox-party-starter",
+      "data": "2026-11-29",
+      "situacao": "consultado",
+      "comunidade": {
+        "valor": 4.2,
+        "nome": "Deku Deals",
+        "escala": 5,
+        "fonte": "https://www.dekudeals.com/items/the-jackbox-party-starter",
+        "data": "2026-11-29",
+        "votos": 10
+      },
+      "opencritic": {
+        "valor": 75,
+        "nome": "OpenCritic",
+        "fonte": "https://opencritic.com/game/13328/the-jackbox-party-starter",
+        "data": "2026-11-29",
+        "evidencia": "https://www.dekudeals.com/items/the-jackbox-party-starter"
+      }
+    },
+    "trivia-murder-party-3": {
+      "titulo": "Trivia Murder Party 3",
+      "fonte": "https://www.dekudeals.com/items/trivia-murder-party-3",
+      "data": "2026-11-29",
+      "situacao": "consultado"
+    },
+    "unrailed-2-back-on-track": {
+      "titulo": "Unrailed 2: Back on Track",
+      "fonte": "https://www.dekudeals.com/items/unrailed-2-back-on-track",
+      "data": "2026-11-29",
+      "situacao": "consultado"
+    },
+    "witchbrook": {
+      "titulo": "Witchbrook",
+      "fonte": "https://www.dekudeals.com/items/witchbrook",
+      "data": "2026-11-29",
+      "situacao": "consultado"
+    },
+    "witchtastic": {
+      "titulo": "Witchtastic",
+      "fonte": "https://www.dekudeals.com/items/witchtastic",
+      "data": "2026-11-29",
+      "situacao": "consultado"
+    }
+  },
+  "pendencias": [
+    {
+      "id": "boggle-party-netflix",
+      "fonte": "https://www.dekudeals.com/items/boggle-party-netflix",
+      "erro": "Título da página não corresponde à edição: sem título",
+      "data": "2026-11-29"
+    },
+    {
+      "id": "gartic-phone",
+      "fonte": "https://www.dekudeals.com/items/gartic-phone",
+      "erro": "Título da página não corresponde à edição: sem título",
+      "data": "2026-11-29"
+    },
+    {
+      "id": "lego-party-netflix",
+      "fonte": "https://www.dekudeals.com/items/lego-party-netflix",
+      "erro": "Título da página não corresponde à edição: sem título",
+      "data": "2026-11-29"
+    },
+    {
+      "id": "party-crashers-netflix",
+      "fonte": "https://www.dekudeals.com/items/party-crashers-netflix",
+      "erro": "Título da página não corresponde à edição: sem título",
+      "data": "2026-11-29"
+    },
+    {
+      "id": "pictionary-netflix",
+      "fonte": "https://www.dekudeals.com/items/pictionary-netflix",
+      "erro": "Título da página não corresponde à edição: sem título",
+      "data": "2026-11-29"
+    },
+    {
+      "id": "tetris-time-warp-netflix",
+      "fonte": "https://www.dekudeals.com/items/tetris-time-warp-netflix",
+      "erro": "Título da página não corresponde à edição: sem título",
+      "data": "2026-11-29"
+    }
+  ]
+}

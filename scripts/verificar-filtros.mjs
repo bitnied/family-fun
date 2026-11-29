@@ -18,6 +18,12 @@ const verificarNotas = (lista) => {
 };
 verificarNotas(listar());
 verificarNotas(separarJogos(dados, { ...estado, aba: 'encaixe' }).lista);
+for (const [ordenacao, campo, escala] of [['opencritic', 'opencritic', 100], ['comunidade', 'comunidadeDeku', 5], ['usuarios', 'usuariosMetacritic', 10]]) {
+ const notas = listar({ ordenacao }).map(({ jogo }) => jogo[campo]?.valor ?? -1);
+ assert(notas.some((n) => n >= 0));
+ assert(notas.every((n) => n === -1 || (n >= 0 && n <= escala)));
+ assert.deepEqual(notas, [...notas].sort((a, b) => b - a), `A escala de ${ordenacao} deve ordenar separadamente`);
+}
 assert.equal(new Set(ids(listar())).size, listar().length, 'Uma ficha por jogo');
 const keep = listar().find(({ jogo }) => jogo.id === 'keep-talking-and-nobody-explodes');
 assert(keep);
