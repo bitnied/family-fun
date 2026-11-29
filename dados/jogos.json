@@ -521,7 +521,10 @@
       "qualidades": [
         "criativo",
         "personagens"
-      ]
+      ],
+      "ano": 2020,
+      "anoFonte": "https://crossyroadcastle.squarespace.com/press-kit",
+      "anoConsultadoEm": "2026-11-29"
     },
     "songpop-party": {
       "titulo": "SongPop Party",
@@ -549,7 +552,10 @@
           "conexao": "dispositivos"
         }
       ],
-      "fonte": "https://apps.apple.com/br/app/songpop-party/id1551639567"
+      "fonte": "https://apps.apple.com/br/app/songpop-party/id1551639567",
+      "ano": 2021,
+      "anoFonte": "https://www.youtube.com/watch?v=qJIwhePBxPQ",
+      "anoConsultadoEm": "2026-11-29"
     },
     "pictionary-netflix": {
       "titulo": "Pictionary: Noite de Jogos",
@@ -579,7 +585,10 @@
           "conexao": "dispositivos"
         }
       ],
-      "fonte": "https://help.netflix.com/pt/node/485833267901029"
+      "fonte": "https://help.netflix.com/pt/node/485833267901029",
+      "ano": 2025,
+      "anoFonte": "https://www.netflix.com/tudum/articles/new-netflix-games-play-on-tv-2025",
+      "anoConsultadoEm": "2026-11-29"
     },
     "boggle-party-netflix": {
       "titulo": "Boggle Party",
@@ -608,7 +617,10 @@
           "conexao": "dispositivos"
         }
       ],
-      "fonte": "https://help.netflix.com/pt/node/486016964629093"
+      "fonte": "https://help.netflix.com/pt/node/486016964629093",
+      "ano": 2025,
+      "anoFonte": "https://www.netflix.com/tudum/articles/new-netflix-games-play-on-tv-2025",
+      "anoConsultadoEm": "2026-11-29"
     },
     "party-crashers-netflix": {
       "titulo": "Party Crashers: Fool Your Friends",
@@ -640,7 +652,10 @@
       "fonte": "https://www.netflix.com/tudum/articles/netflix-party-games-play-on-tv",
       "qualidades": [
         "criativo"
-      ]
+      ],
+      "ano": 2025,
+      "anoFonte": "https://www.netflix.com/tudum/articles/new-netflix-games-play-on-tv-2025",
+      "anoConsultadoEm": "2026-11-29"
     },
     "tetris-time-warp-netflix": {
       "titulo": "Tetris Time Warp",
@@ -668,7 +683,10 @@
           "conexao": "dispositivos"
         }
       ],
-      "fonte": "https://www.netflix.com/tudum/articles/netflix-party-games-play-on-tv"
+      "fonte": "https://www.netflix.com/tudum/articles/netflix-party-games-play-on-tv",
+      "ano": 2025,
+      "anoFonte": "https://www.netflix.com/tudum/articles/new-netflix-games-play-on-tv-2025",
+      "anoConsultadoEm": "2026-11-29"
     },
     "lego-party-netflix": {
       "titulo": "LEGO Party!",
@@ -697,7 +715,10 @@
           "conexao": "dispositivos"
         }
       ],
-      "fonte": "https://help.netflix.com/pt/node/484677684925028"
+      "fonte": "https://help.netflix.com/pt/node/484677684925028",
+      "ano": 2025,
+      "anoFonte": "https://www.netflix.com/tudum/articles/new-netflix-games-play-on-tv-2025",
+      "anoConsultadoEm": "2026-11-29"
     },
     "mario-kart-8-deluxe": {
       "idade": 0,
@@ -901,7 +922,10 @@
           "assinaturaOnline": "Nintendo Switch Online"
         }
       ],
-      "fonte": "https://help.ea.com/pt-br/articles/it-takes-two/it-takes-two/how-to-play/"
+      "fonte": "https://help.ea.com/pt-br/articles/it-takes-two/it-takes-two/how-to-play/",
+      "ano": 2021,
+      "anoFonte": "https://news.ea.com/press-releases/press-releases-details/2021/It-Takes-Two-EA-and-Hazelights-Thrilling-Co-op-Only-Action-Adventure-Game-Launches-Today/default.aspx",
+      "anoConsultadoEm": "2026-11-29"
     },
     "pokemon-pokopia": {
       "titulo": "Pokémon Pokopia",
@@ -1004,7 +1028,10 @@
           "data": "2026-11-28",
           "assinaturaOnline": "Nintendo Switch Online"
         }
-      ]
+      ],
+      "ano": 2021,
+      "anoFonte": "https://www.nintendo.com/us/store/products/super-mario-3d-world-plus-bowsers-fury-switch/",
+      "anoConsultadoEm": "2026-11-29"
     },
     "super-mario-odyssey": {
       "titulo": "Super Mario Odyssey",
@@ -1051,7 +1078,10 @@
             "switch1"
           ]
         }
-      ]
+      ],
+      "ano": 2017,
+      "anoFonte": "https://www.nintendo.com/us/store/products/super-mario-odyssey-switch/",
+      "anoConsultadoEm": "2026-11-29"
     },
     "captain-toad-treasure-tracker": {
       "titulo": "Captain Toad: Treasure Tracker",
@@ -1098,7 +1128,10 @@
             "switch1"
           ]
         }
-      ]
+      ],
+      "ano": 2018,
+      "anoFonte": "https://www.nintendo.com/us/store/products/captain-toad-treasure-tracker-switch/",
+      "anoConsultadoEm": "2026-11-29"
     },
     "clubhouse-games-51-worldwide-classics": {
       "titulo": "Clubhouse Games: 51 Worldwide Classics",
@@ -1156,7 +1189,10 @@
           "data": "2026-11-28",
           "assinaturaOnline": "Nintendo Switch Online"
         }
-      ]
+      ],
+      "ano": 2020,
+      "anoFonte": "https://www.nintendo.com/us/store/products/clubhouse-games-51-worldwide-classics-switch/",
+      "anoConsultadoEm": "2026-11-29"
     },
     "super-mario-wonder-switch-2-edition": {
       "titulo": "Super Mario Bros. Wonder – Nintendo Switch 2 Edition + Meetup in Bellabel Park",
@@ -1202,7 +1238,10 @@
             "switch1"
           ]
         }
-      ]
+      ],
+      "ano": 2026,
+      "anoFonte": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Super-Mario-Bros-Wonder-Nintendo-Switch-2-Edition-Meetup-in-Bellabel-Park-2915162.html",
+      "anoConsultadoEm": "2026-11-29"
     },
     "super-mario-party-jamboree-nintendo-switch-2-edition": {
       "titulo": "Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV",
@@ -1234,7 +1273,10 @@
             "switch2"
           ]
         }
-      ]
+      ],
+      "ano": 2025,
+      "anoFonte": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-Edition/Super-Mario-Party-Jamboree-Nintendo-Switch-2-Edition-Jamboree-TV-2785806.html",
+      "anoConsultadoEm": "2026-11-29"
     }
   }
 }

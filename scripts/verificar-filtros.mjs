@@ -5,18 +5,29 @@ import { buscarNoCatalogo, capacidade, separarFilmes, separarJogos } from '../we
 import { interpretarBusca } from '../web/busca.js';
 
 const dados = JSON.parse(fs.readFileSync(new URL('../dist/catalogo.json', import.meta.url)));
-const estado = { pessoas: new Set(['tiago', 'luna']), numero: 2, busca: '', soCoop: true,
-  aba: 'acervo', ordenacao: 'critica' };
+const estado = { numero: 2, busca: '', soCoop: true, aba: 'acervo' };
 const listar = (filtros = {}) => separarJogos(dados, { ...estado, ...filtros }).lista;
 const ids = (lista) => lista.map(({ jogo }) => jogo.id).sort();
-assert.equal(dados.familia.pessoas.find((p) => p.id === 'luna').idade, 9);
-assert.equal(dados.familia.filtros.restringirIdade, false);
-assert.deepEqual(ids(listar()), ids(listar({ pessoas: new Set(['tiago']) })), 'Luna não deve excluir jogos por idade no padrão');
-const restritos = listar({ restringirIdade: true });
-assert(restritos.length < listar().length);
-assert(restritos.every(({ jogo }) => jogo.idade != null && jogo.idade <= 9));
-assert(listar().some(({ jogo }) => jogo.idade == null));
-assert(listar().some(({ jogo }) => jogo.idade > 9));
+const ordem = (lista) => lista.map(({ jogo }) => jogo.id);
+assert.deepEqual(ordem(listar()), ordem(listar({ pessoas: new Set(['luna']), restringirIdade: true })), 'Nomes e idade não devem afetar jogos, nem por estado antigo');
+assert.deepEqual(ordem(listar()), ordem(listar({ pessoas: new Set(['tiago', 'elisa']) })));
+assert(dados.jogos.every((jogo) => !('idade' in jogo) && !('idadeFonte' in jogo)));
+const verificarNotas = (lista) => {
+ const notas = lista.map(({ jogo }) => jogo.critica?.valor ?? -1);
+ assert.deepEqual(notas, [...notas].sort((a, b) => b - a), 'Metacritic deve ordenar por padrão, com notas ausentes ao fim');
+};
+verificarNotas(listar());
+verificarNotas(separarJogos(dados, { ...estado, aba: 'encaixe' }).lista);
+assert.equal(new Set(ids(listar())).size, listar().length, 'Uma ficha por jogo');
+const keep = listar().find(({ jogo }) => jogo.id === 'keep-talking-and-nobody-explodes');
+assert(keep);
+assert.equal(keep.jogo.ano, 2015);
+assert.deepEqual([...new Set(keep.modos.map((modo) => modo.plataforma))].sort(), ['ps4', 'switch1', 'switch2']);
+const pokopiaQuatro = listar({ numero: 4 }).find(({ jogo }) => jogo.id === 'pokemon-pokopia');
+assert(pokopiaQuatro);
+assert(pokopiaQuatro.modos.every((modo) => !modo.aparelhos?.includes('switch1')), 'Não anunciar o Switch 1 da dupla GameShare para um grupo de quatro');
+const limitados = listar({ tempo: 30 });
+assert(limitados.every(({ modos }) => modos.every((modo) => modo.tempo && modo.tempo.minutos <= 30)), 'Plataformas agrupadas devem respeitar o filtro de tempo');
 
 const switch1 = listar({ plataformas: new Set(['switch1']) });
 const ps5 = listar({ plataformas: new Set(['ps5']) });
@@ -67,4 +78,4 @@ assert(buscar('jogos cooperativos GameShare local para 2 jogadores').length >= 7
 assert(buscar('jogos cooperativos online para 2 jogadores').length > 0);
 const filmes = separarFilmes(dados, { pessoas: new Set(['tiago', 'elisa', 'luna']), busca: '', gratis: true, aba: 'companhia' });
 assert(filmes.recomendados.some((f) => !f.extra));
-console.log(`Filtros conferidos: ${restritos.length} jogos com restrição de idade; ${listar().length} sem restrição; ${compartilhados.length} cooperativos com GameShare local.`);
+console.log(`Filtros conferidos: ${listar().length} cooperativos sem filtros por pessoa/idade; Metacritic decrescente; plataformas agrupadas; ${compartilhados.length} cooperativos com GameShare local.`);

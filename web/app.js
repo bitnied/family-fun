@@ -29,7 +29,7 @@ const titulos = {
 const elementos = $('#app');
 const estados = {
   filmes: { pessoas: new Set(['tiago', 'elisa', 'luna']), gratis: true, restringirIdade: false, aba: 'companhia', busca: '', tipo: '', servico: '', tempo: 0, ordenacao: 'imdb', clima: '', offset: 0, limite: 12 },
-  jogos: { pessoas: new Set(), gratis: false, restringirIdade: false, aba: 'encaixe', busca: '', numero: 4, leo: '', iniciantes: false, todos: false, soCoop: false, celular: false, plataformas: new Set(), multiplayer: '', gameshare: false, tempo: 0, ordenacao: 'critica', offset: 0, limite: 12 },
+  jogos: { gratis: false, aba: 'encaixe', busca: '', numero: 4, leo: '', iniciantes: false, todos: false, soCoop: false, celular: false, plataformas: new Set(), multiplayer: '', gameshare: false, tempo: 0, ordenacao: 'critica', offset: 0, limite: 12 },
   leitura: { pessoas: new Set(), gratis: true, formato: '', ordenacao: '', aba: 'companhia', busca: '', offset: 0, limite: 12 },
 };
 let pagina = '';
@@ -192,13 +192,6 @@ function filtrosJogos(estado) {
           <button type="button" data-action="numero" data-value="1" aria-label="Aumentar jogadores">+</button>
         </div>
       </fieldset>
-      <fieldset><legend>Quem da família joga?</legend><div class="chips">${pessoas(estado)}</div></fieldset>
-      <fieldset><legend>Alguém cuida do Leo?</legend>
-        <div class="chips">
-          ${chip('leo', 'livre', 'Sim', estado.leo === 'livre')}
-          ${chip('leo', 'turnos', 'Vamos revezar', estado.leo === 'turnos')}
-        </div>
-      </fieldset>
     </div>
     <div class="game-toggles">
       ${toggle('iniciantes', 'Tem iniciantes', estado)}
@@ -220,10 +213,15 @@ function filtrosJogos(estado) {
     <details class="more">
       <summary>${icon('sliders')} Mais filtros</summary>
       <div class="advanced">
+        <fieldset><legend>Alguém cuida do Leo?</legend>
+          <div class="chips">
+            ${chip('leo', 'livre', 'Sim', estado.leo === 'livre')}
+            ${chip('leo', 'turnos', 'Vamos revezar', estado.leo === 'turnos')}
+          </div>
+        </fieldset>
         ${toggle('celular', 'Celular como controle', estado)}
         ${toggle('soCoop', 'Só cooperativos', estado)}
         ${toggle('gratis', 'Sem custo extra', estado)}
-        ${filtroIdade(estado)}
       </div>
     </details>
   </section>`;
@@ -317,13 +315,17 @@ function jogoCard({ jogo, modo, modos, encaixe, minutos }, destaque, index) {
   const acesso = modo.acesso === 'incluido' ? `Incluído · ${modo.servico}` : modo.acesso === 'assinatura' ? `Requer ${modo.servico || 'assinatura'}` : acessoNome[modo.acesso];
   const consulta = modo.acesso === 'tenho' || modo.acesso === 'edicao' ? dados.deku.consultadoEm : modo.data;
   const outros = modos.filter((opcao) => opcao !== modo);
+  const plataformas = [...new Set(modos.flatMap((opcao) => opcao.aparelhos || [opcao.plataforma]))];
+  const nomesPlataformas = plataformas.map((id) => dados.familia.plataformas[id].nome);
+  const acessoRotulo = plataformas.length > 1 ? `${dados.familia.plataformas[modo.plataforma].nome} · ${acesso}` : acesso;
   return `<article class="card" data-id="${jogo.id}" data-rank="${index}" data-fit="${encaixe}">
     ${destaque ? cartaz(rotulo, modo.controle === 'celular' ? 'phone' : 'game') : ''}
     <div class="card-body">
-      ${destaque ? '' : `<p class="eyebrow">${escapar(jogo.lancado ? rotulo : 'Lançamento a confirmar')}</p>`}
-      <h3>${escapar(jogo.titulo)}</h3>
-      <div class="badges">${badge(vagas(modo))}${badge(minutos ? `${modo.tempo.estimativa || encaixe === 'rodizio' ? '≈ ' : ''}${minutosTexto(minutos)}` : '')}${badge(notaCritica(jogo.critica))}${badge(idade(jogo.idade))}${badge(acesso, semCusto(modo.acesso) ? 'ready' : 'caution')}${badge(jogo.desejado ? 'Na lista de desejos' : '')}</div>
-      <p class="availability">${pontos(dados.familia.plataformas[modo.plataforma].nome, multiplayerNome(modo), modo.aConfirmar ? '' : controleNome[modo.controle])}</p>
+      <h3>${escapar(jogo.titulo)} <span class="year">${escapar(jogo.ano || 'Ano a confirmar')}</span></h3>
+      <div class="badges game-rating">${badge(notaCritica(jogo.critica) || 'Metacritic a confirmar')}</div>
+      <p class="availability game-platforms">${pontos(...nomesPlataformas)}</p>
+      <div class="badges">${badge(vagas(modo))}${badge(minutos ? `${modo.tempo.estimativa || encaixe === 'rodizio' ? '≈ ' : ''}${minutosTexto(minutos)}` : '')}${badge(acessoRotulo, semCusto(modo.acesso) && !modo.custoOnline ? 'ready' : 'caution')}${badge(jogo.desejado ? 'Na lista de desejos' : '')}</div>
+      <p class="reason">${pontos(jogo.lancado ? rotulo : 'Lançamento a confirmar', multiplayerNome(modo), modo.aConfirmar ? '' : controleNome[modo.controle])}</p>
       ${modo.assinaturaOnline ? `<p class="reason">${escapar(modo.assinaturaOnline)} para jogar online${modo.custoOnline ? ' · assinatura não registrada como ativa' : ''}.</p>` : ''}
       ${jogo.motivo ? `<p class="reason">${escapar(jogo.motivo)}</p>` : ''}
       ${encaixe === 'rodizio' || estados.jogos.leo === 'turnos' ? `<p class="reason">${escapar(modo.rodadas || '')}</p>` : ''}
@@ -334,11 +336,10 @@ function jogoCard({ jogo, modo, modos, encaixe, minutos }, destaque, index) {
         ${modo.controle === 'individual' && dados.familia.plataformas[modo.plataforma].controles == null ? '<p>Confiram quantos controles compatíveis estão disponíveis.</p>' : ''}
         ${modo.rodadas && encaixe !== 'rodizio' && estados.jogos.leo !== 'turnos' ? `<p>${escapar(modo.rodadas)}</p>` : ''}
         ${jogo.acessibilidade ? `<p>${escapar(jogo.acessibilidade)}</p>` : ''}
-        ${jogo.idade == null ? '<p>Faixa etária a confirmar.</p>' : ''}
         ${minutos ? `<p>${escapar(modo.tempo.contexto)}${encaixe === 'rodizio' ? ' O tempo exibido inclui uma bateria para cada grupo.' : ''}</p>` : ''}
         ${link(modo.tempo?.fonte, 'Fonte de duração')}
         ${fonteCritica(jogo.critica)}
-        ${link(jogo.idadeFonte, 'Fonte da faixa etária')}
+        ${link(jogo.anoFonte, 'Fonte do ano de lançamento')}
         ${outros.length ? `<p>Outros modos e plataformas</p><ul>${outros.map((outro) => `<li>${descricaoModo(outro)}</li>`).join('')}</ul>` : ''}
         ${consulta ? `<p>Dados consultados em ${dataBR(consulta)}.</p>` : ''}${link(modo.fonte, 'Conferir fonte')}
       </details>
@@ -403,7 +404,7 @@ function atualizarResultados() {
   const jogos = pagina === 'jogos';
   const { separar, card } = secoes[pagina];
   const { recomendados, lista } = separar(dados, estado);
-  const nomes = dados.familia.pessoas.filter((pessoa) => estado.pessoas.has(pessoa.id)).map((pessoa) => pessoa.nome);
+  const nomes = dados.familia.pessoas.filter((pessoa) => estado.pessoas?.has(pessoa.id)).map((pessoa) => pessoa.nome);
   const filmes = pagina === 'filmes';
   const principais = filmes ? recomendados.filter((item) => !item.extra) : recomendados;
   const extras = filmes ? recomendados.filter((item) => item.extra) : [];
@@ -442,7 +443,7 @@ function resultadoSelecionado() {
   if (pagina === 'filmes' || pagina === 'leitura') {
     return dados[pagina].find((ficha) => ficha.id === tituloSelecionado);
   }
-  return separarJogos(dados, { ...estados.jogos, busca: '', pessoas: new Set(), plataformas: new Set(), multiplayer: '', gameshare: false, gratis: false,
+  return separarJogos(dados, { ...estados.jogos, busca: '', plataformas: new Set(), multiplayer: '', gameshare: false, gratis: false,
     tempo: 0, celular: false, soCoop: false, aba: 'acervo' }).lista.find(({ jogo }) => jogo.id === tituloSelecionado);
 }
 
@@ -512,7 +513,6 @@ elementos.addEventListener('click', (event) => {
       if (estado.pessoas.has(value)) estado.pessoas.delete(value);
       else estado.pessoas.add(value);
       trocarPressionado(botao, estado.pessoas.has(value));
-      if (pagina === 'jogos' && estado.pessoas.size > estado.numero) novoTamanho(estado, estado.pessoas.size);
     } else if (action === 'plataforma') {
       if (!value) estado.plataformas.clear();
       else if (estado.plataformas.has(value)) estado.plataformas.delete(value);
@@ -523,7 +523,7 @@ elementos.addEventListener('click', (event) => {
       estado[action] = action === 'leo' && estado[action] === value ? '' : value;
       document.querySelectorAll(`[data-action="${action}"]`).forEach((no) => trocarPressionado(no, no.dataset.value === estado[action]));
     } else if (action === 'numero') {
-      novoTamanho(estado, Math.max(estado.pessoas.size, estado.numero + Number(value)));
+      novoTamanho(estado, estado.numero + Number(value));
     }
   }
   atualizarResultados();
@@ -534,7 +534,7 @@ function ajustarFiltro(event) {
   const estado = estados[pagina];
   const chave = campo.dataset.setting;
   if (!estado || !chave || (event.type === 'input' && chave !== 'busca') || (event.type === 'change' && chave === 'busca')) return;
-  if (chave === 'numero') novoTamanho(estado, Math.max(estado.pessoas.size, Number(campo.value) || estado.numero));
+  if (chave === 'numero') novoTamanho(estado, Number(campo.value) || estado.numero);
   else if (campo.type === 'checkbox') estado[chave] = campo.checked;
   else estado[chave] = chave === 'tempo' ? Number(campo.value) : campo.value;
   if (chave === 'gameshare' && estado.gameshare) {
@@ -636,7 +636,7 @@ try {
   const resposta = await fetch('catalogo.json');
   if (!resposta.ok) throw new Error(`HTTP ${resposta.status}`);
   dados = await resposta.json();
-  estados.filmes.restringirIdade = estados.jogos.restringirIdade = dados.familia.filtros?.restringirIdade ?? false;
+  estados.filmes.restringirIdade = dados.familia.filtros?.restringirIdade ?? false;
   mudarPagina();
   addEventListener('hashchange', mudarPagina);
 } catch (erro) {

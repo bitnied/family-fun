@@ -173,16 +173,18 @@ def jogos(familia):
         critica = ficha.get("critica")
         if critica is None and meta.get("criticScore") is not None and meta.get("url"):
             critica = {"valor": meta["criticScore"], "fonte": meta["url"], "nome": "Metacritic"}
+        data_lancamento = ficha.get("dataLancamento") or importado.get("releaseDate")
+        ano = ficha.get("ano") or (int(data_lancamento[:4]) if data_lancamento and re.match(r"^\d{4}", data_lancamento) else None)
         saida.append({
             "critica": critica, "id": id_jogo, "titulo": titulo, "modos": saida_modos,
-            "idade": ficha.get("idade"), "idadeFonte": ficha.get("idadeFonte"), "facil": ficha.get("facil", False),
+            "ano": ano, "anoFonte": ficha.get("anoFonte"), "facil": ficha.get("facil", False),
             "coop": ficha.get("coop", importado.get("coopMainMode", False)),
             "curadoria": ficha.get("curadoria", 0), "motivo": ficha.get("motivo"),
             "acessibilidade": ficha.get("acessibilidade"), "generos": importado.get("genre", []),
             "qualidades": ficha.get("qualidades", []),
             "lancado": ficha.get("lancado", importado.get("released", True)),
             "desejado": desejado,
-            "dataLancamento": importado.get("releaseDate"),
+            "dataLancamento": data_lancamento,
         })
     return sorted(saida, key=lambda item: chave(item["titulo"])), {
         "colecao": len(colecao), "desejos": len(desejos),
