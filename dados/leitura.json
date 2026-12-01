@@ -640,5 +640,137 @@
     "motivo": "Biografia de José “Pepe” Mujica.",
     "estadoLeitura": "Na lista de leitura",
     "edicoes": []
+  },
+  {
+    "id": "lista-2001-uma-odisseia-no-espaco",
+    "titulo": "2001: Uma odisseia no espaço",
+    "autor": "Arthur C. Clarke",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
+    "estadoLeitura": "Status de leitura em aberto",
+    "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
+    "edicoes": []
+  },
+  {
+    "id": "lista-a-cavalaria-vermelha",
+    "titulo": "A cavalaria vermelha",
+    "autor": "Isaac Bábel",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
+    "estadoLeitura": "Status de leitura em aberto",
+    "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
+    "edicoes": []
+  },
+  {
+    "id": "lista-a-luta",
+    "titulo": "A luta",
+    "autor": "Norman Mailer",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
+    "estadoLeitura": "Status de leitura em aberto",
+    "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
+    "edicoes": []
+  },
+  {
+    "id": "lista-a-trilogia-de-nova-york",
+    "titulo": "A trilogia de Nova York",
+    "autor": "Paul Auster",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
+    "estadoLeitura": "Status de leitura em aberto",
+    "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
+    "edicoes": []
+  },
+  {
+    "id": "lista-breve-historia-de-quase-tudo",
+    "titulo": "Breve história de quase tudo",
+    "autor": "Bill Bryson",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
+    "estadoLeitura": "Status de leitura em aberto",
+    "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
+    "edicoes": []
+  },
+  {
+    "id": "lista-corazon-tan-blanco",
+    "titulo": "Corazón tan blanco",
+    "autor": "Javier Marías",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
+    "estadoLeitura": "Status de leitura em aberto",
+    "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
+    "edicoes": []
+  },
+  {
+    "id": "lista-grande-sertao-veredas",
+    "titulo": "Grande sertão: veredas",
+    "autor": "João Guimarães Rosa",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de 2011–2012 com status de leitura em aberto. Indicação de Firpo.",
+    "estadoLeitura": "Status de leitura em aberto",
+    "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
+    "edicoes": []
+  },
+  {
+    "id": "lista-historia-do-mundo-para-as-criancas",
+    "titulo": "História do mundo para as crianças",
+    "autor": "Monteiro Lobato",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
+    "estadoLeitura": "Status de leitura em aberto",
+    "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
+    "edicoes": []
+  },
+  {
+    "id": "lista-o-aleph",
+    "titulo": "O Aleph",
+    "autor": "Jorge Luis Borges",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
+    "estadoLeitura": "Status de leitura em aberto",
+    "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
+    "edicoes": []
+  },
+  {
+    "id": "lista-que-farei-quando-tudo-arde",
+    "titulo": "Que farei quando tudo arde?",
+    "autor": "António Lobo Antunes",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
+    "estadoLeitura": "Status de leitura em aberto",
+    "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
+    "edicoes": []
+  },
+  {
+    "id": "lista-suttree",
+    "titulo": "Suttree",
+    "autor": "Cormac McCarthy",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
+    "estadoLeitura": "Status de leitura em aberto",
+    "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
+    "edicoes": []
+  },
+  {
+    "id": "lista-the-human-stain",
+    "titulo": "The Human Stain",
+    "autor": "Philip Roth",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
+    "estadoLeitura": "Status de leitura em aberto",
+    "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
+    "edicoes": []
   }
 ]
