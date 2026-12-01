@@ -355,15 +355,17 @@ function jogoCard({ jogo, modo, modos, encaixe, minutos }, destaque, index) {
 }
 
 function leituraCard(obra, destaque, index) {
-  const rotulo = [...new Set(obra.edicoes.map((edicao) => formatos[edicao.formato]))].join(' · ');
+  const rotulo = [...new Set(obra.edicoes.map((edicao) => formatos[edicao.formato]))].join(' · ') || 'Leitura';
   return `<article class="card" data-id="${escapar(obra.id)}" data-rank="${index}">
     ${destaque ? cartaz(rotulo, 'book') : ''}
     <div class="card-body">
       ${destaque ? '' : `<p class="eyebrow">${escapar(rotulo)}</p>`}
       <h3>${escapar(obra.titulo)}</h3>
       <p class="availability">${escapar(obra.autor)}</p>
-      <div class="badges">${badge(notaCritica(obra.critica))}</div>
-      <p class="reason">${escapar(obra.motivo)}</p>
+      <div class="badges">${badge(notaCritica(obra.critica))}${badge(obra.estadoLeitura)}</div>
+      ${obra.motivo ? `<p class="reason">${escapar(obra.motivo)}</p>` : ''}
+      ${obra.historico ? `<p>${escapar(obra.historico)}</p>` : ''}
+      ${obra.edicoes.length ? '' : '<p>Edição e disponibilidade a conferir.</p>'}
       <ul class="edition-list">
         ${obra.edicoes.map((edicao) => `<li>
           <div>${link(edicao.fonte, edicao.formato === 'audible' ? 'Abrir no Audible' : 'Abrir na Amazon')}${badge(edicao.rotulo, semCusto(edicao.acesso) ? 'ready' : '')}</div>

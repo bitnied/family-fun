@@ -68,7 +68,8 @@
         "fonte": "https://www.amazon.com.br/dp/B0BW6P7NDD",
         "data": "2026-11-27"
       }
-    ]
+    ],
+    "historico": "Lido em 2025, conforme o projeto Livros."
   },
   {
     "id": "ideias-de-canario",
@@ -319,5 +320,325 @@
         "evidencia": "https://www.audible.com.br/series/Contos-Classicos-Colecao-Era-uma-vez-Classic-Tales-Once-upon-a-Time-Collection-Audiolivros/B0DC6Z1FHY"
       }
     ]
+  },
+  {
+    "id": "lista-a-historia-sem-fim",
+    "titulo": "A história sem fim",
+    "autor": "Michael Ende",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "The Neverending Story.",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-a-linguagem-da-girafa",
+    "titulo": "A linguagem da girafa",
+    "autor": "Jean Morrison",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-a-mao-esquerda-da-escuridao",
+    "titulo": "A mão esquerda da escuridão",
+    "autor": "Ursula K. Le Guin",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-a-vida-e-as-opinioes-do-cavalheiro-tristram-shandy",
+    "titulo": "A vida e as opiniões do cavalheiro Tristram Shandy",
+    "autor": "Laurence Sterne",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Referência para Machado de Assis em Memórias póstumas de Brás Cubas.",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-brasil-no-espelho-um-guia-para-entender-o-brasil-e-os-brasileiros",
+    "titulo": "Brasil no espelho: um guia para entender o Brasil e os brasileiros",
+    "autor": "Felipe Nunes",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de Luigi.",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-capitaes-da-areia",
+    "titulo": "Capitães da Areia",
+    "autor": "Jorge Amado",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-como-a-mente-funciona",
+    "titulo": "Como a mente funciona",
+    "autor": "Steven Pinker",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-conflito-de-visoes",
+    "titulo": "Conflito de visões",
+    "autor": "Thomas Sowell",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-contato",
+    "titulo": "Contato",
+    "autor": "Carl Sagan",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-cry-like-a-man",
+    "titulo": "Cry Like a Man",
+    "autor": "Jason Wilson",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Referência ao autor como sensei.",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-devoradores-de-estrelas",
+    "titulo": "Devoradores de estrelas",
+    "autor": "Andy Weir",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Project Hail Mary.",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-duna",
+    "titulo": "Duna",
+    "autor": "Frank Herbert",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-educar-na-curiosidade",
+    "titulo": "Educar na curiosidade",
+    "autor": "Catherine L’Ecuyer",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de Leo.",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-fausto",
+    "titulo": "Fausto",
+    "autor": "Johann Wolfgang von Goethe",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-hamlet",
+    "titulo": "Hamlet",
+    "autor": "William Shakespeare",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-how-to-take-smart-notes",
+    "titulo": "How to Take Smart Notes",
+    "autor": "Sönke Ahrens",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de Leo.",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-mar-morto",
+    "titulo": "Mar morto",
+    "autor": "Jorge Amado",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Sugestão para começar pelo autor.",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-nas-montanhas-da-loucura",
+    "titulo": "Nas montanhas da loucura",
+    "autor": "H. P. Lovecraft",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-o-cheiro-do-ralo",
+    "titulo": "O cheiro do ralo",
+    "autor": "Lourenço Mutarelli",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-o-deus-das-pequenas-coisas",
+    "titulo": "O deus das pequenas coisas",
+    "autor": "Arundhati Roy",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-o-estrangeiro",
+    "titulo": "O estrangeiro",
+    "autor": "Albert Camus",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-o-jogo-das-contas-de-vidro",
+    "titulo": "O jogo das contas de vidro",
+    "autor": "Hermann Hesse",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "The Glass Bead Game. Sociedade futura que combina arte e ciência.",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-o-perfume-historia-de-um-assassino",
+    "titulo": "O perfume: história de um assassino",
+    "autor": "Patrick Süskind",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-perdido-em-marte",
+    "titulo": "Perdido em Marte",
+    "autor": "Andy Weir",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-peter-pan",
+    "titulo": "Peter Pan",
+    "autor": "J. M. Barrie",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Edição a confirmar.",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-primavera-num-espelho-partido",
+    "titulo": "Primavera num espelho partido",
+    "autor": "Mario Benedetti",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-ser-livre-com-sartre",
+    "titulo": "Ser livre com Sartre",
+    "autor": "Frédéric Allouche",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Já iniciado.",
+    "estadoLeitura": "Em leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-sobre-os-ossos-dos-mortos",
+    "titulo": "Sobre os ossos dos mortos",
+    "autor": "Olga Tokarczuk",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-suzane-assassina-e-manipuladora",
+    "titulo": "Suzane: assassina e manipuladora",
+    "autor": "Ullisses Campbell",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-talk-like-ted",
+    "titulo": "Talk Like TED",
+    "autor": "Carmine Gallo",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Indicação de Livia, Topper Press.",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-the-disaster-artist-my-life-inside-the-room-the-greatest-bad-movie-ever-made",
+    "titulo": "The Disaster Artist: My Life Inside The Room, the Greatest Bad Movie Ever Made",
+    "autor": "Greg Sestero e Tom Bissell",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Edição em inglês.",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
+  },
+  {
+    "id": "lista-uma-ovelha-negra-no-poder",
+    "titulo": "Uma ovelha negra no poder",
+    "autor": "Andrés Danza e Ernesto Tulbovitz",
+    "pessoas": [],
+    "curadoria": 0,
+    "motivo": "Biografia de José “Pepe” Mujica.",
+    "estadoLeitura": "Na lista de leitura",
+    "edicoes": []
   }
 ]

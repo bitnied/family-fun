@@ -141,7 +141,7 @@ export function separarLeitura(dados, estado) {
     if (!relevanciaLeitura(obra, estado.busca)) return [];
     const edicoes = obra.edicoes.filter((edicao) => (!estado.formato || edicao.formato === estado.formato)
       && (!estado.gratis || edicao.formato !== 'audible' || semCusto(edicao.acesso)));
-    return edicoes.length ? [{ ...obra, edicoes }] : [];
+    return edicoes.length || (!obra.edicoes.length && !estado.formato) ? [{ ...obra, edicoes }] : [];
   });
   const encaixa = (obra) => grupo.every(({ id }) => obra.pessoas.includes(id));
   const pontuar = (obra) => 10 * autores.filter((autor) => autor === obra.autor).length
@@ -189,7 +189,8 @@ function buscarLeitura(dados, pedido) {
   return separarLeitura(dados, estado).lista
     .flatMap((obra) => {
       const edicoes = pedido.gratis ? obra.edicoes.filter((edicao) => semCusto(edicao.acesso)) : obra.edicoes;
-      return edicoes.length ? [{ ficha: { ...obra, edicoes }, relevancia: relevanciaLeitura(obra, pedido.texto) }] : [];
+      return edicoes.length || (!obra.edicoes.length && !pedido.gratis && !pedido.formato)
+        ? [{ ficha: { ...obra, edicoes }, relevancia: relevanciaLeitura(obra, pedido.texto) }] : [];
     });
 }
 
