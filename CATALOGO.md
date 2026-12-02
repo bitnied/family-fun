@@ -581,7 +581,7 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - **Substance** · #Elisa-Tiago · concluído em 2026-04-20
 - **Buy Now** · #Elisa-Tiago · concluído em 2025-08-23
 - **A Baleia** · #Elisa-Tiago · concluído em 2025-10-31
-- **Ruptura** · #Elisa-Tiago · concluído em 2025-04-21
+- **Ruptura** · #Elisa-Tiago · concluído em 2025-04-21 · série · 2 de 2 temporadas
 - **Auto da Compadecida 2** · #Elisa-Tiago · concluído em 2025-10-31
-- **Black Mirror** · #Tiago · concluído em 2025-09-27
+- **Black Mirror** · #Tiago · concluído em 2025-09-27 · série · ? de 7 temporadas
 - **Taxi Driver** · #Tiago · concluído em 2025-09-27

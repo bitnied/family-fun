@@ -8,7 +8,10 @@
       ],
       "motivo": "Episódios curtos, humor brasileiro e uma animação que vive inventando regras próprias.",
       "idadeFonte": "https://www.hbomax.com/br/pt/show/d604df42-61ae-43a5-a5a7-068054d4b8f3",
-      "tituloIngles": "Jorel’s Brother"
+      "tituloIngles": "Jorel’s Brother",
+      "temporadas": 5,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/irmao-do-jorel",
+      "temporadasData": "2026-12-02"
     },
     "Wonka (2023)": {
       "idade": 10,
@@ -268,7 +271,10 @@
         "fonte": "https://www.rottentomatoes.com/tv/squid_game",
         "data": "2026-11-27"
       },
-      "tituloIngles": "Squid Game"
+      "tituloIngles": "Squid Game",
+      "temporadas": 3,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/ojingeo-geim",
+      "temporadasData": "2026-12-02"
     },
     "Vício Inerente (2014)": {
       "climas": [
@@ -360,7 +366,10 @@
         "fonte": "https://www.rottentomatoes.com/tv/the_sopranos",
         "data": "2026-11-27"
       },
-      "tituloIngles": "The Sopranos"
+      "tituloIngles": "The Sopranos",
+      "temporadas": 6,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/die-sopranos",
+      "temporadasData": "2026-12-02"
     },
     "Planeta dos Abutres (2023)": {
       "critica": {
@@ -369,7 +378,10 @@
         "fonte": "https://www.rottentomatoes.com/tv/scavengers_reign/s01",
         "data": "2026-11-27"
       },
-      "tituloIngles": "Scavengers Reign"
+      "tituloIngles": "Scavengers Reign",
+      "temporadas": 1,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/scavengers-reign",
+      "temporadasData": "2026-12-02"
     },
     "De Volta para o Futuro (1985)": {
       "idade": 12,
@@ -640,7 +652,10 @@
         "fonte": "https://www.rottentomatoes.com/tv/house_of_the_dragon",
         "data": "2026-11-27"
       },
-      "tituloIngles": "House of the Dragon"
+      "tituloIngles": "House of the Dragon",
+      "temporadas": 3,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/house-of-the-dragon",
+      "temporadasData": "2026-12-02"
     },
     "Euphoria — Temporada 2 (2022)": {
       "critica": {
@@ -677,7 +692,10 @@
         "nome": "Rotten Tomatoes",
         "fonte": "https://www.rottentomatoes.com/tv/the_white_lotus",
         "data": "2026-11-27"
-      }
+      },
+      "temporadas": 3,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/the-white-lotus",
+      "temporadasData": "2026-12-02"
     },
     "Boogie Nights: Prazer sem Limites (1997)": {
       "critica": {
@@ -774,7 +792,10 @@
         "fonte": "https://www.rottentomatoes.com/tv/the_dropout/s01",
         "data": "2026-11-27"
       },
-      "tituloIngles": "The Dropout"
+      "tituloIngles": "The Dropout",
+      "temporadas": 1,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/the-dropout",
+      "temporadasData": "2026-12-02"
     },
     "Jackie Brown (1997)": {
       "critica": {
@@ -825,7 +846,10 @@
         "fonte": "https://www.rottentomatoes.com/tv/snowpiercer",
         "data": "2026-11-27"
       },
-      "tituloIngles": "Snowpiercer"
+      "tituloIngles": "Snowpiercer",
+      "temporadas": 4,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/snowpiercer",
+      "temporadasData": "2026-12-02"
     },
     "O Senhor das Moscas (2026)": {
       "critica": {
@@ -834,7 +858,10 @@
         "fonte": "https://www.rottentomatoes.com/tv/lord_of_the_flies/s01",
         "data": "2026-11-27"
       },
-      "tituloIngles": "Lord of the Flies"
+      "tituloIngles": "Lord of the Flies",
+      "temporadas": 1,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/o-senhor-das-moscas",
+      "temporadasData": "2026-12-02"
     },
     "Comportamento Apropriado (2014)": {
       "critica": {
@@ -890,6 +917,11 @@
     },
     "Tempos de Guerra (1995)": {
       "tituloIngles": "Don’t Cry, Nanking"
+    },
+    "Cowboy Bebop (1998)": {
+      "temporadas": 1,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/cowboy-bebop",
+      "temporadasData": "2026-12-02"
     }
   },
   "extras": [
@@ -3483,7 +3515,10 @@
       ],
       "streaming": "Nenhuma oferta legal de streaming localizada no Brasil.",
       "fonte": "https://www.justwatch.com/br/serie/nathan-for-you",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 4,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/nathan-for-you",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "A Maldição",
@@ -3507,7 +3542,10 @@
       ],
       "streaming": "MUBI (incluído na assinatura). Paramount+ pelo Prime Video (canal adicional).",
       "fonte": "https://www.justwatch.com/br/serie/the-curse",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 1,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/the-curse",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "How To with John Wilson",
@@ -3532,7 +3570,10 @@
       ],
       "streaming": "HBO Max (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/how-to-with-john-wilson",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 3,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/how-to-with-john-wilson",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "I Think You Should Leave with Tim Robinson",
@@ -3556,7 +3597,10 @@
       ],
       "streaming": "Netflix (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/i-think-you-should-leave-with-tim-robinson",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 3,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/i-think-you-should-leave-with-tim-robinson",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Atlanta",
@@ -3580,7 +3624,10 @@
       ],
       "streaming": "Netflix e Disney+ (incluído nas respectivas assinaturas)",
       "fonte": "https://www.justwatch.com/br/serie/atlanta",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 4,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/atlanta",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Barry",
@@ -3606,7 +3653,10 @@
       ],
       "streaming": "HBO Max (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/barry",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 4,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/barry",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Fleabag",
@@ -3631,7 +3681,10 @@
       ],
       "streaming": "Prime Video (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/fleabag",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 2,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/fleabag",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "O Urso",
@@ -3656,7 +3709,10 @@
       ],
       "streaming": "Disney+ (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/the-bear",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 5,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/the-bear",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Succession",
@@ -3680,7 +3736,10 @@
       ],
       "streaming": "HBO Max (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/succession",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 4,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/succession",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Better Call Saul",
@@ -3705,7 +3764,10 @@
       ],
       "streaming": "Netflix (incluído na assinatura). Compra digital na Amazon Video.",
       "fonte": "https://www.justwatch.com/br/serie/better-call-saul",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 6,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/better-call-saul",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Breaking Bad",
@@ -3730,7 +3792,10 @@
       ],
       "streaming": "Netflix (incluído na assinatura). Compra digital na Amazon Video.",
       "fonte": "https://www.justwatch.com/br/serie/breaking-bad",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 5,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/breaking-bad",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Twin Peaks",
@@ -3754,7 +3819,10 @@
       ],
       "streaming": "MUBI (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/twin-peaks",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 2,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/twin-peaks",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Dark",
@@ -3779,7 +3847,10 @@
       ],
       "streaming": "Netflix (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/dark",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 3,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/dark",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Fargo",
@@ -3805,7 +3876,10 @@
       ],
       "streaming": "Prime Video e Netflix (incluído nas respectivas assinaturas)",
       "fonte": "https://www.justwatch.com/br/serie/fargo",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 5,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/fargo",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "BoJack Horseman",
@@ -3830,7 +3904,10 @@
       ],
       "streaming": "Netflix (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/bojack-horseman",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 6,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/bojack-horseman",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "O Estúdio",
@@ -3856,7 +3933,10 @@
       ],
       "streaming": "Apple TV (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/the-studio",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 1,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/the-studio",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Pluribus",
@@ -3881,7 +3961,10 @@
       ],
       "streaming": "Apple TV (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/pluribus",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 1,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/pluribus",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Chernobyl",
@@ -3905,7 +3988,10 @@
       ],
       "streaming": "HBO Max (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/chernobyl",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 1,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/chernobyl",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "The Leftovers",
@@ -3929,7 +4015,10 @@
       ],
       "streaming": "HBO Max (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/the-leftovers",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 3,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/the-leftovers",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Mr. Robot",
@@ -3955,7 +4044,10 @@
       ],
       "streaming": "Universal+ pelo Prime Video (canal adicional). Compra digital na Amazon Video.",
       "fonte": "https://www.justwatch.com/br/serie/mr-robot",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 4,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/mr-robot",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Arcane",
@@ -3981,7 +4073,10 @@
       ],
       "streaming": "Netflix (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/arcane",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 2,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/arcane",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Adolescência",
@@ -4006,7 +4101,10 @@
       ],
       "streaming": "Netflix (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/adolescence-2025",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 1,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/adolescence-2025",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "The Last of Us",
@@ -4032,7 +4130,10 @@
       ],
       "streaming": "HBO Max (incluído na assinatura). Compra digital na Amazon Video.",
       "fonte": "https://www.justwatch.com/br/serie/the-last-of-us",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 2,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/the-last-of-us",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Andor",
@@ -4058,7 +4159,10 @@
       ],
       "streaming": "Disney+ (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/andor",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 2,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/andor",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Bluey",
@@ -4083,7 +4187,10 @@
       ],
       "streaming": "Disney+ (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/bluey",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 3,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/bluey",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Avatar: A Lenda de Aang",
@@ -4110,7 +4217,10 @@
       ],
       "streaming": "Pluto TV (grátis com anúncios). Netflix e Paramount+ (incluído nas respectivas assinaturas).",
       "fonte": "https://www.justwatch.com/br/serie/avatar-a-lenda-de-aang",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 3,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/avatar-a-lenda-de-aang",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Hora de Aventura",
@@ -4137,7 +4247,10 @@
       ],
       "streaming": "HBO Max (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/hora-de-aventura",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 10,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/hora-de-aventura",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Gravity Falls",
@@ -4164,7 +4277,10 @@
       ],
       "streaming": "Disney+ (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/gravity-falls",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 2,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/gravity-falls",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "Hilda",
@@ -4190,7 +4306,10 @@
       ],
       "streaming": "Netflix (incluído na assinatura)",
       "fonte": "https://www.justwatch.com/br/serie/hilda",
-      "data": "2026-12-02"
+      "data": "2026-12-02",
+      "temporadas": 3,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/hilda",
+      "temporadasData": "2026-12-02"
     },
     {
       "titulo": "A Viagem de Chihiro",

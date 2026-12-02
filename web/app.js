@@ -9,6 +9,7 @@ const paths = {
   book: '<path d="M12 6c-2.8-2-6-2.5-9-1v14c3-1.5 6.2-1 9 1 2.8-2 6-2.5 9-1V5c-3-1.5-6.2-1-9 1Zm0 0v14"/>',
   sliders: '<path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="#1b1b29"/><circle cx="16" cy="12" r="2" fill="#1b1b29"/><circle cx="10" cy="18" r="2" fill="#1b1b29"/>',
   tick: '<path d="m5 12 4 4L19 6"/>',
+  undo: '<path d="M9 14 4 9l5-5"/><path d="M4 9h10.500a5.500 5.500 0 0 1 0 11H11"/>',
   chevron: '<path d="m6 9 6 6 6-6"/>',
   play: '<path d="M8 5.5v13l11-6.5-11-6.5Z"/>',
   shuffle: '<path d="M3 7h3c2 0 3.3.9 4.4 2.6l3.2 4.8c1.1 1.7 2.4 2.600 4.400 2.600h3m0 0-2.500-2.500M21 17l-2.500 2.500M3 17h3c1.300 0 2.300-.4 3.100-1.200M21 7h-3c-1.300 0-2.300.4-3.100 1.200M21 7l-2.500-2.500M21 7l-2.500 2.500"/>',
@@ -74,6 +75,47 @@ const configuracoes = { idioma: lerLocal('family-fun-configuracoes', {}).idioma 
 let marcas = lerLocal('family-fun-marcados', {});
 if (!marcas || typeof marcas !== 'object' || Array.isArray(marcas)) marcas = {};
 
+// Uma marcação é a data (texto) ou { data, temporadas } nas séries; { removido } tira do histórico um título já registrado.
+function marca(chave) {
+  const valor = marcas[chave];
+  if (!valor) return null;
+  return typeof valor === 'string' ? { data: valor } : valor;
+}
+const porTemporada = (secao, bruto) => secao === 'filmes' && bruto.tipo === 'serie' && !/Temporada \d/.test(bruto.titulo);
+function situacao(secao, bruto) {
+  const m = marca(`${secao}:${secoes[secao].id(bruto)}`);
+  const total = porTemporada(secao, bruto) ? bruto.temporadas || 0 : 0;
+  if (bruto.concluido) {
+    if (m?.removido) return { fixo: true, feito: false, removido: true, total };
+    return { fixo: true, feito: true, data: bruto.concluido, vistas: m?.temporadas ?? bruto.temporadasVistas ?? 0, total };
+  }
+  if (!m) return { feito: false, vistas: 0, total };
+  const vistas = m.temporadas || 0;
+  // Com temporadas ainda por ver, a série continua na lista principal.
+  return { feito: !(vistas && total && vistas < total), data: m.data, vistas, total };
+}
+const faixa = (n) => n === 1 ? '1' : `1–${n}`;
+function temporadasVistas({ vistas, total }) {
+  return `${vistas === 1 ? 'Vista: temporada' : 'Vistas: temporadas'} ${faixa(vistas)}${total ? ` de ${total}` : ''}`;
+}
+function blocoTemporadas(secao, bruto) {
+  if (!porTemporada(secao, bruto)) return '';
+  const { vistas, total, fixo } = situacao(secao, bruto);
+  const quantas = total || Math.max(vistas + 1, 3);
+  const botoes = Array.from({ length: quantas }, (_, i) => `<button type="button" class="chip season" data-action="temporada" data-value="${i + 1}" aria-pressed="${i < vistas}" aria-label="Vi até a temporada ${i + 1}">${i + 1}</button>`).join('');
+  return `<div class="seasons">
+    <span class="filter-label">Temporadas vistas${total ? ` · ${vistas} de ${total}` : ''}</span>
+    <div class="chips" role="group" aria-label="Temporadas vistas">${botoes}${vistas ? `<button type="button" class="link-button" data-action="temporada" data-value="0">${fixo ? 'Tirar de Vistos' : 'Nenhuma'}</button>` : ''}</div>
+    <p class="help">Toque na última temporada que vocês viram.${total ? '' : ' Total de temporadas a confirmar.'}</p>
+  </div>`;
+}
+function detalhesCartao(secao, bruto) {
+  const s = situacao(secao, bruto);
+  const sair = s.feito && !(porTemporada(secao, bruto) && s.vistas)
+    ? `<p><button type="button" class="link-button" data-action="marcar">${icon('undo')}Tirar de ${secoes[secao].abas[1]}</button></p>` : '';
+  return blocoTemporadas(secao, bruto) + secoes[secao].detalhes(bruto) + sair;
+}
+
 /* ---------- Peças de interface ---------- */
 
 function chip(acao, valor, texto, ativo) {
@@ -116,13 +158,13 @@ function acessoFilme(filme) {
 function resumoFilme(filme) {
   const titulo = tituloFilme(filme);
   if (filme.concluido) {
-    return { titulo, nota: { valor: icon('tick'), rotulo: 'Visto' }, meta: pontos(...nomes(filme.pessoas)), acesso: { texto: `Visto em ${dataBR(filme.concluido)}`, tom: 'quiet' } };
+    return { titulo, nota: { valor: icon('tick'), rotulo: 'Visto' }, meta: pontos(tipoNome[filme.tipo], ...nomes(filme.pessoas)), acesso: { texto: `Visto em ${dataBR(filme.concluido)}`, tom: 'quiet' } };
   }
   const tempo = filme.minutos ? `${minutosTexto(filme.minutos)}${filme.tipo === 'serie' ? `/${filme.duracaoEscopo || 'ep.'}` : ''}` : '';
   return {
     titulo, ano: filme.ano,
     nota: { valor: filme.nota == null ? '–' : decimal(filme.nota), rotulo: 'IMDb' },
-    meta: pontos(tipoNome[filme.tipo], tempo, filme.direcao),
+    meta: pontos(tipoNome[filme.tipo], porTemporada('filmes', filme) && filme.temporadas ? plural(filme.temporadas, 'temporada', 'temporadas') : '', tempo, filme.direcao),
     acesso: acessoFilme(filme),
     etiqueta: filme.favorito ? 'Favorito' : '',
   };
@@ -292,29 +334,33 @@ const secoes = {
 };
 
 function cartao(secao, bruto) {
-  const { id, resumo, detalhes, feito } = secoes[secao];
+  const { id, resumo, feito, abas } = secoes[secao];
   const chave = `${secao}:${id(bruto)}`;
   registro.set(chave, { secao, bruto });
   const r = resumo(bruto);
-  const fixo = Boolean(bruto.concluido);
-  const marcado = Boolean(marcas[chave]);
+  const s = situacao(secao, bruto);
+  const serie = porTemporada(secao, bruto);
   const aberto = abertos.has(chave);
-  const acesso = marcado ? { texto: `${feito[0].toUpperCase()}${feito.slice(1)} em ${dataBR(marcas[chave])}`, tom: 'quiet' } : r.acesso;
-  return `<article class="item${marcado || fixo ? ' done' : ''}" data-key="${escapar(chave)}">
+  const quando = /^\d{4}-\d{2}-\d{2}$/.test(s.data || '') ? dataBR(s.data) : s.data;
+  const acesso = !s.feito ? r.acesso
+    : { texto: s.vistas ? `${s.vistas === 1 ? 'Temporada' : 'Temporadas'} ${faixa(s.vistas)}${s.total ? ` de ${s.total}` : ''} · ${quando}` : `${feito[0].toUpperCase()}${feito.slice(1)} em ${quando}`, tom: 'quiet' };
+  const etiqueta = !s.feito && s.vistas ? `${s.vistas === 1 ? 'Vista' : 'Vistas'} T${faixa(s.vistas)}` : r.etiqueta;
+  const rotulo = s.feito ? `Tirar de ${abas[1]}` : serie ? 'Marcar temporadas vistas' : `Marcar como ${feito}`;
+  return `<article class="item${s.feito ? ' done' : ''}" data-key="${escapar(chave)}">
     <div class="item-row">
       <button type="button" class="item-main" data-action="abrir" aria-expanded="${aberto}">
         <span class="score"><b>${r.nota.valor}</b><small>${escapar(r.nota.rotulo)}</small></span>
         <span class="item-text">
-          <span class="item-title">${escapar(r.titulo)}${r.ano ? ` <span class="year">${escapar(r.ano)}</span>` : ''}${r.etiqueta ? ` <span class="tag">${escapar(r.etiqueta)}</span>` : ''}</span>
+          <span class="item-title">${escapar(r.titulo)}${r.ano ? ` <span class="year">${escapar(r.ano)}</span>` : ''}${etiqueta ? ` <span class="tag">${escapar(etiqueta)}</span>` : ''}</span>
           ${r.meta ? `<span class="item-meta">${r.meta}</span>` : ''}
           <span class="item-access ${acesso.tom}">${escapar(acesso.texto)}</span>
         </span>
         <span class="item-chevron">${icon('chevron')}</span>
       </button>
       ${r.video ? `<a class="item-action" href="${escapar(r.video)}" target="_blank" rel="noopener noreferrer" aria-label="${escapar(r.videoRotulo)}" title="${escapar(r.videoRotulo)}">${icon('play')}</a>` : ''}
-      ${fixo ? '' : `<button type="button" class="item-action mark" data-action="marcar" aria-pressed="${marcado}" aria-label="${marcado ? `Desmarcar ${feito}` : `Marcar como ${feito}`}: ${escapar(r.titulo)}" title="${marcado ? `Desmarcar ${feito}` : `Marcar como ${feito}`}">${icon('tick')}</button>`}
+      <button type="button" class="item-action mark${s.feito ? ' undo' : ''}" data-action="${s.feito || !serie ? 'marcar' : 'temporadas'}" aria-label="${rotulo}: ${escapar(r.titulo)}" title="${rotulo}">${icon(s.feito ? 'undo' : 'tick')}</button>
     </div>
-    <div class="item-details" ${aberto ? '' : 'hidden'}>${aberto ? detalhes(bruto) : ''}</div>
+    <div class="item-details" ${aberto ? '' : 'hidden'}>${aberto ? detalhesCartao(secao, bruto) : ''}</div>
   </article>`;
 }
 
@@ -382,12 +428,12 @@ function filtrosAtivos(secao) {
 
 function listas(secao) {
   const config = secoes[secao];
-  const ativos = config.ativos(estados[secao]).filter((bruto) => !marcas[`${secao}:${config.id(bruto)}`]);
+  const ativos = config.ativos(estados[secao]).filter((bruto) => !situacao(secao, bruto).feito);
   const todos = config.todos();
   const marcados = Object.keys(marcas).filter((chave) => chave.startsWith(`${secao}:`))
-    .sort((a, b) => marcas[b].localeCompare(marcas[a]))
-    .map((chave) => todos.get(chave.slice(secao.length + 1))).filter(Boolean);
-  return { ativos, feitos: [...marcados, ...config.concluidos()] };
+    .map((chave) => todos.get(chave.slice(secao.length + 1))).filter((bruto) => bruto && situacao(secao, bruto).feito)
+    .sort((a, b) => situacao(secao, b).data.localeCompare(situacao(secao, a).data));
+  return { ativos, feitos: [...marcados, ...config.concluidos().filter((bruto) => situacao(secao, bruto).feito)] };
 }
 
 function mostrarSecao() {
@@ -496,18 +542,40 @@ function avisar(texto, desfazer) {
   avisoTimer = setTimeout(() => { aviso.hidden = true; }, 6000);
 }
 
+function gravarMarca(chave, valor) {
+  if (valor) marcas[chave] = valor;
+  else delete marcas[chave];
+  salvarLocal('family-fun-marcados', marcas);
+  desenhar();
+}
+
 function marcar(chave) {
+  const { secao, bruto } = registro.get(chave);
+  const { feito, abas, resumo } = secoes[secao];
+  const titulo = resumo(bruto).titulo;
+  const anterior = marcas[chave];
+  const s = situacao(secao, bruto);
+  gravarMarca(chave, s.feito ? (s.fixo ? { removido: hoje() } : null) : hoje());
+  avisar(s.feito ? `“${titulo}” saiu de ${abas[1]}.` : `“${titulo}” marcado como ${feito}.`, () => gravarMarca(chave, anterior));
+}
+
+function marcarTemporadas(chave, vistas) {
   const { secao, bruto } = registro.get(chave);
   const titulo = secoes[secao].resumo(bruto).titulo;
   const anterior = marcas[chave];
-  const aplicar = (valor) => {
-    if (valor) marcas[chave] = valor;
-    else delete marcas[chave];
-    salvarLocal('family-fun-marcados', marcas);
-    desenhar();
-  };
-  aplicar(anterior ? null : hoje());
-  avisar(anterior ? `“${titulo}” voltou para a lista.` : `“${titulo}” marcado como ${secoes[secao].feito}.`, () => aplicar(anterior));
+  const antes = situacao(secao, bruto);
+  gravarMarca(chave, vistas ? { data: antes.fixo ? bruto.concluido : hoje(), temporadas: vistas } : antes.fixo ? { removido: hoje() } : null);
+  const depois = situacao(secao, bruto);
+  const texto = !vistas ? (antes.fixo ? `“${titulo}” saiu de Vistos.` : `“${titulo}”: nenhuma temporada vista.`)
+    : `“${titulo}”: ${vistas === 1 ? 'temporada 1 vista' : `temporadas ${faixa(vistas)} vistas`}${depois.total ? ` (de ${depois.total})` : ''}.${depois.feito ? '' : ' Continua em Para assistir.'}`;
+  avisar(texto, () => gravarMarca(chave, anterior));
+}
+
+function abrirTemporadas(artigo) {
+  if (artigo.querySelector('.item-details').hidden) alternarDetalhes(artigo);
+  const primeiro = artigo.querySelector('.seasons button');
+  primeiro?.focus({ preventScroll: true });
+  artigo.querySelector('.seasons')?.scrollIntoView({ block: 'nearest' });
 }
 
 function alternarDetalhes(artigo) {
@@ -517,7 +585,7 @@ function alternarDetalhes(artigo) {
   const abrir = painel.hidden;
   if (abrir) {
     abertos.add(chave);
-    painel.innerHTML = secoes[secao].detalhes(bruto);
+    painel.innerHTML = detalhesCartao(secao, bruto);
   } else abertos.delete(chave);
   painel.hidden = !abrir;
   artigo.querySelector('.item-main').setAttribute('aria-expanded', String(abrir));
@@ -549,6 +617,8 @@ elementos.addEventListener('click', (event) => {
   const artigo = botao.closest('.item');
   if (action === 'abrir') return alternarDetalhes(artigo);
   if (action === 'marcar') return marcar(artigo.dataset.key);
+  if (action === 'temporadas') return abrirTemporadas(artigo);
+  if (action === 'temporada') return marcarTemporadas(artigo.dataset.key, Number(value));
   const estado = estados[pagina];
   if (action === 'sortear') return sortear();
   if (action === 'mais') {
@@ -626,11 +696,15 @@ document.querySelectorAll('[data-page]').forEach((el) => el.addEventListener('cl
 
 function textoMarcacoes() {
   return Object.entries(secoes).map(([secao, config]) => {
-    const todos = config.todos();
+    const todos = new Map([...config.todos(), ...config.concluidos().map((bruto) => [config.id(bruto), bruto])]);
     const linhas = Object.keys(marcas).filter((chave) => chave.startsWith(`${secao}:`)).map((chave) => {
       const bruto = todos.get(chave.slice(secao.length + 1));
-      const resumo = bruto && config.resumo(bruto);
-      return resumo ? `- ${resumo.titulo}${resumo.ano ? ` (${resumo.ano})` : ''} · ${config.feito} em ${marcas[chave]}` : '';
+      if (!bruto) return '';
+      const resumo = config.resumo(bruto);
+      const s = situacao(secao, bruto);
+      const nome = `- ${resumo.titulo}${resumo.ano ? ` (${resumo.ano})` : ''}`;
+      if (s.removido) return `${nome} · tirar de ${config.abas[1]}`;
+      return s.vistas ? `${nome} · ${temporadasVistas(s).toLowerCase()} · ${marca(chave).data}` : `${nome} · ${config.feito} em ${s.data}`;
     }).filter(Boolean);
     return linhas.length ? `${config.nome}\n${linhas.join('\n')}` : '';
   }).filter(Boolean).join('\n\n');

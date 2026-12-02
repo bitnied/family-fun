@@ -86,11 +86,14 @@ def filmes(familia):
             "acesso": acesso, "servicos": inclusos, "extra": True, **extra,
         })
     for linha in historico.splitlines():
-        if match := re.match(r"- \*\*(.+?)\*\* · #(\S+) · concluído em (\d{4}-\d{2}-\d{2})", linha):
-            titulo, grupo, data = match.groups()
+        if match := re.match(r"- \*\*(.+?)\*\* · #(\S+) · concluído em (\d{4}-\d{2}-\d{2})(?: · (série)(?: · (\d+|\?) de (\d+|\?) temporadas?)?)?", linha):
+            titulo, grupo, data, serie, vistas, total = match.groups()
             saida.append({
                 "id": "visto-" + chave(titulo), "titulo": titulo, "pessoas": GRUPOS[grupo], "concluido": data,
                 "tituloIngles": editorial.get("titulosInglesConcluidos", {}).get(titulo),
+                "tipo": "serie" if serie else "filme",
+                **({"temporadasVistas": int(vistas)} if vistas and vistas != "?" else {}),
+                **({"temporadas": int(total)} if total and total != "?" else {}),
             })
     if len({obra["id"] for obra in saida}) != len(saida):
         raise ValueError("IDs duplicados no catálogo de filmes")
