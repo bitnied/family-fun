@@ -1630,6 +1630,1801 @@
           "assinaturaOnline": "PlayStation Plus"
         }
       ]
+    },
+    "donkey-kong-bananza": {
+      "titulo": "Donkey Kong Bananza",
+      "ano": 2025,
+      "anoFonte": "https://www.dekudeals.com/items/donkey-kong-bananza",
+      "dataLancamento": "2025-07-17",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 9,
+      "qualidades": [
+        "criativo",
+        "personagens",
+        "aventura",
+        "ação"
+      ],
+      "motivo": "Aventura 3D de destruição criativa em que a segunda pessoa joga como Pauline e ajuda com rajadas de voz — ótimo para Luna acompanhar um adulto.",
+      "critica": {
+        "valor": 91,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/donkey-kong-bananza/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/donkey-kong-bananza-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "No menu de pausa, ativem o modo cooperativo: uma pessoa controla o Donkey Kong e a outra mira os disparos de voz da Pauline com um segundo Joy-Con 2 (também no modo mouse) ou outro controle. A Nintendo também lista GameShare local entre dois Switch 2.",
+          "rodadas": "Troquem de papel ao encontrar um ponto de descanso ou concluir um desafio.",
+          "tempo": {
+            "minutos": 30,
+            "contexto": "Estimativa para explorar uma camada ou cumprir alguns objetivos.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "lego-voyagers": {
+      "titulo": "LEGO Voyagers",
+      "ano": 2025,
+      "anoFonte": "https://www.dekudeals.com/items/lego-voyagers",
+      "dataLancamento": "2025-09-15",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 9,
+      "qualidades": [
+        "criativo",
+        "personagens",
+        "quebra-cabeça",
+        "aventura"
+      ],
+      "motivo": "Aventura cooperativa obrigatória para duas pessoas, curta e sem texto, sobre dois bloquinhos LEGO que constroem soluções juntos.",
+      "critica": {
+        "valor": 79,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/lego-voyagers/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/lego-voyagers-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5",
+            "ps4"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "O jogo exige exatamente duas pessoas: conectem dois controles e iniciem a aventura na mesma tela.",
+          "rodadas": "Parem ao fim de cada capítulo.",
+          "tempo": {
+            "minutos": 30,
+            "contexto": "Estimativa para um capítulo; a aventura completa leva cerca de 4 a 5 horas.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5",
+            "ps4"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Cooperativo online para 2; o Friend's Pass permite convidar alguém que não comprou o jogo.",
+          "assinaturaOnline": "Nintendo Switch Online ou PlayStation Plus"
+        }
+      ]
+    },
+    "marvel-cosmic-invasion": {
+      "titulo": "MARVEL Cosmic Invasion",
+      "ano": 2025,
+      "anoFonte": "https://www.dekudeals.com/items/marvel-cosmic-invasion",
+      "dataLancamento": "2025-12-01",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "ação",
+        "personagens",
+        "festa"
+      ],
+      "motivo": "Beat 'em up em pixel art dos criadores de TMNT: Shredder's Revenge, com 15 heróis Marvel e até 4 pessoas na mesma tela.",
+      "critica": {
+        "valor": 81,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/marvel-cosmic-invasion/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/marvel-cosmic-invasion-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5",
+            "ps4"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Cada pessoa conecta um controle e escolhe uma dupla de heróis no menu da campanha ou do modo arcade.",
+          "rodadas": "Troquem quem joga ao fim de cada fase.",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para uma fase.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5",
+            "ps4"
+          ],
+          "min": 2,
+          "max": 4,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Cooperativo online para até 4 com crossplay.",
+          "assinaturaOnline": "Nintendo Switch Online ou PlayStation Plus"
+        }
+      ]
+    },
+    "absolum": {
+      "titulo": "Absolum",
+      "ano": 2025,
+      "anoFonte": "https://www.dekudeals.com/items/absolum",
+      "dataLancamento": "2025-10-09",
+      "lancado": true,
+      "coop": true,
+      "facil": false,
+      "curadoria": 7,
+      "qualidades": [
+        "ação",
+        "personagens",
+        "aventura"
+      ],
+      "motivo": "Beat 'em up roguelite de fantasia desenhado à mão, muito elogiado, para uma dupla que curte ação e rejogar caminhos diferentes.",
+      "critica": {
+        "valor": 87,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/absolum/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/absolum-switch/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5",
+            "ps4"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Dois controles no mesmo console; a segunda pessoa entra pelo menu antes de iniciar a jornada.",
+          "rodadas": "Troquem ao fim de cada tentativa.",
+          "tempo": {
+            "minutos": 40,
+            "contexto": "Estimativa para uma tentativa (run).",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5",
+            "ps4"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Cooperativo online para 2.",
+          "assinaturaOnline": "Nintendo Switch Online ou PlayStation Plus"
+        }
+      ]
+    },
+    "tmnt-splintered-fate": {
+      "titulo": "Teenage Mutant Ninja Turtles: Splintered Fate",
+      "ano": 2024,
+      "anoFonte": "https://www.dekudeals.com/items/tmnt-splintered-fate",
+      "dataLancamento": "2024-07-17",
+      "lancado": true,
+      "coop": true,
+      "facil": false,
+      "curadoria": 6,
+      "qualidades": [
+        "ação",
+        "personagens"
+      ],
+      "motivo": "Roguelike no estilo Hades com as Tartarugas Ninja, para até 4 no mesmo sofá; bom para grupos que já gostaram de Shredder's Revenge.",
+      "critica": {
+        "valor": 73,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/teenage-mutant-ninja-turtles-splintered-fate/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/teenage-mutant-ninja-turtles-splintered-fate-switch/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5",
+            "ps4"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "No covil, cada pessoa conecta um controle e escolhe uma tartaruga antes de sair para a tentativa.",
+          "rodadas": "Troquem ao fim de cada tentativa.",
+          "tempo": {
+            "minutos": 35,
+            "contexto": "Estimativa para uma tentativa (run).",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5",
+            "ps4"
+          ],
+          "min": 2,
+          "max": 4,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Cooperativo online para até 4.",
+          "assinaturaOnline": "Nintendo Switch Online ou PlayStation Plus"
+        }
+      ]
+    },
+    "powerwash-simulator-2": {
+      "titulo": "PowerWash Simulator 2",
+      "ano": 2025,
+      "anoFonte": "https://www.dekudeals.com/items/powerwash-simulator-2",
+      "dataLancamento": "2025-10-23",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "criativo"
+      ],
+      "motivo": "Limpeza relaxante agora com tela dividida para duas pessoas — sem pressa, sem derrota, ideal para conversar enquanto joga.",
+      "critica": {
+        "valor": 82,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/powerwash-simulator-2/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/powerwash-simulator-2-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "ps5"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Conectem um segundo controle e escolham o cooperativo em tela dividida ao abrir um trabalho; o progresso da campanha é compartilhado.",
+          "rodadas": "Dá para pausar e trocar a qualquer momento; o trabalho fica salvo.",
+          "tempo": {
+            "minutos": 30,
+            "contexto": "Estimativa para uma sessão de um trabalho (trabalhos grandes levam mais).",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "switch2",
+            "ps5"
+          ],
+          "min": 2,
+          "max": 4,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Cooperativo online para até 4.",
+          "assinaturaOnline": "Nintendo Switch Online ou PlayStation Plus"
+        }
+      ]
+    },
+    "kirby-and-the-forgotten-land-switch-2-edition": {
+      "titulo": "Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World",
+      "ano": 2025,
+      "anoFonte": "https://www.dekudeals.com/items/kirby-and-the-forgotten-land-switch-2-edition",
+      "dataLancamento": "2025-08-28",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 9,
+      "qualidades": [
+        "personagens",
+        "aventura",
+        "criativo"
+      ],
+      "motivo": "Plataforma 3D fofa e acessível em que a segunda pessoa joga como Bandana Waddle Dee; inclui a história extra Star-Crossed World.",
+      "critica": {
+        "valor": 83,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/kirby-and-the-forgotten-land-nintendo-switch-2/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/kirby-and-the-forgotten-land-nintendo-switch-2-edition-plus-star-crossed-world-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "No mapa ou no menu de pausa, escolham jogar em dupla: o jogador 2 entra como Bandana Waddle Dee com um Joy-Con ou outro controle.",
+          "rodadas": "Troquem ao fim de cada fase.",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para uma fase.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "super-mario-galaxy-and-super-mario-galaxy-2": {
+      "titulo": "Super Mario Galaxy + Super Mario Galaxy 2",
+      "ano": 2025,
+      "anoFonte": "https://www.dekudeals.com/items/super-mario-galaxy-and-super-mario-galaxy-2",
+      "dataLancamento": "2025-10-02",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 7,
+      "qualidades": [
+        "personagens",
+        "aventura"
+      ],
+      "motivo": "Dois clássicos de plataforma 3D com o modo Co-Star: a segunda pessoa ajuda com um ponteiro, coletando Star Bits e atordoando inimigos — bom para quem é iniciante.",
+      "critica": {
+        "valor": 87,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/super-mario-galaxy-plus-super-mario-galaxy-2/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/super-mario-galaxy-plus-super-mario-galaxy-2-switch/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Ativem o modo Co-Star com um segundo Joy-Con ou controle: uma pessoa controla o Mario e a outra usa o ponteiro para coletar Star Bits e atordoar inimigos (apoio, não um segundo personagem).",
+          "rodadas": "Troquem de papel a cada estrela conquistada.",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para uma estrela/galáxia.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "hyrule-warriors-age-of-imprisonment": {
+      "titulo": "Hyrule Warriors: Age of Imprisonment",
+      "ano": 2025,
+      "anoFonte": "https://www.dekudeals.com/items/hyrule-warriors-age-of-imprisonment",
+      "dataLancamento": "2025-11-06",
+      "lancado": true,
+      "coop": true,
+      "facil": false,
+      "curadoria": 6,
+      "qualidades": [
+        "ação",
+        "personagens"
+      ],
+      "motivo": "Ação musou no universo de Tears of the Kingdom com campanha cooperativa em tela dividida ou por GameShare com o Switch 1.",
+      "critica": {
+        "valor": 79,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/hyrule-warriors-age-of-imprisonment/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/hyrule-warriors-age-of-imprisonment-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Tela dividida para 2 no mesmo Switch 2; cada pessoa usa um Joy-Con 2, um par ou um Pro Controller.",
+          "rodadas": "Troquem ao fim de cada batalha.",
+          "tempo": {
+            "minutos": 25,
+            "contexto": "Estimativa para uma batalha.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "local",
+          "conexao": "gameshare",
+          "setup": "Um jogador em cada aparelho por GameShare local: o Switch 2 inicia a sessão e a outra pessoa entra pelo Switch 2 ou Switch 1, sem ter o jogo. O convidado joga somente durante a sessão.",
+          "gameshare": true,
+          "aparelhos": [
+            "switch2",
+            "switch1"
+          ],
+          "tempo": {
+            "minutos": 25,
+            "contexto": "Estimativa para uma batalha.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "lego-batman-legacy-of-the-dark-knight": {
+      "titulo": "LEGO Batman: Legacy of the Dark Knight",
+      "ano": 2026,
+      "anoFonte": "https://www.dekudeals.com/items/lego-batman-legacy-of-the-dark-knight",
+      "dataLancamento": "2026-05-22",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "personagens",
+        "ação",
+        "aventura"
+      ],
+      "motivo": "Aventura LEGO em Gotham de mundo aberto com humor e combate simples; cooperativo local para 2 (sem online). Saiu no Switch 2 em 18/09/2026.",
+      "critica": {
+        "valor": 83,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/lego-batman-legacy-of-the-dark-knight/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/lego-batman-legacy-of-the-dark-knight-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "ps5",
+            "switch2"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "A segunda pessoa conecta um controle e entra a qualquer momento na mesma tela; não há cooperativo online.",
+          "rodadas": "Troquem ao concluir uma missão.",
+          "tempo": {
+            "minutos": 30,
+            "contexto": "Estimativa para uma missão ou sessão de exploração.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "reanimal": {
+      "titulo": "REANIMAL",
+      "ano": 2026,
+      "anoFonte": "https://www.dekudeals.com/items/reanimal",
+      "dataLancamento": "2026-02-13",
+      "lancado": true,
+      "coop": true,
+      "facil": false,
+      "curadoria": 4,
+      "qualidades": [
+        "aventura",
+        "quebra-cabeça"
+      ],
+      "motivo": "Aventura de terror dos criadores de Little Nightmares com cooperativo local para 2 — só para Tiago e Elisa; não é para a Luna.",
+      "critica": {
+        "valor": 80,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/reanimal/"
+      },
+      "fonte": "https://www.dekudeals.com/items/reanimal",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "ps5",
+            "switch2"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Escolham o cooperativo local no menu inicial; os dois irmãos dividem a mesma câmera, cada pessoa com um controle.",
+          "rodadas": "Parem ao fim de cada capítulo.",
+          "tempo": {
+            "minutos": 40,
+            "contexto": "Estimativa para um capítulo; a campanha leva cerca de 5 a 7 horas.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "ps5",
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Cooperativo online para 2 com Friend's Pass.",
+          "assinaturaOnline": "PlayStation Plus ou Nintendo Switch Online"
+        }
+      ]
+    },
+    "orbitals-game": {
+      "titulo": "Orbitals",
+      "ano": 2026,
+      "anoFonte": "https://www.dekudeals.com/items/orbitals-game",
+      "dataLancamento": "2026-09-03",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 9,
+      "qualidades": [
+        "criativo",
+        "personagens",
+        "quebra-cabeça",
+        "aventura"
+      ],
+      "motivo": "Aventura cooperativa assimétrica para 2 com visual de anime retrô, no estilo It Takes Two — cada pessoa tem ferramentas diferentes e precisa combinar soluções.",
+      "critica": {
+        "valor": 81,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/orbitals/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/orbitals-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Exige duas pessoas: tela dividida no mesmo Switch 2, um controle para cada (Maki e Omura). A página da Nintendo também lista GameShare e o Global Friend's Pass para jogar online.",
+          "rodadas": "Parem ao fim de cada capítulo ou ponto de salvamento.",
+          "tempo": {
+            "minutos": 40,
+            "contexto": "Estimativa para um trecho/capítulo.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Cooperativo online para 2 por GameShare/GameChat ou Friend's Pass.",
+          "assinaturaOnline": "Nintendo Switch Online"
+        }
+      ]
+    },
+    "mario-tennis-fever": {
+      "titulo": "Mario Tennis Fever",
+      "ano": 2026,
+      "anoFonte": "https://www.dekudeals.com/items/mario-tennis-fever",
+      "dataLancamento": "2026-02-12",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 7,
+      "qualidades": [
+        "esporte",
+        "personagens",
+        "festa"
+      ],
+      "motivo": "Tênis arcade do Mario para até 4; em duplas dá para jogar no mesmo time contra a CPU, e o GameShare inclui o Switch 1.",
+      "critica": {
+        "valor": 76,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/mario-tennis-fever/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/mario-tennis-fever-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Escolham uma partida de duplas no mesmo console; para cooperar, duas pessoas ficam no mesmo time contra a CPU. Um Joy-Con 2 por pessoa basta.",
+          "rodadas": "Troquem as duplas a cada partida.",
+          "tempo": {
+            "minutos": 10,
+            "contexto": "Estimativa para uma partida.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "dispositivos",
+          "multiplayer": "local",
+          "conexao": "gameshare",
+          "setup": "GameShare local: quem tem o jogo no Switch 2 inicia a sessão e até três pessoas próximas entram em outros Switch 2 ou Switch 1, sem ter o jogo.",
+          "gameshare": true,
+          "aparelhos": [
+            "switch2",
+            "switch1"
+          ],
+          "tempo": {
+            "minutos": 10,
+            "contexto": "Estimativa para uma partida.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "minecraft-dungeons-ii": {
+      "titulo": "Minecraft Dungeons II",
+      "ano": 2026,
+      "anoFonte": "https://www.dekudeals.com/items/minecraft-dungeons-ii",
+      "dataLancamento": "2026-09-29",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 7,
+      "qualidades": [
+        "ação",
+        "aventura"
+      ],
+      "motivo": "RPG de ação simples no universo Minecraft com cooperativo de sofá para até 4 — fácil de entrar e sair, bom para grupos maiores.",
+      "critica": {
+        "valor": 75,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/minecraft-dungeons-ii/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/minecraft-dungeons-ii-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "No acampamento, cada pessoa conecta um controle e entra com seu herói; todos dividem a mesma tela.",
+          "rodadas": "Troquem quem joga ao voltar ao acampamento entre missões.",
+          "tempo": {
+            "minutos": 25,
+            "contexto": "Estimativa para uma missão.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5"
+          ],
+          "min": 2,
+          "max": 4,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Cooperativo online para até 4 com crossplay.",
+          "assinaturaOnline": "Nintendo Switch Online ou PlayStation Plus"
+        }
+      ]
+    },
+    "sonic-pico-park": {
+      "titulo": "SONIC PICO PARK",
+      "ano": 2026,
+      "anoFonte": "https://www.dekudeals.com/items/sonic-pico-park",
+      "dataLancamento": "2026-11-12",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "quebra-cabeça",
+        "festa",
+        "personagens"
+      ],
+      "motivo": "Quebra-cabeça cooperativo do PICO PARK com personagens do Sonic para 2 a 8 pessoas na mesma tela — perfeito para os dias de grupo grande.",
+      "critica": {
+        "valor": 78,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/sonic-pico-park/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/sonic-pico-park-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1"
+          ],
+          "min": 2,
+          "max": 8,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Um controle (ou Joy-Con na horizontal) por pessoa; as fases se ajustam ao número de jogadores. No Switch 2 também há GameShare para fases selecionadas.",
+          "rodadas": "Troquem quem joga a cada fase.",
+          "tempo": {
+            "minutos": 10,
+            "contexto": "Estimativa para algumas fases curtas.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "ps5"
+          ],
+          "min": 2,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Um controle por pessoa na mesma tela; a página do jogo indica 2–8 jogadores, mas o PS5 aceita até 4 controles.",
+          "rodadas": "Troquem quem joga a cada fase.",
+          "tempo": {
+            "minutos": 10,
+            "contexto": "Estimativa para algumas fases curtas.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5"
+          ],
+          "min": 2,
+          "max": 8,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Online com crossplay para até 8.",
+          "assinaturaOnline": "Nintendo Switch Online ou PlayStation Plus"
+        }
+      ]
+    },
+    "pikmin-4-nintendo-switch-2-edition": {
+      "titulo": "Pikmin 4 – Nintendo Switch 2 Edition + Dandori Academy",
+      "ano": 2026,
+      "anoFonte": "https://www.dekudeals.com/items/pikmin-4-nintendo-switch-2-edition",
+      "dataLancamento": "2026-11-12",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 7,
+      "qualidades": [
+        "personagens",
+        "aventura",
+        "quebra-cabeça"
+      ],
+      "motivo": "Estratégia fofa em que a segunda pessoa ajuda na história com um ponteiro (atira pedrinhas e usa itens); os desafios e batalhas Dandori são para 2.",
+      "critica": {
+        "valor": 83,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/pikmin-4-nintendo-switch-2-edition-plus-dandori/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/pikmin-4-nintendo-switch-2-edition-plus-dandori-academy-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "No modo história, ativem o Co-Op: o jogador 2 usa um ponteiro na tela para atirar pedrinhas e liberar itens (apoio). Nos desafios e Batalhas Dandori, as duas pessoas jogam em tela dividida, juntas ou uma contra a outra. Batalhas Dandori também funcionam por GameShare.",
+          "rodadas": "Troquem de papel ao fim de cada dia de expedição.",
+          "tempo": {
+            "minutos": 20,
+            "contexto": "Estimativa para um dia de expedição ou um desafio Dandori.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "heave-ho-2": {
+      "titulo": "Heave Ho 2",
+      "ano": 2026,
+      "anoFonte": "https://www.dekudeals.com/items/heave-ho-2",
+      "dataLancamento": "2026-07-16",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "festa",
+        "criativo"
+      ],
+      "motivo": "Caos cooperativo de 2 a 4: todos se agarram e se balançam em corrente para cruzar o abismo — garante gargalhadas com Luna e visitas.",
+      "critica": {
+        "valor": 81,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/heave-ho-2/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/heave-ho-2-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1"
+          ],
+          "min": 2,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Exige ao menos duas pessoas; cada uma com um controle ou Joy-Con. Escolham o modo cooperativo local.",
+          "rodadas": "Troquem quem joga ao fim de cada conjunto de fases.",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para um conjunto de fases.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "switch2",
+            "switch1"
+          ],
+          "min": 2,
+          "max": 4,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Online para 2 a 4, novidade da sequência.",
+          "assinaturaOnline": "Nintendo Switch Online"
+        }
+      ]
+    },
+    "star-fox": {
+      "titulo": "Star Fox",
+      "ano": 2026,
+      "anoFonte": "https://www.dekudeals.com/items/star-fox",
+      "dataLancamento": "2026-06-25",
+      "lancado": true,
+      "coop": true,
+      "facil": false,
+      "curadoria": 7,
+      "qualidades": [
+        "ação",
+        "personagens",
+        "aventura"
+      ],
+      "motivo": "Novo Star Fox com a campanha inteira em cooperativo para 2 e batalhas em tela dividida para até 4.",
+      "critica": {
+        "valor": 81,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/star-fox/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/star-fox-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Convidem uma segunda pessoa para a campanha em modo cooperativo no mesmo console; a Nintendo também indica GameShare local. O modo Batalha em tela dividida (até 4, em times ou todos contra todos) chegou em atualização gratuita.",
+          "rodadas": "Troquem ao fim de cada missão.",
+          "tempo": {
+            "minutos": 20,
+            "contexto": "Estimativa para uma missão.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "survival-kids": {
+      "titulo": "Survival Kids",
+      "ano": 2025,
+      "anoFonte": "https://www.dekudeals.com/items/survival-kids",
+      "dataLancamento": "2025-06-05",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 6,
+      "qualidades": [
+        "aventura",
+        "quebra-cabeça"
+      ],
+      "motivo": "Sobrevivência leve e sem violência pensada para famílias: explorar ilhas, coletar e construir juntos em tela dividida.",
+      "critica": {
+        "valor": 62,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/survival-kids/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/survival-kids-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Tela dividida para 2 no mesmo Switch 2; escolham jogar localmente ao abrir uma ilha.",
+          "rodadas": "Parem ao concluir uma ilha.",
+          "tempo": {
+            "minutos": 40,
+            "contexto": "Estimativa para uma ilha.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "switch2"
+          ],
+          "min": 2,
+          "max": 4,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Cooperativo online para até 4.",
+          "assinaturaOnline": "Nintendo Switch Online"
+        }
+      ]
+    },
+    "donkey-kong-country-returns-hd": {
+      "titulo": "Donkey Kong Country Returns HD",
+      "ano": 2025,
+      "anoFonte": "https://www.dekudeals.com/items/donkey-kong-country-returns-hd",
+      "dataLancamento": "2025-01-16",
+      "lancado": true,
+      "coop": true,
+      "facil": false,
+      "curadoria": 6,
+      "qualidades": [
+        "ação",
+        "personagens"
+      ],
+      "motivo": "Plataforma 2D clássico e desafiador com Donkey e Diddy em dupla; o modo moderno dá corações extras para quem está aprendendo.",
+      "critica": {
+        "valor": 77,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/donkey-kong-country-returns-hd/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/donkey-kong-country-returns-hd-switch/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Escolham 2 jogadores ao abrir o arquivo: uma pessoa joga com Donkey Kong e a outra com Diddy Kong. Prefiram o Modo Moderno para ter mais corações.",
+          "rodadas": "Troquem ao fim de cada fase.",
+          "tempo": {
+            "minutos": 10,
+            "contexto": "Estimativa para uma fase.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "fantasy-life-i-the-girl-who-steals-time": {
+      "titulo": "FANTASY LIFE i: The Girl Who Steals Time",
+      "ano": 2025,
+      "anoFonte": "https://www.dekudeals.com/items/fantasy-life-i-the-girl-who-steals-time",
+      "dataLancamento": "2025-05-21",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 6,
+      "qualidades": [
+        "criativo",
+        "personagens",
+        "aventura"
+      ],
+      "motivo": "RPG de vida aconchegante com profissões e construção de ilha; no mesmo console a segunda pessoa só acompanha como o pássaro Trip, então funciona melhor com Luna ajudando.",
+      "critica": {
+        "valor": 80,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/fantasy-life-i-the-girl-who-steals-time/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/fantasy-life-i-the-girl-who-steals-time-switch/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5",
+            "ps4"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "A segunda pessoa conecta um controle e entra como o companheiro Trip, com ações limitadas (não tem personagem nem progresso próprios).",
+          "rodadas": "Dá para trocar de papel a qualquer momento.",
+          "tempo": {
+            "minutos": 30,
+            "contexto": "Estimativa para uma sessão de exploração.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5",
+            "ps4"
+          ],
+          "min": 2,
+          "max": 4,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Cooperativo online para até 4, cada pessoa com sua cópia e personagem; liberado após avançar na história.",
+          "assinaturaOnline": "Nintendo Switch Online ou PlayStation Plus"
+        }
+      ]
+    },
+    "wobbly-life": {
+      "titulo": "Wobbly Life",
+      "ano": 2025,
+      "anoFonte": "https://www.dekudeals.com/items/wobbly-life",
+      "dataLancamento": "2025-09-18",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 7,
+      "qualidades": [
+        "criativo",
+        "festa",
+        "aventura"
+      ],
+      "motivo": "Mundo aberto de física bamboleante com empregos, minijogos e missões em tela dividida — muito querido por crianças da idade da Luna.",
+      "fonte": "https://www.nintendo.com/us/store/products/wobbly-life-nintendo-switch-2-edition-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "ps5",
+            "ps4"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Tela dividida para até 4: cada pessoa conecta um controle e entra no mesmo mundo. A Switch 2 Edition saiu em 20/08/2026.",
+          "rodadas": "Dá para entrar e sair a qualquer momento.",
+          "tempo": {
+            "minutos": 30,
+            "contexto": "Estimativa para alguns empregos ou uma missão.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "switch1"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Na versão original de Switch, a tela dividida é para até 2 pessoas.",
+          "rodadas": "Dá para entrar e sair a qualquer momento.",
+          "tempo": {
+            "minutos": 30,
+            "contexto": "Estimativa para alguns empregos ou uma missão.",
+            "estimativa": true
+          }
+        },
+        {
+          "plataformas": [
+            "switch2",
+            "ps5",
+            "ps4"
+          ],
+          "min": 2,
+          "max": 4,
+          "controle": "dispositivos",
+          "multiplayer": "online",
+          "conexao": "internet",
+          "setup": "Cooperativo online para até 4.",
+          "assinaturaOnline": "Nintendo Switch Online ou PlayStation Plus"
+        }
+      ]
+    },
+    "disney-illusion-island-switch": {
+      "titulo": "Disney Illusion Island",
+      "ano": 2023,
+      "anoFonte": "https://www.dekudeals.com/items/disney-illusion-island-switch",
+      "dataLancamento": "2023-07-28",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "personagens",
+        "aventura"
+      ],
+      "motivo": "Plataforma de exploração sem combate com Mickey, Minnie, Donald e Pateta para até 4; cada pessoa ajusta a própria vida, ótimo para iniciantes.",
+      "critica": {
+        "valor": 73,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/disney-illusion-island/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/disney-illusion-island-switch/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Cada pessoa conecta um controle, escolhe um personagem e define quantos corações quer (até invencível). A versão de PS5 saiu em 30/05/2025.",
+          "rodadas": "Novas pessoas entram ou saem nas caixas de correio (pontos de salvamento).",
+          "tempo": {
+            "minutos": 30,
+            "contexto": "Estimativa para explorar uma área.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "out-of-words": {
+      "titulo": "Out of Words",
+      "ano": 2027,
+      "anoFonte": "https://www.dekudeals.com/items/out-of-words",
+      "dataLancamento": "2027",
+      "lancado": false,
+      "coop": true,
+      "facil": true,
+      "curadoria": 9,
+      "qualidades": [
+        "criativo",
+        "personagens",
+        "quebra-cabeça",
+        "aventura"
+      ],
+      "motivo": "Aventura cooperativa para 2 feita em stop-motion artesanal sobre dois jovens que perderam a voz — tem tudo para agradar quem amou It Takes Two.",
+      "fonte": "https://www.nintendo.com/us/store/products/out-of-words-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "ps5",
+            "switch2"
+          ],
+          "min": 2,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Anunciado como cooperativo exclusivo para 2 pessoas, no sofá ou online com crossplay. Adiado de 2026 para o início de 2027; sem dia confirmado."
+        }
+      ]
+    },
+    "rayman-origins-enhanced-edition": {
+      "titulo": "Rayman Origins: Enhanced Edition",
+      "ano": 2026,
+      "anoFonte": "https://www.dekudeals.com/items/rayman-origins-enhanced-edition",
+      "dataLancamento": "2026-12-03",
+      "lancado": false,
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "personagens",
+        "ação",
+        "festa"
+      ],
+      "motivo": "Remasterização do plataforma 2D cooperativo para até 4, antecessor de Rayman Legends, com humor e arte desenhada à mão.",
+      "fonte": "https://www.nintendo.com/us/store/products/rayman-origins-enhanced-edition-switch-2/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "ps5"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Cooperativo de sofá para até 4: cada pessoa conecta um controle e entra a qualquer momento. No Switch 2, a página da Nintendo também lista GameShare.",
+          "rodadas": "Troquem ao fim de cada fase.",
+          "tempo": {
+            "minutos": 10,
+            "contexto": "Estimativa para uma fase.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "he-man-and-the-masters-of-the-universe-dragon-pearl-of-destruction": {
+      "titulo": "He-Man and the Masters of the Universe: Dragon Pearl of Destruction",
+      "ano": 2027,
+      "anoFonte": "https://www.dekudeals.com/items/he-man-and-the-masters-of-the-universe-dragon-pearl-of-destruction",
+      "dataLancamento": "2027-02-04",
+      "lancado": false,
+      "coop": true,
+      "facil": false,
+      "curadoria": 5,
+      "qualidades": [
+        "ação",
+        "personagens"
+      ],
+      "motivo": "Beat 'em up retrô da Bitmap Bureau com He-Man e She-Ra para 2 no sofá; apelo nostálgico para os adultos.",
+      "fonte": "https://www.nintendo.com/us/store/products/he-man-and-the-masters-of-the-universe-dragon-pearl-of-destruction-switch/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5",
+            "ps4"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Anunciado com cooperativo local para 2 na mesma tela, sem online.",
+          "rodadas": "Troquem ao fim de cada fase.",
+          "tempo": {
+            "minutos": 15,
+            "contexto": "Estimativa para uma fase.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "cuphead": {
+      "titulo": "Cuphead",
+      "ano": 2017,
+      "anoFonte": "https://www.dekudeals.com/items/cuphead",
+      "dataLancamento": "2017-09-29",
+      "lancado": true,
+      "coop": true,
+      "facil": false,
+      "curadoria": 6,
+      "qualidades": [
+        "personagens",
+        "ação",
+        "criativo"
+      ],
+      "motivo": "Animação de desenho dos anos 1930 e chefes memoráveis para uma dupla; é difícil, então combina mais com Tiago e Elisa.",
+      "critica": {
+        "valor": 86,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/cuphead/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/cuphead-switch/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps4"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "A segunda pessoa aperta um botão no mapa para entrar como Mugman; dá para reviver o parceiro com um parry.",
+          "rodadas": "Troquem a cada chefe vencido.",
+          "tempo": {
+            "minutos": 5,
+            "contexto": "Estimativa para uma tentativa de chefe; vencer costuma exigir várias.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "unravel-two": {
+      "titulo": "Unravel Two",
+      "ano": 2018,
+      "anoFonte": "https://www.dekudeals.com/items/unravel-two",
+      "dataLancamento": "2018-06-09",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "quebra-cabeça",
+        "personagens",
+        "aventura"
+      ],
+      "motivo": "Dois bonequinhos de lã ligados por um fio resolvem quebra-cabeças de física juntos; quem tiver dificuldade pode ser carregado pelo parceiro.",
+      "critica": {
+        "valor": 77,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/unravel-two/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/unravel-two-switch/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps4"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "A segunda pessoa conecta um controle e entra a qualquer momento; um Yarny pode se fundir ao outro nos trechos difíceis.",
+          "rodadas": "Parem ao fim de cada capítulo.",
+          "tempo": {
+            "minutos": 25,
+            "contexto": "Estimativa para um capítulo.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "luigis-mansion-3": {
+      "titulo": "Luigi's Mansion 3",
+      "ano": 2019,
+      "anoFonte": "https://www.dekudeals.com/items/luigis-mansion-3",
+      "dataLancamento": "2019-10-31",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 9,
+      "qualidades": [
+        "personagens",
+        "aventura",
+        "quebra-cabeça"
+      ],
+      "motivo": "Caça-fantasmas cheia de humor em que a segunda pessoa joga como Gooigi por toda a história; um dos melhores cooperativos do Switch para crianças.",
+      "critica": {
+        "valor": 86,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/luigis-mansion-3/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/luigis-mansion-3-switch/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Depois de liberar o Gooigi no começo da história, abram o menu e escolham Co-op; a segunda pessoa usa um Joy-Con ou outro controle.",
+          "rodadas": "Troquem ao concluir um andar.",
+          "tempo": {
+            "minutos": 30,
+            "contexto": "Estimativa para um andar do hotel.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "snipperclips-plus": {
+      "titulo": "Snipperclips Plus – Cut it out, together!",
+      "ano": 2017,
+      "anoFonte": "https://www.dekudeals.com/items/snipperclips-plus",
+      "dataLancamento": "2017-11-10",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 9,
+      "qualidades": [
+        "criativo",
+        "quebra-cabeça",
+        "festa"
+      ],
+      "motivo": "Dois personagens de papel se recortam para criar formas e resolver desafios — puro cooperativo criativo com muita conversa e risada.",
+      "critica": {
+        "valor": 84,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/snipperclips-plus-cut-it-out-together/"
+      },
+      "fonte": "https://www.dekudeals.com/items/snipperclips-plus",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Um Joy-Con na horizontal por pessoa. O modo Mundo é para 1–2; os modos Festa e Disputa aceitam de 2 a 4.",
+          "rodadas": "Troquem quem joga a cada desafio resolvido.",
+          "tempo": {
+            "minutos": 10,
+            "contexto": "Estimativa para alguns desafios.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "chicory-a-colorful-tale": {
+      "titulo": "Chicory: A Colorful Tale",
+      "ano": 2021,
+      "anoFonte": "https://www.dekudeals.com/items/chicory-a-colorful-tale",
+      "dataLancamento": "2021-06-10",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 9,
+      "qualidades": [
+        "criativo",
+        "personagens",
+        "aventura",
+        "quebra-cabeça"
+      ],
+      "motivo": "Aventura estilo Zelda em que se pinta o mundo inteiro; a segunda pessoa entra com um pincel próprio — criativo, acolhedor e com personagens marcantes.",
+      "critica": {
+        "valor": 90,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/chicory-a-colorful-tale/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/chicory-a-colorful-tale-switch/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "ps5",
+            "ps4",
+            "switch2",
+            "switch1"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "A segunda pessoa conecta um controle e ganha um segundo pincel para pintar e ajudar nos quebra-cabeças e chefes.",
+          "rodadas": "Dá para entrar e sair a qualquer momento.",
+          "tempo": {
+            "minutos": 30,
+            "contexto": "Estimativa para explorar uma área.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "spiritfarer": {
+      "titulo": "Spiritfarer",
+      "ano": 2020,
+      "anoFonte": "https://www.dekudeals.com/items/spiritfarer",
+      "dataLancamento": "2020-08-18",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "personagens",
+        "criativo",
+        "aventura"
+      ],
+      "motivo": "Jogo de gestão aconchegante sobre cuidar de espíritos e se despedir; a segunda pessoa joga como o gato Daffodil. Emocionante, para Tiago e Elisa (temas de luto).",
+      "critica": {
+        "valor": 84,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/spiritfarer/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/spiritfarer-switch/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps4"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "A segunda pessoa conecta um controle e entra como o gato Daffodil, com as mesmas habilidades de Stella.",
+          "rodadas": "Dá para entrar e sair a qualquer momento.",
+          "tempo": {
+            "minutos": 40,
+            "contexto": "Estimativa para uma sessão; o jogo completo é longo (25+ horas).",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "cat-quest-3": {
+      "titulo": "Cat Quest III",
+      "ano": 2024,
+      "anoFonte": "https://www.dekudeals.com/items/cat-quest-3",
+      "dataLancamento": "2024-08-08",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "personagens",
+        "aventura",
+        "ação"
+      ],
+      "motivo": "RPG de ação leve com gatos piratas e trocadilhos, em mundo aberto para 2 no sofá; curto e amigável para Luna.",
+      "critica": {
+        "valor": 80,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/cat-quest-iii/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/cat-quest-iii-switch/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps5",
+            "ps4"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "A segunda pessoa conecta um controle e entra pelo menu; os dois compartilham a tela e o progresso.",
+          "rodadas": "Dá para entrar e sair a qualquer momento.",
+          "tempo": {
+            "minutos": 30,
+            "contexto": "Estimativa para uma sessão de exploração e algumas missões.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "kirbys-return-to-dream-land-deluxe-switch": {
+      "titulo": "Kirby's Return to Dream Land Deluxe",
+      "ano": 2023,
+      "anoFonte": "https://www.dekudeals.com/items/kirbys-return-to-dream-land-deluxe-switch",
+      "dataLancamento": "2023-02-24",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "personagens",
+        "ação",
+        "festa"
+      ],
+      "motivo": "Plataforma 2D muito acessível para até 4, com entrada e saída livres e minijogos no Magolândia — ótimo para grupos com crianças.",
+      "critica": {
+        "valor": 79,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/kirbys-return-to-dream-land-deluxe/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/kirbys-return-to-dream-land-deluxe-switch/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1"
+          ],
+          "min": 1,
+          "max": 4,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "Qualquer pessoa entra a qualquer momento com um Joy-Con ou controle, como outro Kirby, Meta Knight, Rei Dedede ou Bandana Waddle Dee.",
+          "rodadas": "Troquem ao fim de cada fase.",
+          "tempo": {
+            "minutos": 10,
+            "contexto": "Estimativa para uma fase.",
+            "estimativa": true
+          }
+        }
+      ]
+    },
+    "untitled-goose-game": {
+      "titulo": "Untitled Goose Game",
+      "ano": 2019,
+      "anoFonte": "https://www.dekudeals.com/items/untitled-goose-game",
+      "dataLancamento": "2019-09-20",
+      "lancado": true,
+      "coop": true,
+      "facil": true,
+      "curadoria": 8,
+      "qualidades": [
+        "criativo",
+        "personagens",
+        "quebra-cabeça"
+      ],
+      "motivo": "Dois gansos aprontando numa vila inglesa: comédia cooperativa curta, sem violência e fácil de entender.",
+      "critica": {
+        "valor": 81,
+        "nome": "Metacritic",
+        "fonte": "https://www.metacritic.com/game/untitled-goose-game/"
+      },
+      "fonte": "https://www.nintendo.com/us/store/products/untitled-goose-game-switch/",
+      "data": "2026-12-02",
+      "modos": [
+        {
+          "plataformas": [
+            "switch2",
+            "switch1",
+            "ps4"
+          ],
+          "min": 1,
+          "max": 2,
+          "controle": "individual",
+          "multiplayer": "local",
+          "conexao": "console",
+          "setup": "No menu inicial, escolham o modo para dois jogadores; cada pessoa controla um ganso na mesma tela.",
+          "rodadas": "Parem ao concluir a lista de tarefas de uma área.",
+          "tempo": {
+            "minutos": 25,
+            "contexto": "Estimativa para uma área da vila.",
+            "estimativa": true
+          }
+        }
+      ]
+    }
+  },
+  "criticas": {
+    "heavenly-bodies": {
+      "valor": 75,
+      "nome": "Metacritic",
+      "fonte": "https://www.metacritic.com/game/heavenly-bodies/",
+      "plataforma": "PS5",
+      "data": "2026-12-02"
+    },
+    "hela-of-mice-magic": {
+      "valor": 75,
+      "nome": "Metacritic",
+      "fonte": "https://www.metacritic.com/game/hela/",
+      "plataforma": "PS5",
+      "data": "2026-12-02"
+    },
+    "lego-party-netflix": {
+      "valor": 82,
+      "nome": "Metacritic",
+      "fonte": "https://www.metacritic.com/game/lego-party/",
+      "plataforma": "PS5",
+      "data": "2026-12-02"
+    }
+  },
+  "anos": {
+    "barony": {
+      "ano": 2015,
+      "fonte": "https://www.metacritic.com/game/barony/",
+      "observacao": "Lançamento original (PC, 20/05/2015); a data da edição Switch não foi conferida."
+    },
+    "chained-together": {
+      "ano": 2024,
+      "fonte": "https://www.metacritic.com/game/chained-together/",
+      "observacao": "Lançamento original (PC, 19/06/2024); a página só lista PC, data da edição Switch não conferida."
+    },
+    "oblin-party": {
+      "ano": 2025,
+      "fonte": "https://www.metacritic.com/game/oblin-party/",
+      "observacao": "Lançamento PC em 11/03/2025; a página só lista PC."
+    },
+    "sedap-a-culinary-adventure": {
+      "ano": 2025,
+      "fonte": "https://www.metacritic.com/game/sedap-a-culinary-adventure/"
+    },
+    "unrailed-2-back-on-track": {
+      "ano": 2026,
+      "fonte": "https://www.metacritic.com/game/unrailed-2-back-on-track/"
+    },
+    "witchtastic": {
+      "ano": 2021,
+      "fonte": "https://www.metacritic.com/game/witchtastic/"
     }
   }
 }

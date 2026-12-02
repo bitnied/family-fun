@@ -1,78 +1,4834 @@
 {
   "fichas": {
-    "Irmão do Jorel (2014)": {"idade": 10, "climas": ["leve", "inventivo"], "motivo": "Episódios curtos, humor brasileiro e uma animação que vive inventando regras próprias.", "idadeFonte": "https://www.hbomax.com/br/pt/show/d604df42-61ae-43a5-a5a7-068054d4b8f3", "tituloIngles": "Jorel’s Brother"},
-    "Wonka (2023)": {"idade": 10, "minutos": 117, "climas": ["leve", "aventura"], "motivo": "Fantasia musical e personagens excêntricos para uma sessão leve.", "idadeFonte": "https://www.hbomax.com/br/pt/movie/c34d4c23-39eb-4eb8-95dd-209fa0cb3fb4", "critica": {"valor": 82, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/wonka", "data": "2026-11-27"}},
-    "Raya e o Último Dragão (2021)": {"idade": 10, "minutos": 107, "climas": ["aventura", "ação"], "motivo": "Aventura de ritmo rápido sobre confiança e trabalho em equipe.", "idadeFonte": "https://www.disneyplus.com/pt-br/browse/entity-72aceacd-23df-4fc2-89fb-0b9595a764ca", "acessibilidade": "Audiodescrição e legendas CC na Disney+.", "critica": {"valor": 93, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/raya_and_the_last_dragon", "data": "2026-11-27"}, "tituloIngles": "Raya and the Last Dragon"},
-    "Orion e o Escuro (2024)": {"idade": 10, "climas": ["inventivo", "emocionante", "leve"], "motivo": "O roteiro de Charlie Kaufman transforma medos comuns em uma aventura animada.", "fonte": "https://www.netflix.com/br/title/81476885", "data": "2026-11-27", "critica": {"valor": 91, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/orion_and_the_dark", "data": "2026-11-27"}, "minutos": 92, "duracaoFonte": "https://www.rottentomatoes.com/m/orion_and_the_dark", "tituloIngles": "Orion and the Dark"},
-    "Os Dinossauros (2026)": {"tipo": "serie", "minutos": 48, "idade": 10, "climas": ["aventura"], "motivo": "Para quem quer ver a pré-história ganhar vida em episódios de 44 a 48 minutos.", "fonte": "https://www.netflix.com/br/title/81612719", "data": "2026-11-27", "tituloIngles": "The Dinosaurs"},
-    "Dunkirk (2017)": {"climas": ["ação", "direção", "inventivo"], "motivo": "A montagem em três linhas de tempo e a tensão contínua combinam com os gostos dos dois.", "critica": {"valor": 92, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/dunkirk_2017", "data": "2026-11-27"}, "minutos": 107, "duracaoFonte": "https://www.rottentomatoes.com/m/dunkirk_2017"},
-    "Tenet (2020)": {"climas": ["ação", "direção", "inventivo"], "motivo": "Ação coreografada com um quebra-cabeça temporal para montar a dois.", "critica": {"valor": 70, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/tenet", "data": "2026-11-27"}, "minutos": 150, "duracaoFonte": "https://www.rottentomatoes.com/m/tenet"},
-    "Uma Batalha Após a Outra (2025)": {"climas": ["ação", "direção"], "motivo": "Perseguições, tensão e o olhar de Paul Thomas Anderson sobre relações familiares.", "critica": {"valor": 94, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/one_battle_after_another", "data": "2026-11-27"}, "minutos": 161, "duracaoFonte": "https://www.rottentomatoes.com/m/one_battle_after_another", "tituloIngles": "One Battle After Another"},
-    "Amnésia (2000)": {"climas": ["inventivo", "direção"], "motivo": "A ordem dos acontecimentos faz parte do mistério e rende conversa depois.", "critica": {"valor": 93, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/memento", "data": "2026-11-27"}, "minutos": 116, "duracaoFonte": "https://www.rottentomatoes.com/m/memento", "tituloIngles": "Memento"},
-    "Devoradores de Estrelas (2026)": {"climas": ["aventura", "emocionante", "inventivo"], "motivo": "Ficção científica de sobrevivência com espaço para vínculos e descobertas.", "critica": {"valor": 95, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/project_hail_mary", "data": "2026-11-27"}, "minutos": 156, "duracaoFonte": "https://www.rottentomatoes.com/m/project_hail_mary", "tituloIngles": "Project Hail Mary"},
-    "Relatos Selvagens (2014)": {"climas": ["direção", "inventivo"], "motivo": "Histórias independentes ligadas por humor ácido e por escolhas levadas ao limite.", "critica": {"valor": 94, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/wild_tales", "data": "2026-11-27"}, "minutos": 122, "duracaoFonte": "https://www.rottentomatoes.com/m/wild_tales", "tituloIngles": "Wild Tales"},
-    "O Segredo de Widow’s Bay (2026)": {"tipo": "serie", "climas": ["inventivo", "direção"], "motivo": "Suspense com humor estranho, bom para quem gosta de histórias que mudam de tom.", "critica": {"valor": 98, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/tv/widows_bay/s01", "data": "2026-11-27"}, "minutos": 41, "duracaoEscopo": "1º ep.", "duracaoFonte": "https://tv.apple.com/br/show/widows-bay/umc.cmc.1zzly0vah46bnvnwf0qkrjhh2", "tituloIngles": "Widow’s Bay"},
-    "Meu Pai (2020)": {"climas": ["emocionante", "inventivo"], "motivo": "O ponto de vista do protagonista dá forma a um drama íntimo e desorientador.", "critica": {"valor": 98, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/the_father_2021", "data": "2026-11-27"}, "minutos": 97, "duracaoFonte": "https://www.rottentomatoes.com/m/the_father_2021", "tituloIngles": "The Father"},
-    "Playtime: Tempo de Diversão (1967)": {"climas": ["inventivo", "direção", "leve"], "motivo": "Uma comédia visual cheia de pequenos acontecimentos para descobrir dentro de cada plano.", "critica": {"valor": 98, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/playtime", "data": "2026-11-27"}, "minutos": 93, "duracaoFonte": "https://www.rottentomatoes.com/m/playtime", "tituloIngles": "Playtime"},
-    "Trama Fantasma (2017)": {"climas": ["emocionante", "direção"], "motivo": "Um drama de intimidade e poder em que gestos discretos carregam muito peso.", "critica": {"valor": 91, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/phantom_thread", "data": "2026-11-27"}, "minutos": 130, "duracaoFonte": "https://www.rottentomatoes.com/m/phantom_thread", "tituloIngles": "Phantom Thread"},
-    "Sr. Ninguém (2009)": {"climas": ["inventivo", "emocionante"], "motivo": "Vidas possíveis e escolhas cruzadas em uma narrativa deliberadamente fora de ordem.", "critica": {"valor": 65, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/mr_nobody", "data": "2026-11-27"}, "minutos": 137, "duracaoFonte": "https://www.rottentomatoes.com/m/mr_nobody", "tituloIngles": "Mr. Nobody"},
-    "Round 6 (2021)": {"climas": ["ação", "inventivo"], "motivo": "Suspense de regras simples e escolhas difíceis, com tensão crescente.", "critica": {"valor": 85, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/tv/squid_game", "data": "2026-11-27"}, "tituloIngles": "Squid Game"},
-    "Vício Inerente (2014)": {"climas": ["inventivo", "direção"], "motivo": "Um mistério labiríntico que se aproveita da confusão e do humor do investigador.", "critica": {"valor": 73, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/inherent_vice", "data": "2026-11-27"}, "minutos": 148, "duracaoFonte": "https://www.rottentomatoes.com/m/inherent_vice", "tituloIngles": "Inherent Vice"},
-    "Saneamento Básico, O Filme (2007)": {"climas": ["leve", "inventivo"], "motivo": "Comédia brasileira sobre um grupo que descobre como fazer cinema para resolver um problema concreto.", "tituloIngles": "Basic Sanitation, the Movie"},
-    "Os Bons Companheiros (1990)": {"climas": ["ação", "direção"], "motivo": "A direção de Scorsese dá velocidade e energia a um retrato de ambição e violência.", "critica": {"valor": 93, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/1032176-goodfellas", "data": "2026-11-27"}, "minutos": 146, "duracaoFonte": "https://www.rottentomatoes.com/m/1032176-goodfellas", "tituloIngles": "Goodfellas"},
-    "Rambo: Programado para Matar (1982)": {"climas": ["ação", "emocionante"], "motivo": "Ação concentrada em um conflito pessoal, com mais peso dramático do que a fama da franquia sugere.", "critica": {"valor": 87, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/first_blood", "data": "2026-11-27"}, "minutos": 95, "duracaoFonte": "https://www.rottentomatoes.com/m/first_blood", "tituloIngles": "First Blood"},
-    "À Prova de Morte (2007)": {"climas": ["ação", "direção"], "motivo": "Para Elisa quando a vontade é ver ação física e uma direção cheia de personalidade.", "critica": {"valor": 67, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/death_proof", "data": "2026-11-27"}, "minutos": 114, "duracaoFonte": "https://www.rottentomatoes.com/m/death_proof", "tituloIngles": "Death Proof"},
-    "O Poderoso Chefão (1972)": {"critica": {"valor": 97, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/the_godfather", "data": "2026-11-27"}, "minutos": 177, "duracaoFonte": "https://www.rottentomatoes.com/m/the_godfather", "tituloIngles": "The Godfather"},
-    "Família Soprano (1999)": {"critica": {"valor": 92, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/tv/the_sopranos", "data": "2026-11-27"}, "tituloIngles": "The Sopranos"},
-    "Planeta dos Abutres (2023)": {"critica": {"valor": 100, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/tv/scavengers_reign/s01", "data": "2026-11-27"}, "tituloIngles": "Scavengers Reign"},
-    "De Volta para o Futuro (1985)": {"idade": 12, "idadeFonte": "https://www.primevideo.com/-/pt/detail/0I1BQWAZR1UCT8MQWMGZ1J3O6O?tr=br", "climas": ["aventura", "inventivo"], "motivo": "Primeiro da trilogia. Uma aventura com viagem no tempo e humor físico. O Prime Video indica 12 anos e a Apple TV Store indica Livre.", "critica": {"valor": 93, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/back_to_the_future", "data": "2026-11-27"}, "minutos": 116, "duracaoFonte": "https://www.rottentomatoes.com/m/back_to_the_future", "tituloIngles": "Back to the Future"},
-    "De Volta para o Futuro II (1989)": {"idade": 12, "idadeFonte": "https://www.primevideo.com/-/pt/detail/0NU6XFILW3TI4JVGNRUTQUQDDS?tr=br", "climas": ["aventura", "inventivo"], "motivo": "Segundo da trilogia. Uma visão divertida do futuro imaginado nos anos 1980. O Prime Video indica 12 anos e a Apple TV Store indica Livre.", "critica": {"valor": 63, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/back_to_the_future_part_ii", "data": "2026-11-28"}, "minutos": 107, "duracaoFonte": "https://www.rottentomatoes.com/m/back_to_the_future_part_ii", "tituloIngles": "Back to the Future Part II"},
-    "De Volta para o Futuro III (1990)": {"idade": 0, "idadeFonte": "https://tv.apple.com/br/movie/de-volta-para-o-futuro-iii/umc.cmc.4d7ojms7zga4x1xifz9o02je9", "climas": ["aventura", "inventivo"], "motivo": "Terceiro da trilogia. O encontro da viagem no tempo com o faroeste.", "critica": {"valor": 78, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/back_to_the_future_part_iii", "data": "2026-11-28"}, "minutos": 118, "duracaoFonte": "https://tv.apple.com/br/movie/de-volta-para-o-futuro-iii/umc.cmc.4d7ojms7zga4x1xifz9o02je9", "tituloIngles": "Back to the Future Part III"},
-    "Matrix (1999)": {"idade": 12, "idadeFonte": "https://br.justwatch.com/br/filme/matrix", "climas": ["ação", "aventura", "inventivo"], "motivo": "Primeiro da trilogia original. Lutas coreografadas e uma boa conversa sobre realidade e escolha.", "critica": {"valor": 83, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/matrix", "data": "2026-11-28"}, "minutos": 136, "duracaoFonte": "https://www.rottentomatoes.com/m/matrix", "tituloIngles": "The Matrix"},
-    "Matrix Reloaded (2003)": {"idade": 14, "idadeFonte": "https://br.justwatch.com/br/filme/the-matrix-reloaded", "climas": ["ação", "aventura", "inventivo"], "motivo": "Segundo da trilogia original. Expande o mundo do primeiro filme e combina ação com perguntas sobre livre-arbítrio.", "critica": {"valor": 73, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/matrix_reloaded", "data": "2026-11-28"}, "minutos": 138, "duracaoFonte": "https://www.rottentomatoes.com/m/matrix_reloaded", "tituloIngles": "The Matrix Reloaded"},
-    "Matrix Revolutions (2003)": {"idade": 14, "idadeFonte": "https://br.justwatch.com/br/filme/matrix-revolutions", "climas": ["ação", "aventura"], "motivo": "Terceiro da trilogia original. Continua a história de Reloaded e dá mais espaço aos confrontos em grande escala.", "critica": {"valor": 34, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/matrix_revolutions", "data": "2026-11-28"}, "minutos": 130, "duracaoFonte": "https://www.rottentomatoes.com/m/matrix_revolutions", "tituloIngles": "The Matrix Revolutions"},
-    "O Ensaio (2022)": {"tipo": "serie", "idade": 16, "idadeFonte": "https://br.justwatch.com/br/serie/the-rehearsal", "climas": ["inventivo", "humor absurdo"], "motivo": "Nathan Fielder monta simulações minuciosas de situações cotidianas. As duas temporadas estão na HBO Max.", "critica": {"valor": 96, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/tv/the_rehearsal_2022", "data": "2026-11-28"}, "minutos": 44, "duracaoEscopo": "ep. de estreia", "duracaoFonte": "https://www.tvmaze.com/episodes/2348785/the-rehearsal-1x01-orange-juice-no-pulp", "tituloIngles": "The Rehearsal"},
-    "Adaptação (2002)": {"idade": 16, "idadeFonte": "https://br.justwatch.com/br/filme/adaptacao", "climas": ["inventivo", "emocionante", "humor absurdo"], "motivo": "Spike Jonze dirige o roteiro em que Charlie Kaufman transforma o próprio bloqueio criativo em comédia.", "critica": {"valor": 90, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/1118700-adaptation", "data": "2026-11-28"}, "minutos": 114, "duracaoFonte": "https://www.rottentomatoes.com/m/1118700-adaptation", "tituloIngles": "Adaptation."},
-    "Estou Pensando em Acabar com Tudo (2020)": {"idade": 14, "idadeFonte": "https://www.netflix.com/br/title/80211559", "climas": ["inventivo", "emocionante"], "motivo": "Charlie Kaufman escreve e dirige um suspense íntimo em que lembranças e percepções mudam de lugar.", "critica": {"valor": 82, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/im_thinking_of_ending_things", "data": "2026-11-28"}, "minutos": 134, "duracaoFonte": "https://www.rottentomatoes.com/m/im_thinking_of_ending_things", "tituloIngles": "I’m Thinking of Ending Things"},
-    "Beastie Boys Story (2020)": {"idade": 16, "idadeFonte": "https://tv.apple.com/br/movie/beastie-boys-story/umc.cmc.6d0mrskjsusw2jd2d228p88c2", "climas": ["inventivo", "emocionante"], "motivo": "Documentário de Spike Jonze em formato de espetáculo ao vivo, com os próprios músicos contando a história do grupo.", "critica": {"valor": 94, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/beastie_boys_story", "data": "2026-11-28"}, "minutos": 119, "duracaoFonte": "https://tv.apple.com/br/movie/beastie-boys-story/umc.cmc.6d0mrskjsusw2jd2d228p88c2"},
-    "Apertem os Cintos, o Piloto Sumiu! (1980)": {"tituloOriginal": "Airplane!", "idade": 12, "idadeFonte": "https://br.justwatch.com/br/filme/apertem-os-cintos-o-piloto-sumiu", "climas": ["inventivo", "humor absurdo"], "motivo": "Paródia dos filmes de desastre aéreo, cheia de trocadilhos e piadas visuais.", "critica": {"valor": 97, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/airplane", "data": "2026-11-28"}, "minutos": 88, "duracaoFonte": "https://www.rottentomatoes.com/m/airplane", "tituloIngles": "Airplane!"},
-    "Corra que a Polícia Vem Aí! (1988)": {"climas": ["inventivo", "humor absurdo"], "motivo": "David Zucker e Leslie Nielsen levam o humor de Airplane! para uma paródia policial.", "critica": {"valor": 88, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/the_naked_gun_from_the_files_of_police_squad", "data": "2026-11-28"}, "minutos": 85, "duracaoFonte": "https://www.rottentomatoes.com/m/the_naked_gun_from_the_files_of_police_squad", "tituloIngles": "The Naked Gun: From the Files of Police Squad!"},
-    "Ultra Secreto (1984)": {"climas": ["inventivo", "humor absurdo"], "motivo": "Os mesmos diretores de Airplane! misturam espionagem, musicais e gags visuais.", "critica": {"valor": 76, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/1021699-top_secret", "data": "2026-11-28"}, "minutos": 90, "duracaoFonte": "https://www.rottentomatoes.com/m/1021699-top_secret", "tituloIngles": "Top Secret!"},
-    "Os Caça-Fantasmas (1984)": {"climas": ["inventivo", "humor absurdo"], "motivo": "Comédia fantástica da mesma época, com humor seco e uma equipe que trata o sobrenatural como trabalho de escritório.", "critica": {"valor": 95, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/ghostbusters", "data": "2026-11-28"}, "minutos": 107, "duracaoFonte": "https://www.rottentomatoes.com/m/ghostbusters", "tituloIngles": "Ghostbusters"},
-    "Homem-Aranha: No Aranhaverso (2018)": {"critica": {"valor": 97, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/spider_man_into_the_spider_verse", "data": "2026-11-27"}, "minutos": 117, "duracaoFonte": "https://www.rottentomatoes.com/m/spider_man_into_the_spider_verse", "tituloIngles": "Spider-Man: Into the Spider-Verse"},
-    "A Casa do Dragão (2022)": {"critica": {"valor": 88, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/tv/house_of_the_dragon", "data": "2026-11-27"}, "tituloIngles": "House of the Dragon"},
-    "Euphoria — Temporada 2 (2022)": {"critica": {"valor": 78, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/tv/euphoria/s02", "data": "2026-11-27"}, "tituloIngles": "Euphoria — Season 2"},
-    "Euphoria — Temporada 3 (2026)": {"critica": {"valor": 44, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/tv/euphoria/s03", "data": "2026-11-27"}, "tituloIngles": "Euphoria — Season 3"},
-    "Perdido em Marte (2015)": {"critica": {"valor": 91, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/the_martian", "data": "2026-11-27"}, "minutos": 142, "duracaoFonte": "https://www.rottentomatoes.com/m/the_martian", "tituloIngles": "The Martian"},
-    "The White Lotus (2021)": {"critica": {"valor": 90, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/tv/the_white_lotus", "data": "2026-11-27"}},
-    "Boogie Nights: Prazer sem Limites (1997)": {"critica": {"valor": 91, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/boogie_nights", "data": "2026-11-27"}, "minutos": 152, "duracaoFonte": "https://www.rottentomatoes.com/m/boogie_nights", "tituloIngles": "Boogie Nights"},
-    "Amor à Queima-Roupa (1993)": {"critica": {"valor": 93, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/true_romance", "data": "2026-11-27"}, "minutos": 116, "duracaoFonte": "https://www.rottentomatoes.com/m/true_romance", "tituloIngles": "True Romance"},
-    "As Bicicletas de Belleville (2003)": {"critica": {"valor": 94, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/the_triplets_of_belleville", "data": "2026-11-27"}, "minutos": 82, "duracaoFonte": "https://www.rottentomatoes.com/m/the_triplets_of_belleville", "tituloIngles": "The Triplets of Belleville"},
-    "Os Goonies (1985)": {"critica": {"valor": 78, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/goonies", "data": "2026-11-27"}, "minutos": 114, "duracaoFonte": "https://www.rottentomatoes.com/m/goonies", "tituloIngles": "The Goonies"},
-    "Pobres Criaturas (2023)": {"critica": {"valor": 92, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/poor_things", "data": "2026-11-27"}, "minutos": 141, "duracaoFonte": "https://www.rottentomatoes.com/m/poor_things", "tituloIngles": "Poor Things"},
-    "(500) Dias com Ela (2009)": {"critica": {"valor": 85, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/500_days_of_summer", "data": "2026-11-27"}, "minutos": 95, "duracaoFonte": "https://www.rottentomatoes.com/m/500_days_of_summer", "tituloIngles": "(500) Days of Summer"},
-    "Psicopata Americano (2000)": {"critica": {"valor": 69, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/american_psycho", "data": "2026-11-27"}, "minutos": 102, "duracaoFonte": "https://www.rottentomatoes.com/m/american_psycho", "tituloIngles": "American Psycho"},
-    "Scott Pilgrim Contra o Mundo (2010)": {"critica": {"valor": 83, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/scott_pilgrims_vs_the_world", "data": "2026-11-27"}, "minutos": 112, "duracaoFonte": "https://www.rottentomatoes.com/m/scott_pilgrims_vs_the_world", "tituloIngles": "Scott Pilgrim vs. the World"},
-    "The Dropout: A História de uma Fraude (2022)": {"critica": {"valor": 90, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/tv/the_dropout/s01", "data": "2026-11-27"}, "tituloIngles": "The Dropout"},
-    "Jackie Brown (1997)": {"critica": {"valor": 88, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/jackie_brown", "data": "2026-11-27"}, "minutos": 155, "duracaoFonte": "https://www.rottentomatoes.com/m/jackie_brown"},
-    "Perfume: A História de um Assassino (2006)": {"critica": {"valor": 59, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/perfume_the_story_of_a_murderer", "data": "2026-11-27"}, "minutos": 145, "duracaoFonte": "https://www.rottentomatoes.com/m/perfume_the_story_of_a_murderer", "tituloIngles": "Perfume: The Story of a Murderer"},
-    "Robin’s Wish (2020)": {"critica": {"valor": 89, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/robins_wish", "data": "2026-11-27"}, "minutos": 77, "duracaoFonte": "https://www.rottentomatoes.com/m/robins_wish"},
-    "Uma Babá Quase Perfeita (1993)": {"critica": {"valor": 74, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/mrs_doubtfire", "data": "2026-11-27"}, "minutos": 125, "duracaoFonte": "https://www.rottentomatoes.com/m/mrs_doubtfire", "tituloIngles": "Mrs. Doubtfire"},
-    "Expresso do Amanhã (série, 2020)": {"critica": {"valor": 75, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/tv/snowpiercer", "data": "2026-11-27"}, "tituloIngles": "Snowpiercer"},
-    "O Senhor das Moscas (2026)": {"critica": {"valor": 91, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/tv/lord_of_the_flies/s01", "data": "2026-11-27"}, "tituloIngles": "Lord of the Flies"},
-    "Comportamento Apropriado (2014)": {"critica": {"valor": 97, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/appropriate_behavior", "data": "2026-11-27"}, "minutos": 86, "duracaoFonte": "https://www.rottentomatoes.com/m/appropriate_behavior", "tituloIngles": "Appropriate Behavior"},
-    "Idiocracia (2006)": {"critica": {"valor": 71, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/idiocracy", "data": "2026-11-27"}, "minutos": 84, "duracaoFonte": "https://www.rottentomatoes.com/m/idiocracy"},
-    "A Morte do Demônio (2013)": {"critica": {"valor": 63, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/evil_dead_2013", "data": "2026-11-27"}, "minutos": 91, "duracaoFonte": "https://www.justwatch.com/br/filme/a-morte-do-demonio", "tituloIngles": "Evil Dead"},
-    "Megalópolis (2024)": {"critica": {"valor": 46, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/megalopolis", "data": "2026-11-27"}, "minutos": 138, "duracaoFonte": "https://www.rottentomatoes.com/m/megalopolis", "tituloIngles": "Megalopolis"},
-    "Tudo Pode Ser Visto (2026)": {"tituloIngles": "You Can See Everything"},
-    "Bingo: O Rei das Manhãs (2017)": {"tituloIngles": "Bingo: The King of the Mornings"},
-    "Felicidade (1998)": {"tituloIngles": "Happiness"},
-    "Tempos de Guerra (1995)": {"tituloIngles": "Don’t Cry, Nanking"}
+    "Irmão do Jorel (2014)": {
+      "idade": 10,
+      "climas": [
+        "leve",
+        "inventivo"
+      ],
+      "motivo": "Episódios curtos, humor brasileiro e uma animação que vive inventando regras próprias.",
+      "idadeFonte": "https://www.hbomax.com/br/pt/show/d604df42-61ae-43a5-a5a7-068054d4b8f3",
+      "tituloIngles": "Jorel’s Brother"
+    },
+    "Wonka (2023)": {
+      "idade": 10,
+      "minutos": 117,
+      "climas": [
+        "leve",
+        "aventura"
+      ],
+      "motivo": "Fantasia musical e personagens excêntricos para uma sessão leve.",
+      "idadeFonte": "https://www.hbomax.com/br/pt/movie/c34d4c23-39eb-4eb8-95dd-209fa0cb3fb4",
+      "critica": {
+        "valor": 82,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/wonka",
+        "data": "2026-11-27"
+      }
+    },
+    "Raya e o Último Dragão (2021)": {
+      "idade": 10,
+      "minutos": 107,
+      "climas": [
+        "aventura",
+        "ação"
+      ],
+      "motivo": "Aventura de ritmo rápido sobre confiança e trabalho em equipe.",
+      "idadeFonte": "https://www.disneyplus.com/pt-br/browse/entity-72aceacd-23df-4fc2-89fb-0b9595a764ca",
+      "acessibilidade": "Audiodescrição e legendas CC na Disney+.",
+      "critica": {
+        "valor": 93,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/raya_and_the_last_dragon",
+        "data": "2026-11-27"
+      },
+      "tituloIngles": "Raya and the Last Dragon"
+    },
+    "Orion e o Escuro (2024)": {
+      "idade": 10,
+      "climas": [
+        "inventivo",
+        "emocionante",
+        "leve"
+      ],
+      "motivo": "O roteiro de Charlie Kaufman transforma medos comuns em uma aventura animada.",
+      "fonte": "https://www.netflix.com/br/title/81476885",
+      "data": "2026-11-27",
+      "critica": {
+        "valor": 91,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/orion_and_the_dark",
+        "data": "2026-11-27"
+      },
+      "minutos": 92,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/orion_and_the_dark",
+      "tituloIngles": "Orion and the Dark"
+    },
+    "Os Dinossauros (2026)": {
+      "tipo": "serie",
+      "minutos": 48,
+      "idade": 10,
+      "climas": [
+        "aventura"
+      ],
+      "motivo": "Para quem quer ver a pré-história ganhar vida em episódios de 44 a 48 minutos.",
+      "fonte": "https://www.netflix.com/br/title/81612719",
+      "data": "2026-11-27",
+      "tituloIngles": "The Dinosaurs"
+    },
+    "Dunkirk (2017)": {
+      "climas": [
+        "ação",
+        "direção",
+        "inventivo"
+      ],
+      "motivo": "A montagem em três linhas de tempo e a tensão contínua combinam com os gostos dos dois.",
+      "critica": {
+        "valor": 92,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/dunkirk_2017",
+        "data": "2026-11-27"
+      },
+      "minutos": 107,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/dunkirk_2017"
+    },
+    "Tenet (2020)": {
+      "climas": [
+        "ação",
+        "direção",
+        "inventivo"
+      ],
+      "motivo": "Ação coreografada com um quebra-cabeça temporal para montar a dois.",
+      "critica": {
+        "valor": 70,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/tenet",
+        "data": "2026-11-27"
+      },
+      "minutos": 150,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/tenet"
+    },
+    "Uma Batalha Após a Outra (2025)": {
+      "climas": [
+        "ação",
+        "direção"
+      ],
+      "motivo": "Perseguições, tensão e o olhar de Paul Thomas Anderson sobre relações familiares.",
+      "critica": {
+        "valor": 94,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/one_battle_after_another",
+        "data": "2026-11-27"
+      },
+      "minutos": 161,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/one_battle_after_another",
+      "tituloIngles": "One Battle After Another"
+    },
+    "Amnésia (2000)": {
+      "climas": [
+        "inventivo",
+        "direção"
+      ],
+      "motivo": "A ordem dos acontecimentos faz parte do mistério e rende conversa depois.",
+      "critica": {
+        "valor": 93,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/memento",
+        "data": "2026-11-27"
+      },
+      "minutos": 116,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/memento",
+      "tituloIngles": "Memento"
+    },
+    "Devoradores de Estrelas (2026)": {
+      "climas": [
+        "aventura",
+        "emocionante",
+        "inventivo"
+      ],
+      "motivo": "Ficção científica de sobrevivência com espaço para vínculos e descobertas.",
+      "critica": {
+        "valor": 95,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/project_hail_mary",
+        "data": "2026-11-27"
+      },
+      "minutos": 156,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/project_hail_mary",
+      "tituloIngles": "Project Hail Mary"
+    },
+    "Relatos Selvagens (2014)": {
+      "climas": [
+        "direção",
+        "inventivo"
+      ],
+      "motivo": "Histórias independentes ligadas por humor ácido e por escolhas levadas ao limite.",
+      "critica": {
+        "valor": 94,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/wild_tales",
+        "data": "2026-11-27"
+      },
+      "minutos": 122,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/wild_tales",
+      "tituloIngles": "Wild Tales"
+    },
+    "O Segredo de Widow’s Bay (2026)": {
+      "tipo": "serie",
+      "climas": [
+        "inventivo",
+        "direção"
+      ],
+      "motivo": "Suspense com humor estranho, bom para quem gosta de histórias que mudam de tom.",
+      "critica": {
+        "valor": 98,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/tv/widows_bay/s01",
+        "data": "2026-11-27"
+      },
+      "minutos": 41,
+      "duracaoEscopo": "1º ep.",
+      "duracaoFonte": "https://tv.apple.com/br/show/widows-bay/umc.cmc.1zzly0vah46bnvnwf0qkrjhh2",
+      "tituloIngles": "Widow’s Bay"
+    },
+    "Meu Pai (2020)": {
+      "climas": [
+        "emocionante",
+        "inventivo"
+      ],
+      "motivo": "O ponto de vista do protagonista dá forma a um drama íntimo e desorientador.",
+      "critica": {
+        "valor": 98,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/the_father_2021",
+        "data": "2026-11-27"
+      },
+      "minutos": 97,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/the_father_2021",
+      "tituloIngles": "The Father"
+    },
+    "Playtime: Tempo de Diversão (1967)": {
+      "climas": [
+        "inventivo",
+        "direção",
+        "leve"
+      ],
+      "motivo": "Uma comédia visual cheia de pequenos acontecimentos para descobrir dentro de cada plano.",
+      "critica": {
+        "valor": 98,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/playtime",
+        "data": "2026-11-27"
+      },
+      "minutos": 93,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/playtime",
+      "tituloIngles": "Playtime"
+    },
+    "Trama Fantasma (2017)": {
+      "climas": [
+        "emocionante",
+        "direção"
+      ],
+      "motivo": "Um drama de intimidade e poder em que gestos discretos carregam muito peso.",
+      "critica": {
+        "valor": 91,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/phantom_thread",
+        "data": "2026-11-27"
+      },
+      "minutos": 130,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/phantom_thread",
+      "tituloIngles": "Phantom Thread"
+    },
+    "Sr. Ninguém (2009)": {
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Vidas possíveis e escolhas cruzadas em uma narrativa deliberadamente fora de ordem.",
+      "critica": {
+        "valor": 65,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/mr_nobody",
+        "data": "2026-11-27"
+      },
+      "minutos": 137,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/mr_nobody",
+      "tituloIngles": "Mr. Nobody"
+    },
+    "Round 6 (2021)": {
+      "climas": [
+        "ação",
+        "inventivo"
+      ],
+      "motivo": "Suspense de regras simples e escolhas difíceis, com tensão crescente.",
+      "critica": {
+        "valor": 85,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/tv/squid_game",
+        "data": "2026-11-27"
+      },
+      "tituloIngles": "Squid Game"
+    },
+    "Vício Inerente (2014)": {
+      "climas": [
+        "inventivo",
+        "direção"
+      ],
+      "motivo": "Um mistério labiríntico que se aproveita da confusão e do humor do investigador.",
+      "critica": {
+        "valor": 73,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/inherent_vice",
+        "data": "2026-11-27"
+      },
+      "minutos": 148,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/inherent_vice",
+      "tituloIngles": "Inherent Vice"
+    },
+    "Saneamento Básico, O Filme (2007)": {
+      "climas": [
+        "leve",
+        "inventivo"
+      ],
+      "motivo": "Comédia brasileira sobre um grupo que descobre como fazer cinema para resolver um problema concreto.",
+      "tituloIngles": "Basic Sanitation, the Movie"
+    },
+    "Os Bons Companheiros (1990)": {
+      "climas": [
+        "ação",
+        "direção"
+      ],
+      "motivo": "A direção de Scorsese dá velocidade e energia a um retrato de ambição e violência.",
+      "critica": {
+        "valor": 93,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/1032176-goodfellas",
+        "data": "2026-11-27"
+      },
+      "minutos": 146,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/1032176-goodfellas",
+      "tituloIngles": "Goodfellas"
+    },
+    "Rambo: Programado para Matar (1982)": {
+      "climas": [
+        "ação",
+        "emocionante"
+      ],
+      "motivo": "Ação concentrada em um conflito pessoal, com mais peso dramático do que a fama da franquia sugere.",
+      "critica": {
+        "valor": 87,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/first_blood",
+        "data": "2026-11-27"
+      },
+      "minutos": 95,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/first_blood",
+      "tituloIngles": "First Blood"
+    },
+    "À Prova de Morte (2007)": {
+      "climas": [
+        "ação",
+        "direção"
+      ],
+      "motivo": "Para Elisa quando a vontade é ver ação física e uma direção cheia de personalidade.",
+      "critica": {
+        "valor": 67,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/death_proof",
+        "data": "2026-11-27"
+      },
+      "minutos": 114,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/death_proof",
+      "tituloIngles": "Death Proof"
+    },
+    "O Poderoso Chefão (1972)": {
+      "critica": {
+        "valor": 97,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/the_godfather",
+        "data": "2026-11-27"
+      },
+      "minutos": 177,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/the_godfather",
+      "tituloIngles": "The Godfather"
+    },
+    "Família Soprano (1999)": {
+      "critica": {
+        "valor": 92,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/tv/the_sopranos",
+        "data": "2026-11-27"
+      },
+      "tituloIngles": "The Sopranos"
+    },
+    "Planeta dos Abutres (2023)": {
+      "critica": {
+        "valor": 100,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/tv/scavengers_reign/s01",
+        "data": "2026-11-27"
+      },
+      "tituloIngles": "Scavengers Reign"
+    },
+    "De Volta para o Futuro (1985)": {
+      "idade": 12,
+      "idadeFonte": "https://www.primevideo.com/-/pt/detail/0I1BQWAZR1UCT8MQWMGZ1J3O6O?tr=br",
+      "climas": [
+        "aventura",
+        "inventivo"
+      ],
+      "motivo": "Primeiro da trilogia. Uma aventura com viagem no tempo e humor físico. O Prime Video indica 12 anos e a Apple TV Store indica Livre.",
+      "critica": {
+        "valor": 93,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/back_to_the_future",
+        "data": "2026-11-27"
+      },
+      "minutos": 116,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/back_to_the_future",
+      "tituloIngles": "Back to the Future"
+    },
+    "De Volta para o Futuro II (1989)": {
+      "idade": 12,
+      "idadeFonte": "https://www.primevideo.com/-/pt/detail/0NU6XFILW3TI4JVGNRUTQUQDDS?tr=br",
+      "climas": [
+        "aventura",
+        "inventivo"
+      ],
+      "motivo": "Segundo da trilogia. Uma visão divertida do futuro imaginado nos anos 1980. O Prime Video indica 12 anos e a Apple TV Store indica Livre.",
+      "critica": {
+        "valor": 63,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/back_to_the_future_part_ii",
+        "data": "2026-11-28"
+      },
+      "minutos": 107,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/back_to_the_future_part_ii",
+      "tituloIngles": "Back to the Future Part II"
+    },
+    "De Volta para o Futuro III (1990)": {
+      "idade": 0,
+      "idadeFonte": "https://tv.apple.com/br/movie/de-volta-para-o-futuro-iii/umc.cmc.4d7ojms7zga4x1xifz9o02je9",
+      "climas": [
+        "aventura",
+        "inventivo"
+      ],
+      "motivo": "Terceiro da trilogia. O encontro da viagem no tempo com o faroeste.",
+      "critica": {
+        "valor": 78,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/back_to_the_future_part_iii",
+        "data": "2026-11-28"
+      },
+      "minutos": 118,
+      "duracaoFonte": "https://tv.apple.com/br/movie/de-volta-para-o-futuro-iii/umc.cmc.4d7ojms7zga4x1xifz9o02je9",
+      "tituloIngles": "Back to the Future Part III"
+    },
+    "Matrix (1999)": {
+      "idade": 12,
+      "idadeFonte": "https://br.justwatch.com/br/filme/matrix",
+      "climas": [
+        "ação",
+        "aventura",
+        "inventivo"
+      ],
+      "motivo": "Primeiro da trilogia original. Lutas coreografadas e uma boa conversa sobre realidade e escolha.",
+      "critica": {
+        "valor": 83,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/matrix",
+        "data": "2026-11-28"
+      },
+      "minutos": 136,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/matrix",
+      "tituloIngles": "The Matrix"
+    },
+    "Matrix Reloaded (2003)": {
+      "idade": 14,
+      "idadeFonte": "https://br.justwatch.com/br/filme/the-matrix-reloaded",
+      "climas": [
+        "ação",
+        "aventura",
+        "inventivo"
+      ],
+      "motivo": "Segundo da trilogia original. Expande o mundo do primeiro filme e combina ação com perguntas sobre livre-arbítrio.",
+      "critica": {
+        "valor": 73,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/matrix_reloaded",
+        "data": "2026-11-28"
+      },
+      "minutos": 138,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/matrix_reloaded",
+      "tituloIngles": "The Matrix Reloaded"
+    },
+    "Matrix Revolutions (2003)": {
+      "idade": 14,
+      "idadeFonte": "https://br.justwatch.com/br/filme/matrix-revolutions",
+      "climas": [
+        "ação",
+        "aventura"
+      ],
+      "motivo": "Terceiro da trilogia original. Continua a história de Reloaded e dá mais espaço aos confrontos em grande escala.",
+      "critica": {
+        "valor": 34,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/matrix_revolutions",
+        "data": "2026-11-28"
+      },
+      "minutos": 130,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/matrix_revolutions",
+      "tituloIngles": "The Matrix Revolutions"
+    },
+    "O Ensaio (2022)": {
+      "tipo": "serie",
+      "idade": 16,
+      "idadeFonte": "https://br.justwatch.com/br/serie/the-rehearsal",
+      "climas": [
+        "inventivo",
+        "humor absurdo"
+      ],
+      "motivo": "Nathan Fielder monta simulações minuciosas de situações cotidianas. As duas temporadas estão na HBO Max.",
+      "critica": {
+        "valor": 96,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/tv/the_rehearsal_2022",
+        "data": "2026-11-28"
+      },
+      "minutos": 44,
+      "duracaoEscopo": "ep. de estreia",
+      "duracaoFonte": "https://www.tvmaze.com/episodes/2348785/the-rehearsal-1x01-orange-juice-no-pulp",
+      "tituloIngles": "The Rehearsal"
+    },
+    "Adaptação (2002)": {
+      "idade": 16,
+      "idadeFonte": "https://br.justwatch.com/br/filme/adaptacao",
+      "climas": [
+        "inventivo",
+        "emocionante",
+        "humor absurdo"
+      ],
+      "motivo": "Spike Jonze dirige o roteiro em que Charlie Kaufman transforma o próprio bloqueio criativo em comédia.",
+      "critica": {
+        "valor": 90,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/1118700-adaptation",
+        "data": "2026-11-28"
+      },
+      "minutos": 114,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/1118700-adaptation",
+      "tituloIngles": "Adaptation."
+    },
+    "Estou Pensando em Acabar com Tudo (2020)": {
+      "idade": 14,
+      "idadeFonte": "https://www.netflix.com/br/title/80211559",
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Charlie Kaufman escreve e dirige um suspense íntimo em que lembranças e percepções mudam de lugar.",
+      "critica": {
+        "valor": 82,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/im_thinking_of_ending_things",
+        "data": "2026-11-28"
+      },
+      "minutos": 134,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/im_thinking_of_ending_things",
+      "tituloIngles": "I’m Thinking of Ending Things"
+    },
+    "Beastie Boys Story (2020)": {
+      "idade": 16,
+      "idadeFonte": "https://tv.apple.com/br/movie/beastie-boys-story/umc.cmc.6d0mrskjsusw2jd2d228p88c2",
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Documentário de Spike Jonze em formato de espetáculo ao vivo, com os próprios músicos contando a história do grupo.",
+      "critica": {
+        "valor": 94,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/beastie_boys_story",
+        "data": "2026-11-28"
+      },
+      "minutos": 119,
+      "duracaoFonte": "https://tv.apple.com/br/movie/beastie-boys-story/umc.cmc.6d0mrskjsusw2jd2d228p88c2"
+    },
+    "Apertem os Cintos, o Piloto Sumiu! (1980)": {
+      "tituloOriginal": "Airplane!",
+      "idade": 12,
+      "idadeFonte": "https://br.justwatch.com/br/filme/apertem-os-cintos-o-piloto-sumiu",
+      "climas": [
+        "inventivo",
+        "humor absurdo"
+      ],
+      "motivo": "Paródia dos filmes de desastre aéreo, cheia de trocadilhos e piadas visuais.",
+      "critica": {
+        "valor": 97,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/airplane",
+        "data": "2026-11-28"
+      },
+      "minutos": 88,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/airplane",
+      "tituloIngles": "Airplane!"
+    },
+    "Corra que a Polícia Vem Aí! (1988)": {
+      "climas": [
+        "inventivo",
+        "humor absurdo"
+      ],
+      "motivo": "David Zucker e Leslie Nielsen levam o humor de Airplane! para uma paródia policial.",
+      "critica": {
+        "valor": 88,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/the_naked_gun_from_the_files_of_police_squad",
+        "data": "2026-11-28"
+      },
+      "minutos": 85,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/the_naked_gun_from_the_files_of_police_squad",
+      "tituloIngles": "The Naked Gun: From the Files of Police Squad!"
+    },
+    "Ultra Secreto (1984)": {
+      "climas": [
+        "inventivo",
+        "humor absurdo"
+      ],
+      "motivo": "Os mesmos diretores de Airplane! misturam espionagem, musicais e gags visuais.",
+      "critica": {
+        "valor": 76,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/1021699-top_secret",
+        "data": "2026-11-28"
+      },
+      "minutos": 90,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/1021699-top_secret",
+      "tituloIngles": "Top Secret!"
+    },
+    "Os Caça-Fantasmas (1984)": {
+      "climas": [
+        "inventivo",
+        "humor absurdo"
+      ],
+      "motivo": "Comédia fantástica da mesma época, com humor seco e uma equipe que trata o sobrenatural como trabalho de escritório.",
+      "critica": {
+        "valor": 95,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/ghostbusters",
+        "data": "2026-11-28"
+      },
+      "minutos": 107,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/ghostbusters",
+      "tituloIngles": "Ghostbusters"
+    },
+    "Homem-Aranha: No Aranhaverso (2018)": {
+      "critica": {
+        "valor": 97,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/spider_man_into_the_spider_verse",
+        "data": "2026-11-27"
+      },
+      "minutos": 117,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/spider_man_into_the_spider_verse",
+      "tituloIngles": "Spider-Man: Into the Spider-Verse"
+    },
+    "A Casa do Dragão (2022)": {
+      "critica": {
+        "valor": 88,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/tv/house_of_the_dragon",
+        "data": "2026-11-27"
+      },
+      "tituloIngles": "House of the Dragon"
+    },
+    "Euphoria — Temporada 2 (2022)": {
+      "critica": {
+        "valor": 78,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/tv/euphoria/s02",
+        "data": "2026-11-27"
+      },
+      "tituloIngles": "Euphoria — Season 2"
+    },
+    "Euphoria — Temporada 3 (2026)": {
+      "critica": {
+        "valor": 44,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/tv/euphoria/s03",
+        "data": "2026-11-27"
+      },
+      "tituloIngles": "Euphoria — Season 3"
+    },
+    "Perdido em Marte (2015)": {
+      "critica": {
+        "valor": 91,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/the_martian",
+        "data": "2026-11-27"
+      },
+      "minutos": 142,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/the_martian",
+      "tituloIngles": "The Martian"
+    },
+    "The White Lotus (2021)": {
+      "critica": {
+        "valor": 90,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/tv/the_white_lotus",
+        "data": "2026-11-27"
+      }
+    },
+    "Boogie Nights: Prazer sem Limites (1997)": {
+      "critica": {
+        "valor": 91,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/boogie_nights",
+        "data": "2026-11-27"
+      },
+      "minutos": 152,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/boogie_nights",
+      "tituloIngles": "Boogie Nights"
+    },
+    "Amor à Queima-Roupa (1993)": {
+      "critica": {
+        "valor": 93,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/true_romance",
+        "data": "2026-11-27"
+      },
+      "minutos": 116,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/true_romance",
+      "tituloIngles": "True Romance"
+    },
+    "As Bicicletas de Belleville (2003)": {
+      "critica": {
+        "valor": 94,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/the_triplets_of_belleville",
+        "data": "2026-11-27"
+      },
+      "minutos": 82,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/the_triplets_of_belleville",
+      "tituloIngles": "The Triplets of Belleville"
+    },
+    "Os Goonies (1985)": {
+      "critica": {
+        "valor": 78,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/goonies",
+        "data": "2026-11-27"
+      },
+      "minutos": 114,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/goonies",
+      "tituloIngles": "The Goonies"
+    },
+    "Pobres Criaturas (2023)": {
+      "critica": {
+        "valor": 92,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/poor_things",
+        "data": "2026-11-27"
+      },
+      "minutos": 141,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/poor_things",
+      "tituloIngles": "Poor Things"
+    },
+    "(500) Dias com Ela (2009)": {
+      "critica": {
+        "valor": 85,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/500_days_of_summer",
+        "data": "2026-11-27"
+      },
+      "minutos": 95,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/500_days_of_summer",
+      "tituloIngles": "(500) Days of Summer"
+    },
+    "Psicopata Americano (2000)": {
+      "critica": {
+        "valor": 69,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/american_psycho",
+        "data": "2026-11-27"
+      },
+      "minutos": 102,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/american_psycho",
+      "tituloIngles": "American Psycho"
+    },
+    "Scott Pilgrim Contra o Mundo (2010)": {
+      "critica": {
+        "valor": 83,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/scott_pilgrims_vs_the_world",
+        "data": "2026-11-27"
+      },
+      "minutos": 112,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/scott_pilgrims_vs_the_world",
+      "tituloIngles": "Scott Pilgrim vs. the World"
+    },
+    "The Dropout: A História de uma Fraude (2022)": {
+      "critica": {
+        "valor": 90,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/tv/the_dropout/s01",
+        "data": "2026-11-27"
+      },
+      "tituloIngles": "The Dropout"
+    },
+    "Jackie Brown (1997)": {
+      "critica": {
+        "valor": 88,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/jackie_brown",
+        "data": "2026-11-27"
+      },
+      "minutos": 155,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/jackie_brown"
+    },
+    "Perfume: A História de um Assassino (2006)": {
+      "critica": {
+        "valor": 59,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/perfume_the_story_of_a_murderer",
+        "data": "2026-11-27"
+      },
+      "minutos": 145,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/perfume_the_story_of_a_murderer",
+      "tituloIngles": "Perfume: The Story of a Murderer"
+    },
+    "Robin’s Wish (2020)": {
+      "critica": {
+        "valor": 89,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/robins_wish",
+        "data": "2026-11-27"
+      },
+      "minutos": 77,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/robins_wish"
+    },
+    "Uma Babá Quase Perfeita (1993)": {
+      "critica": {
+        "valor": 74,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/mrs_doubtfire",
+        "data": "2026-11-27"
+      },
+      "minutos": 125,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/mrs_doubtfire",
+      "tituloIngles": "Mrs. Doubtfire"
+    },
+    "Expresso do Amanhã (série, 2020)": {
+      "critica": {
+        "valor": 75,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/tv/snowpiercer",
+        "data": "2026-11-27"
+      },
+      "tituloIngles": "Snowpiercer"
+    },
+    "O Senhor das Moscas (2026)": {
+      "critica": {
+        "valor": 91,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/tv/lord_of_the_flies/s01",
+        "data": "2026-11-27"
+      },
+      "tituloIngles": "Lord of the Flies"
+    },
+    "Comportamento Apropriado (2014)": {
+      "critica": {
+        "valor": 97,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/appropriate_behavior",
+        "data": "2026-11-27"
+      },
+      "minutos": 86,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/appropriate_behavior",
+      "tituloIngles": "Appropriate Behavior"
+    },
+    "Idiocracia (2006)": {
+      "critica": {
+        "valor": 71,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/idiocracy",
+        "data": "2026-11-27"
+      },
+      "minutos": 84,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/idiocracy"
+    },
+    "A Morte do Demônio (2013)": {
+      "critica": {
+        "valor": 63,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/evil_dead_2013",
+        "data": "2026-11-27"
+      },
+      "minutos": 91,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/a-morte-do-demonio",
+      "tituloIngles": "Evil Dead"
+    },
+    "Megalópolis (2024)": {
+      "critica": {
+        "valor": 46,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/megalopolis",
+        "data": "2026-11-27"
+      },
+      "minutos": 138,
+      "duracaoFonte": "https://www.rottentomatoes.com/m/megalopolis",
+      "tituloIngles": "Megalopolis"
+    },
+    "Tudo Pode Ser Visto (2026)": {
+      "tituloIngles": "You Can See Everything"
+    },
+    "Bingo: O Rei das Manhãs (2017)": {
+      "tituloIngles": "Bingo: The King of the Mornings"
+    },
+    "Felicidade (1998)": {
+      "tituloIngles": "Happiness"
+    },
+    "Tempos de Guerra (1995)": {
+      "tituloIngles": "Don’t Cry, Nanking"
+    }
   },
   "extras": [
-    {"data": "2026-11-27", "streaming": "Netflix (incluído na assinatura)", "titulo": "A Família Mitchell e a Revolta das Máquinas", "ano": "2021", "direcao": "Mike Rianda", "tipo": "filme", "idade": 0, "minutos": 114, "climas": ["ação", "inventivo", "aventura", "emocionante"], "motivo": "Combina ação para Elisa, invenção visual para Tiago e uma equipe improvável para a Luna.", "fonte": "https://www.netflix.com/br/title/81399614", "acessibilidade": "Áudio e legendas em português; audiodescrição em inglês.", "critica": {"valor": 97, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/the_mitchells_vs_the_machines", "data": "2026-11-27"}, "tituloIngles": "The Mitchells vs. the Machines", "nota": 7.6, "notaFonte": "https://www.imdb.com/title/tt7979580/ratings/"},
-    {"data": "2026-11-27", "streaming": "Netflix (incluído na assinatura)", "titulo": "O Meu Pai é um Caçador de Recompensas!", "ano": "2023", "direcao": "Everett Downing Jr. e Patrick Harpin (criação)", "tipo": "serie", "idade": 6, "climas": ["aventura", "ação", "leve"], "motivo": "Uma aventura em equipe no espaço com episódios para quando a Luna e um adulto têm pouco tempo.", "fonte": "https://www.netflix.com/br/title/81035568", "critica": {"valor": 100, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/tv/my_dad_the_bounty_hunter/s01", "data": "2026-11-27"}, "minutos": 28, "duracaoFonte": "https://www.netflix.com/br/title/81035568", "tituloIngles": "My Dad the Bounty Hunter", "nota": 7.3, "notaFonte": "https://www.imdb.com/title/tt13433814/ratings/"},
-    {"data": "2026-11-27", "streaming": "Netflix (incluído na assinatura)", "titulo": "Robin Robin", "ano": "2021", "direcao": "Dan Ojari e Mikey Please", "tipo": "filme", "idade": 0, "minutos": 32, "climas": ["leve", "emocionante", "inventivo"], "motivo": "Um musical curto em stop-motion, bom para uma sessão tranquila com a Luna.", "fonte": "https://www.netflix.com/br/title/81058433", "acessibilidade": "Áudio e legendas em português; audiodescrição em inglês.", "critica": {"valor": 100, "nome": "Rotten Tomatoes", "fonte": "https://www.rottentomatoes.com/m/robin_robin", "data": "2026-11-27"}, "nota": 7.1, "notaFonte": "https://www.imdb.com/title/tt11332850/ratings/"}
+    {
+      "data": "2026-11-27",
+      "streaming": "Netflix (incluído na assinatura)",
+      "titulo": "A Família Mitchell e a Revolta das Máquinas",
+      "ano": "2021",
+      "direcao": "Mike Rianda",
+      "tipo": "filme",
+      "idade": 0,
+      "minutos": 114,
+      "climas": [
+        "ação",
+        "inventivo",
+        "aventura",
+        "emocionante"
+      ],
+      "motivo": "Combina ação para Elisa, invenção visual para Tiago e uma equipe improvável para a Luna.",
+      "fonte": "https://www.netflix.com/br/title/81399614",
+      "acessibilidade": "Áudio e legendas em português; audiodescrição em inglês.",
+      "critica": {
+        "valor": 97,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/the_mitchells_vs_the_machines",
+        "data": "2026-11-27"
+      },
+      "tituloIngles": "The Mitchells vs. the Machines",
+      "nota": 7.6,
+      "notaFonte": "https://www.imdb.com/title/tt7979580/ratings/"
+    },
+    {
+      "data": "2026-11-27",
+      "streaming": "Netflix (incluído na assinatura)",
+      "titulo": "O Meu Pai é um Caçador de Recompensas!",
+      "ano": "2023",
+      "direcao": "Everett Downing Jr. e Patrick Harpin (criação)",
+      "tipo": "serie",
+      "idade": 6,
+      "climas": [
+        "aventura",
+        "ação",
+        "leve"
+      ],
+      "motivo": "Uma aventura em equipe no espaço com episódios para quando a Luna e um adulto têm pouco tempo.",
+      "fonte": "https://www.netflix.com/br/title/81035568",
+      "critica": {
+        "valor": 100,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/tv/my_dad_the_bounty_hunter/s01",
+        "data": "2026-11-27"
+      },
+      "minutos": 28,
+      "duracaoFonte": "https://www.netflix.com/br/title/81035568",
+      "tituloIngles": "My Dad the Bounty Hunter",
+      "nota": 7.3,
+      "notaFonte": "https://www.imdb.com/title/tt13433814/ratings/"
+    },
+    {
+      "data": "2026-11-27",
+      "streaming": "Netflix (incluído na assinatura)",
+      "titulo": "Robin Robin",
+      "ano": "2021",
+      "direcao": "Dan Ojari e Mikey Please",
+      "tipo": "filme",
+      "idade": 0,
+      "minutos": 32,
+      "climas": [
+        "leve",
+        "emocionante",
+        "inventivo"
+      ],
+      "motivo": "Um musical curto em stop-motion, bom para uma sessão tranquila com a Luna.",
+      "fonte": "https://www.netflix.com/br/title/81058433",
+      "acessibilidade": "Áudio e legendas em português; audiodescrição em inglês.",
+      "critica": {
+        "valor": 100,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.rottentomatoes.com/m/robin_robin",
+        "data": "2026-11-27"
+      },
+      "nota": 7.1,
+      "notaFonte": "https://www.imdb.com/title/tt11332850/ratings/"
+    },
+    {
+      "titulo": "A Origem",
+      "tituloIngles": "Inception",
+      "ano": "2010",
+      "tipo": "filme",
+      "direcao": "Christopher Nolan",
+      "nota": 8.8,
+      "notaFonte": "https://www.imdb.com/title/tt1375666/",
+      "minutos": 148,
+      "duracaoFonte": "https://www.imdb.com/title/tt1375666/",
+      "idade": 14,
+      "climas": [
+        "inventivo",
+        "ação"
+      ],
+      "motivo": "Nolan no auge da engenhosidade: um assalto dentro de sonhos com ação de tirar o fôlego para Tiago e Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/a-origem",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 86,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/a-origem",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "O Grande Truque",
+      "tituloIngles": "The Prestige",
+      "ano": "2006",
+      "tipo": "filme",
+      "direcao": "Christopher Nolan",
+      "nota": 8.5,
+      "notaFonte": "https://www.imdb.com/title/tt0482571/",
+      "minutos": 128,
+      "duracaoFonte": "https://www.imdb.com/title/tt0482571/",
+      "idade": 14,
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Duelo de mágicos montado como um truque de Nolan, feito para Tiago e Elisa tentarem decifrar juntos.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/the-prestige",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 77,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/the-prestige",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Oppenheimer",
+      "tituloIngles": "Oppenheimer",
+      "ano": "2023",
+      "tipo": "filme",
+      "direcao": "Christopher Nolan",
+      "nota": 8.2,
+      "notaFonte": "https://www.imdb.com/title/tt15398776/",
+      "minutos": 180,
+      "duracaoFonte": "https://www.imdb.com/title/tt15398776/",
+      "idade": 16,
+      "climas": [
+        "emocionante",
+        "inventivo"
+      ],
+      "motivo": "O épico histórico de Nolan, tenso do início ao fim, para Tiago e Elisa em uma noite sem pressa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Universal+ pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/oppenheimer",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Batman: O Cavaleiro das Trevas",
+      "tituloIngles": "The Dark Knight",
+      "ano": "2008",
+      "tipo": "filme",
+      "direcao": "Christopher Nolan",
+      "nota": 9.1,
+      "notaFonte": "https://www.imdb.com/title/tt0468569/",
+      "minutos": 152,
+      "duracaoFonte": "https://www.imdb.com/title/tt0468569/",
+      "idade": 12,
+      "climas": [
+        "ação",
+        "emocionante"
+      ],
+      "motivo": "Ação intensa com direção marcante, do jeito que a Elisa gosta, e Nolan no ponto mais alto para o Tiago.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Prime Video e HBO Max (incluído nas respectivas assinaturas). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/o-cavaleiro-das-trevas",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 94,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/o-cavaleiro-das-trevas",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Insônia",
+      "tituloIngles": "Insomnia",
+      "ano": "2002",
+      "tipo": "filme",
+      "direcao": "Christopher Nolan",
+      "nota": 7.2,
+      "notaFonte": "https://www.imdb.com/title/tt0278504/",
+      "minutos": 118,
+      "duracaoFonte": "https://www.imdb.com/title/tt0278504/",
+      "idade": 12,
+      "climas": [
+        "emocionante"
+      ],
+      "motivo": "Suspense policial mais contido de Nolan, sob o sol que nunca se põe do Alasca, bom para Tiago e Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Oldflix (incluído na assinatura). Lionsgate+ pelo Prime Video (canal adicional).",
+      "fonte": "https://www.justwatch.com/br/filme/insonia",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 92,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/insonia",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Following",
+      "tituloIngles": "Following",
+      "ano": "1998",
+      "tipo": "filme",
+      "direcao": "Christopher Nolan",
+      "nota": 7.4,
+      "notaFonte": "https://www.imdb.com/title/tt0154506/",
+      "minutos": 69,
+      "duracaoFonte": "https://www.imdb.com/title/tt0154506/",
+      "idade": 10,
+      "climas": [
+        "inventivo"
+      ],
+      "motivo": "A estreia de Nolan, curta e em preto e branco, já com o gosto por quebra-cabeças que o Tiago adora.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Nenhuma oferta legal de streaming localizada no Brasil.",
+      "fonte": "https://www.justwatch.com/br/filme/following",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 87,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/following",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "A Odisseia",
+      "tituloIngles": "The Odyssey",
+      "ano": "2026",
+      "tipo": "filme",
+      "direcao": "Christopher Nolan",
+      "nota": 8.3,
+      "notaFonte": "https://www.imdb.com/title/tt33764258/",
+      "minutos": 173,
+      "duracaoFonte": "https://www.imdb.com/title/tt33764258/",
+      "idade": 14,
+      "climas": [
+        "aventura",
+        "ação",
+        "emocionante"
+      ],
+      "motivo": "A epopeia de Homero filmada por Nolan em grande escala: aventura e ação para Tiago e Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/a-odisseia",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 94,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/a-odisseia",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Tubarão",
+      "tituloIngles": "Jaws",
+      "ano": "1975",
+      "tipo": "filme",
+      "direcao": "Steven Spielberg",
+      "nota": 8.1,
+      "notaFonte": "https://www.imdb.com/title/tt0073195/",
+      "minutos": 124,
+      "duracaoFonte": "https://www.imdb.com/title/tt0073195/",
+      "idade": 14,
+      "climas": [
+        "aventura",
+        "emocionante"
+      ],
+      "motivo": "O suspense que inventou o blockbuster, com a mão firme de Spielberg que Tiago e Elisa apreciam.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Telecine pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/tubarao",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 97,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/tubarao",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Contatos Imediatos do Terceiro Grau",
+      "tituloIngles": "Close Encounters of the Third Kind",
+      "ano": "1977",
+      "tipo": "filme",
+      "direcao": "Steven Spielberg",
+      "nota": 7.6,
+      "notaFonte": "https://www.imdb.com/title/tt0075860/",
+      "minutos": 137,
+      "duracaoFonte": "https://www.imdb.com/title/tt0075860/",
+      "idade": 0,
+      "climas": [
+        "aventura",
+        "emocionante",
+        "inventivo"
+      ],
+      "motivo": "Ficção científica cheia de encantamento de Spielberg; classificação livre, mas longa e com um trecho assustador para a Luna.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "HBO Max (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/contatos-imediatos-do-terceiro-grau",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 91,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/contatos-imediatos-do-terceiro-grau",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "E.T.: O Extraterrestre",
+      "tituloIngles": "E.T. the Extra-Terrestrial",
+      "ano": "1982",
+      "tipo": "filme",
+      "direcao": "Steven Spielberg",
+      "nota": 7.9,
+      "notaFonte": "https://www.imdb.com/title/tt0083866/",
+      "minutos": 115,
+      "duracaoFonte": "https://www.imdb.com/title/tt0083866/",
+      "idade": 0,
+      "climas": [
+        "aventura",
+        "emocionante",
+        "leve"
+      ],
+      "motivo": "Amizade entre um menino e um alienígena, o Spielberg ideal para ver com a Luna e emocionar a família toda.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Telecine pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/e-t-o-extraterrestre",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 99,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/e-t-o-extraterrestre",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Os Caçadores da Arca Perdida",
+      "tituloIngles": "Raiders of the Lost Ark",
+      "ano": "1981",
+      "tipo": "filme",
+      "direcao": "Steven Spielberg",
+      "nota": 8.4,
+      "notaFonte": "https://www.imdb.com/title/tt0082971/",
+      "minutos": 115,
+      "duracaoFonte": "https://www.imdb.com/title/tt0082971/",
+      "idade": 0,
+      "climas": [
+        "aventura",
+        "ação"
+      ],
+      "motivo": "A primeira aventura de Indiana Jones, ação sem parar para a família; avisem a Luna de que o final tem imagens fortes.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Paramount+ e Oldflix (incluído nas respectivas assinaturas). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/indiana-jones-e-os-cacadores-da-arca-perdida",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 94,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/indiana-jones-e-os-cacadores-da-arca-perdida",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Jurassic Park",
+      "tituloIngles": "Jurassic Park",
+      "ano": "1993",
+      "tipo": "filme",
+      "direcao": "Steven Spielberg",
+      "nota": 8.2,
+      "notaFonte": "https://www.imdb.com/title/tt0107290/",
+      "minutos": 127,
+      "duracaoFonte": "https://www.imdb.com/title/tt0107290/",
+      "idade": 10,
+      "climas": [
+        "aventura",
+        "ação"
+      ],
+      "motivo": "Dinossauros e aventura de Spielberg para todos; tem sustos, então vale ver junto com a Luna.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Prime Video e HBO Max (incluído nas respectivas assinaturas). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/jurassic-park-parque-dos-dinossauros",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 91,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/jurassic-park-parque-dos-dinossauros",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Prenda-me se For Capaz",
+      "tituloIngles": "Catch Me If You Can",
+      "ano": "2002",
+      "tipo": "filme",
+      "direcao": "Steven Spielberg",
+      "nota": 8.1,
+      "notaFonte": "https://www.imdb.com/title/tt0264464/",
+      "minutos": 141,
+      "duracaoFonte": "https://www.imdb.com/title/tt0264464/",
+      "idade": 12,
+      "climas": [
+        "leve",
+        "aventura"
+      ],
+      "motivo": "Perseguição leve e elegante de Spielberg, com ritmo de sobra para Tiago e Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Paramount+ (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/prenda-me-se-for-capaz",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 96,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/prenda-me-se-for-capaz",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Minority Report: A Nova Lei",
+      "tituloIngles": "Minority Report",
+      "ano": "2002",
+      "tipo": "filme",
+      "direcao": "Steven Spielberg",
+      "nota": 7.6,
+      "notaFonte": "https://www.imdb.com/title/tt0181689/",
+      "minutos": 145,
+      "duracaoFonte": "https://www.imdb.com/title/tt0181689/",
+      "idade": 14,
+      "climas": [
+        "ação",
+        "inventivo"
+      ],
+      "motivo": "Ficção científica de ação com ideia engenhosa: une o Spielberg do Tiago à ação intensa da Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Disney+ (incluído na assinatura). Universal+ pelo Prime Video (canal adicional). O JustWatch também lista a Apple TV; confirme no app.",
+      "fonte": "https://www.justwatch.com/br/filme/relatorio-minoritario",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 89,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/relatorio-minoritario",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "O Resgate do Soldado Ryan",
+      "tituloIngles": "Saving Private Ryan",
+      "ano": "1998",
+      "tipo": "filme",
+      "direcao": "Steven Spielberg",
+      "nota": 8.6,
+      "notaFonte": "https://www.imdb.com/title/tt0120815/",
+      "minutos": 169,
+      "duracaoFonte": "https://www.imdb.com/title/tt0120815/",
+      "idade": 16,
+      "climas": [
+        "ação",
+        "emocionante"
+      ],
+      "motivo": "Sequências de guerra entre as mais intensas já filmadas, com direção marcante para Tiago e Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Paramount+ (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/o-resgate-do-soldado-ryan",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 94,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/o-resgate-do-soldado-ryan",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "A Lista de Schindler",
+      "tituloIngles": "Schindler's List",
+      "ano": "1993",
+      "tipo": "filme",
+      "direcao": "Steven Spielberg",
+      "nota": 9.0,
+      "notaFonte": "https://www.imdb.com/title/tt0108052/",
+      "minutos": 195,
+      "duracaoFonte": "https://www.imdb.com/title/tt0108052/",
+      "idade": 14,
+      "climas": [
+        "emocionante"
+      ],
+      "motivo": "O Spielberg mais sério e comovente, para Tiago e Elisa em uma noite reservada a um filme pesado.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Univer Video (incluído na assinatura). Telecine pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/a-lista-de-schindler",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 98,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/a-lista-de-schindler",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Os Fabelmans",
+      "tituloIngles": "The Fabelmans",
+      "ano": "2022",
+      "tipo": "filme",
+      "direcao": "Steven Spielberg",
+      "nota": 7.5,
+      "notaFonte": "https://www.imdb.com/title/tt14208870/",
+      "minutos": 151,
+      "duracaoFonte": "https://www.imdb.com/title/tt14208870/",
+      "idade": 14,
+      "climas": [
+        "emocionante",
+        "leve"
+      ],
+      "motivo": "Spielberg conta como se apaixonou pelo cinema, um prato cheio para o Tiago e um drama familiar para a Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/the-fabelmans",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 92,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/the-fabelmans",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Dia D",
+      "tituloIngles": "Disclosure Day",
+      "ano": "2026",
+      "tipo": "filme",
+      "direcao": "Steven Spielberg",
+      "nota": 6.4,
+      "notaFonte": "https://www.imdb.com/title/tt15047880/",
+      "minutos": 146,
+      "duracaoFonte": "https://www.imdb.com/title/tt15047880/",
+      "idade": 12,
+      "climas": [
+        "emocionante",
+        "aventura"
+      ],
+      "motivo": "Spielberg de volta aos óvnis em um suspense de ficção científica para Tiago e Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/the-dish-2026",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 79,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/the-dish-2026",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "2001: Uma Odisseia no Espaço",
+      "tituloIngles": "2001: A Space Odyssey",
+      "ano": "1968",
+      "tipo": "filme",
+      "direcao": "Stanley Kubrick",
+      "nota": 8.3,
+      "notaFonte": "https://www.imdb.com/title/tt0062622/",
+      "minutos": 149,
+      "duracaoFonte": "https://www.imdb.com/title/tt0062622/",
+      "idade": 0,
+      "climas": [
+        "inventivo"
+      ],
+      "motivo": "A obra-prima contemplativa de Kubrick, para o Tiago ver com calma e som alto.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "HBO Max (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/2001-uma-odisseia-no-espaco",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 91,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/2001-uma-odisseia-no-espaco",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "O Iluminado",
+      "tituloIngles": "The Shining",
+      "ano": "1980",
+      "tipo": "filme",
+      "direcao": "Stanley Kubrick",
+      "nota": 8.4,
+      "notaFonte": "https://www.imdb.com/title/tt0081505/",
+      "minutos": 144,
+      "duracaoFonte": "https://www.imdb.com/title/tt0081505/",
+      "idade": 14,
+      "climas": [
+        "emocionante",
+        "inventivo"
+      ],
+      "motivo": "Terror de direção milimétrica de Kubrick, tenso o bastante para prender Tiago e Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/o-iluminado",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 75,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/o-iluminado",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Laranja Mecânica",
+      "tituloIngles": "A Clockwork Orange",
+      "ano": "1971",
+      "tipo": "filme",
+      "direcao": "Stanley Kubrick",
+      "nota": 8.2,
+      "notaFonte": "https://www.imdb.com/title/tt0066921/",
+      "minutos": 136,
+      "duracaoFonte": "https://www.imdb.com/title/tt0066921/",
+      "idade": 16,
+      "climas": [
+        "inventivo"
+      ],
+      "motivo": "Kubrick provocador e estilizado; violento e desconfortável, mais indicado para o Tiago sozinho.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "HBO Max (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/laranja-mecanica",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 83,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/laranja-mecanica",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Dr. Fantástico",
+      "tituloIngles": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+      "ano": "1964",
+      "tipo": "filme",
+      "direcao": "Stanley Kubrick",
+      "nota": 8.3,
+      "notaFonte": "https://www.imdb.com/title/tt0057012/",
+      "minutos": 95,
+      "duracaoFonte": "https://www.imdb.com/title/tt0057012/",
+      "idade": 10,
+      "climas": [
+        "humor absurdo",
+        "inventivo"
+      ],
+      "motivo": "Sátira de humor absurdo de Kubrick sobre a Guerra Fria, curta e afiada, na medida para o Tiago.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/dr-fantastico",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 97,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/dr-fantastico",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Barry Lyndon",
+      "tituloIngles": "Barry Lyndon",
+      "ano": "1975",
+      "tipo": "filme",
+      "direcao": "Stanley Kubrick",
+      "nota": 8.1,
+      "notaFonte": "https://www.imdb.com/title/tt0072684/",
+      "minutos": 188,
+      "duracaoFonte": "https://www.imdb.com/title/tt0072684/",
+      "idade": 12,
+      "climas": [
+        "emocionante"
+      ],
+      "motivo": "Kubrick em ritmo lento e imagens que parecem pinturas, para o Tiago apreciar sem pressa.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/barry-lyndon",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 77,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/barry-lyndon",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Nascido para Matar",
+      "tituloIngles": "Full Metal Jacket",
+      "ano": "1987",
+      "tipo": "filme",
+      "direcao": "Stanley Kubrick",
+      "nota": 8.2,
+      "notaFonte": "https://www.imdb.com/title/tt0093058/",
+      "minutos": 116,
+      "duracaoFonte": "https://www.imdb.com/title/tt0093058/",
+      "idade": 16,
+      "climas": [
+        "ação",
+        "emocionante"
+      ],
+      "motivo": "Guerra do Vietnã pelo olhar frio de Kubrick, intenso e marcante para Tiago e Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/nascido-para-matar",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 84,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/nascido-para-matar",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "De Olhos Bem Fechados",
+      "tituloIngles": "Eyes Wide Shut",
+      "ano": "1999",
+      "tipo": "filme",
+      "direcao": "Stanley Kubrick",
+      "nota": 7.5,
+      "notaFonte": "https://www.imdb.com/title/tt0120663/",
+      "minutos": 159,
+      "duracaoFonte": "https://www.imdb.com/title/tt0120663/",
+      "idade": 18,
+      "climas": [
+        "inventivo"
+      ],
+      "motivo": "O último Kubrick, hipnótico e adulto, para Tiago e Elisa verem a dois.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Netflix e HBO Max (incluído nas respectivas assinaturas). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/de-olhos-bem-fechados",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 79,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/de-olhos-bem-fechados",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Pulp Fiction: Tempo de Violência",
+      "tituloIngles": "Pulp Fiction",
+      "ano": "1994",
+      "tipo": "filme",
+      "direcao": "Quentin Tarantino",
+      "nota": 8.8,
+      "notaFonte": "https://www.imdb.com/title/tt0110912/",
+      "minutos": 154,
+      "duracaoFonte": "https://www.imdb.com/title/tt0110912/",
+      "idade": 18,
+      "climas": [
+        "inventivo",
+        "ação"
+      ],
+      "motivo": "Tarantino essencial, com diálogos e estrutura que o Tiago adora e energia que agrada a Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/pulp-fiction",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 92,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/pulp-fiction",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Cães de Aluguel",
+      "tituloIngles": "Reservoir Dogs",
+      "ano": "1992",
+      "tipo": "filme",
+      "direcao": "Quentin Tarantino",
+      "nota": 8.2,
+      "notaFonte": "https://www.imdb.com/title/tt0105236/",
+      "minutos": 99,
+      "duracaoFonte": "https://www.imdb.com/title/tt0105236/",
+      "idade": 16,
+      "climas": [
+        "ação",
+        "inventivo"
+      ],
+      "motivo": "A estreia enxuta e tensa de Tarantino, para Tiago e Elisa em uma noite curta.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Belas Artes à La Carte (incluído na assinatura). Universal+ pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/caes-de-aluguel",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 90,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/caes-de-aluguel",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Bastardos Inglórios",
+      "tituloIngles": "Inglourious Basterds",
+      "ano": "2009",
+      "tipo": "filme",
+      "direcao": "Quentin Tarantino",
+      "nota": 8.4,
+      "notaFonte": "https://www.imdb.com/title/tt0361748/",
+      "minutos": 153,
+      "duracaoFonte": "https://www.imdb.com/title/tt0361748/",
+      "idade": 18,
+      "climas": [
+        "ação",
+        "inventivo"
+      ],
+      "motivo": "Tarantino reescreve a Segunda Guerra com tensão e ação marcantes, ótimo para Tiago e Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Prime Video (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/bastardos-inglorios",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 89,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/bastardos-inglorios",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Django Livre",
+      "tituloIngles": "Django Unchained",
+      "ano": "2012",
+      "tipo": "filme",
+      "direcao": "Quentin Tarantino",
+      "nota": 8.5,
+      "notaFonte": "https://www.imdb.com/title/tt1853728/",
+      "minutos": 165,
+      "duracaoFonte": "https://www.imdb.com/title/tt1853728/",
+      "idade": 16,
+      "climas": [
+        "ação",
+        "aventura"
+      ],
+      "motivo": "Faroeste de vingança com a ação estilizada de Tarantino, na medida para Tiago e Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/django-livre",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 87,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/django-livre",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Kill Bill: Volume 1",
+      "tituloIngles": "Kill Bill: Vol. 1",
+      "ano": "2003",
+      "tipo": "filme",
+      "direcao": "Quentin Tarantino",
+      "nota": 8.2,
+      "notaFonte": "https://www.imdb.com/title/tt0266697/",
+      "minutos": 111,
+      "duracaoFonte": "https://www.imdb.com/title/tt0266697/",
+      "idade": 18,
+      "climas": [
+        "ação",
+        "inventivo"
+      ],
+      "motivo": "Ação coreografada e direção cheia de estilo: o Tarantino que mais combina com a Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Universal+ pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/kill-bill-volume-1",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 85,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/kill-bill-volume-1",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Kill Bill: Volume 2",
+      "tituloIngles": "Kill Bill: Vol. 2",
+      "ano": "2004",
+      "tipo": "filme",
+      "direcao": "Quentin Tarantino",
+      "nota": 8.0,
+      "notaFonte": "https://www.imdb.com/title/tt0378194/",
+      "minutos": 136,
+      "duracaoFonte": "https://www.imdb.com/title/tt0378194/",
+      "idade": 16,
+      "climas": [
+        "ação",
+        "emocionante"
+      ],
+      "motivo": "A conclusão da vingança, com mais conversa e emoção, para Tiago e Elisa logo depois do Volume 1.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Pluto TV (grátis com anúncios). Universal+ pelo Prime Video (canal adicional). Aluguel na Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/kill-bill-volume-2",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 84,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/kill-bill-volume-2",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Era uma Vez em... Hollywood",
+      "tituloIngles": "Once Upon a Time in... Hollywood",
+      "ano": "2019",
+      "tipo": "filme",
+      "direcao": "Quentin Tarantino",
+      "nota": 7.6,
+      "notaFonte": "https://www.imdb.com/title/tt7131622/",
+      "minutos": 161,
+      "duracaoFonte": "https://www.imdb.com/title/tt7131622/",
+      "idade": 16,
+      "climas": [
+        "leve",
+        "inventivo"
+      ],
+      "motivo": "Passeio nostálgico de Tarantino pela Hollywood de 1969, para Tiago e Elisa sem pressa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Prime Video (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/era-uma-vez-em-hollywood",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 86,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/era-uma-vez-em-hollywood",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Os Oito Odiados",
+      "tituloIngles": "The Hateful Eight",
+      "ano": "2015",
+      "tipo": "filme",
+      "direcao": "Quentin Tarantino",
+      "nota": 7.8,
+      "notaFonte": "https://www.imdb.com/title/tt3460252/",
+      "minutos": 167,
+      "duracaoFonte": "https://www.imdb.com/title/tt3460252/",
+      "idade": 18,
+      "climas": [
+        "emocionante",
+        "ação"
+      ],
+      "motivo": "Faroeste de câmara de Tarantino, todo tensão e diálogos, para Tiago e Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Diamond Films pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/os-oito-odiados",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 74,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/os-oito-odiados",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Sinédoque, Nova York",
+      "tituloIngles": "Synecdoche, New York",
+      "ano": "2008",
+      "tipo": "filme",
+      "direcao": "Charlie Kaufman",
+      "nota": 7.5,
+      "notaFonte": "https://www.imdb.com/title/tt0383028/",
+      "minutos": 124,
+      "duracaoFonte": "https://www.imdb.com/title/tt0383028/",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Kaufman na direção, no modo mais ambicioso e labiríntico, feito para o Tiago.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "NetMovies (grátis com anúncios). MUBI e Looke (incluído nas respectivas assinaturas).",
+      "fonte": "https://www.justwatch.com/br/filme/sinedoque-nova-york",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 69,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/sinedoque-nova-york",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Anomalisa",
+      "tituloIngles": "Anomalisa",
+      "ano": "2015",
+      "tipo": "filme",
+      "direcao": "Charlie Kaufman e Duke Johnson",
+      "nota": 7.2,
+      "notaFonte": "https://www.imdb.com/title/tt2401878/",
+      "minutos": 91,
+      "duracaoFonte": "https://www.imdb.com/title/tt2401878/",
+      "idade": 14,
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Animação em stop-motion para adultos de Kaufman, estranha e melancólica como o Tiago gosta.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/anomalisa",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 92,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/anomalisa",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Natureza Quase Humana",
+      "tituloIngles": "Human Nature",
+      "ano": "2001",
+      "tipo": "filme",
+      "direcao": "Michel Gondry",
+      "nota": 6.4,
+      "notaFonte": "https://www.imdb.com/title/tt0219822/",
+      "minutos": 96,
+      "duracaoFonte": "https://www.imdb.com/title/tt0219822/",
+      "idade": null,
+      "climas": [
+        "humor absurdo",
+        "inventivo"
+      ],
+      "motivo": "Comédia absurda escrita por Kaufman, curiosidade para o Tiago completar a filmografia.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store.",
+      "fonte": "https://www.justwatch.com/br/filme/human-nature",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 48,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/human-nature",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Confissões de uma Mente Perigosa",
+      "tituloIngles": "Confessions of a Dangerous Mind",
+      "ano": "2002",
+      "tipo": "filme",
+      "direcao": "George Clooney",
+      "nota": 7.0,
+      "notaFonte": "https://www.imdb.com/title/tt0270288/",
+      "minutos": 113,
+      "duracaoFonte": "https://www.imdb.com/title/tt0270288/",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "humor absurdo"
+      ],
+      "motivo": "Roteiro de Kaufman sobre um apresentador de TV que jura ter sido espião, para o Tiago.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/confissoes-de-uma-mente-perigosa",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 79,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/confissoes-de-uma-mente-perigosa",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Ela",
+      "tituloIngles": "Her",
+      "ano": "2013",
+      "tipo": "filme",
+      "direcao": "Spike Jonze",
+      "nota": 7.9,
+      "notaFonte": "https://www.imdb.com/title/tt1798709/",
+      "minutos": 126,
+      "duracaoFonte": "https://www.imdb.com/title/tt1798709/",
+      "idade": 14,
+      "climas": [
+        "emocionante",
+        "inventivo"
+      ],
+      "motivo": "Romance de ficção científica delicado de Spike Jonze, para Tiago e Elisa verem juntos.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/ela",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 95,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/ela",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Onde Vivem os Monstros",
+      "tituloIngles": "Where the Wild Things Are",
+      "ano": "2009",
+      "tipo": "filme",
+      "direcao": "Spike Jonze",
+      "nota": 6.7,
+      "notaFonte": "https://www.imdb.com/title/tt0386117/",
+      "minutos": 101,
+      "duracaoFonte": "https://www.imdb.com/title/tt0386117/",
+      "idade": 10,
+      "climas": [
+        "aventura",
+        "emocionante",
+        "inventivo"
+      ],
+      "motivo": "Spike Jonze adapta o clássico infantil com monstros de verdade e sentimentos grandes, bom para ver com a Luna.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/onde-vivem-os-monstros",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 73,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/onde-vivem-os-monstros",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Tudo em Todo Lugar ao Mesmo Tempo",
+      "tituloIngles": "Everything Everywhere All at Once",
+      "ano": "2022",
+      "tipo": "filme",
+      "direcao": "Daniel Kwan e Daniel Scheinert",
+      "nota": 7.7,
+      "notaFonte": "https://www.imdb.com/title/tt6710474/",
+      "minutos": 139,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/everything-everywhere-all-at-once",
+      "idade": 14,
+      "climas": [
+        "inventivo",
+        "emocionante",
+        "ação",
+        "humor absurdo"
+      ],
+      "motivo": "Multiverso absurdo com coração de drama familiar e lutas coreografadas com direção inconfundível: une o gosto do Tiago por narrativa incomum ao da Elisa por ação marcante.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Prime Video e HBO Max (incluído nas respectivas assinaturas). Diamond Films pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/everything-everywhere-all-at-once",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 93,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/everything-everywhere-all-at-once",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "O Show de Truman",
+      "tituloIngles": "The Truman Show",
+      "ano": "1998",
+      "tipo": "filme",
+      "direcao": "Peter Weir",
+      "nota": 8.2,
+      "notaFonte": "https://www.imdb.com/title/tt0120382/",
+      "minutos": 103,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/o-show-de-truman",
+      "idade": 0,
+      "climas": [
+        "inventivo",
+        "emocionante",
+        "leve"
+      ],
+      "motivo": "Premissa engenhosa sobre um homem cuja vida é um programa de TV, com emoção genuína e tom acessível para ver também com a Luna.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/o-show-de-truman",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 94,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/o-show-de-truman",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "O Lagosta",
+      "tituloIngles": "The Lobster",
+      "ano": "2015",
+      "tipo": "filme",
+      "direcao": "Yorgos Lanthimos",
+      "nota": 7.1,
+      "notaFonte": "https://www.imdb.com/title/tt3464902/",
+      "minutos": 119,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/the-lobster",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "humor absurdo"
+      ],
+      "motivo": "Sátira seca e estranhíssima sobre relacionamentos, no território de Kaufman e Jonze que o Tiago adora.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Sony One pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/the-lobster",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 87,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/the-lobster",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Desculpe te Incomodar",
+      "tituloIngles": "Sorry to Bother You",
+      "ano": "2018",
+      "tipo": "filme",
+      "direcao": "Boots Riley",
+      "nota": 6.9,
+      "notaFonte": "https://www.imdb.com/title/tt5688932/",
+      "minutos": 111,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/sorry-to-bother-you",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "humor absurdo"
+      ],
+      "motivo": "Comédia surreal que vai ficando cada vez mais imprevisível, para o Tiago que gosta de narrativas fora do padrão.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Prime Video (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/filme/sorry-to-bother-you",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 81,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/sorry-to-bother-you",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Um Cadáver para Sobreviver",
+      "tituloIngles": "Swiss Army Man",
+      "ano": "2016",
+      "tipo": "filme",
+      "direcao": "Daniel Kwan e Daniel Scheinert",
+      "nota": 6.9,
+      "notaFonte": "https://www.imdb.com/title/tt4034354/",
+      "minutos": 97,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/swiss-army-man",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "humor absurdo",
+        "emocionante"
+      ],
+      "motivo": "Dos mesmos diretores de Tudo em Todo Lugar: absurdo total que acaba sendo surpreendentemente comovente, bem ao gosto do Tiago.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Diamond Films pelo Prime Video (canal adicional)",
+      "fonte": "https://www.justwatch.com/br/filme/swiss-army-man",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 73,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/swiss-army-man",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Encontros e Desencontros",
+      "tituloIngles": "Lost in Translation",
+      "ano": "2003",
+      "tipo": "filme",
+      "direcao": "Sofia Coppola",
+      "nota": 7.7,
+      "notaFonte": "https://www.imdb.com/title/tt0335266/",
+      "minutos": 102,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/encontros-e-desencontros",
+      "idade": 14,
+      "climas": [
+        "emocionante",
+        "leve"
+      ],
+      "motivo": "Encontro delicado e melancólico em Tóquio, com a profundidade emocional contida que o Tiago procura.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/encontros-e-desencontros",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 96,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/encontros-e-desencontros",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Magnólia",
+      "tituloIngles": "Magnolia",
+      "ano": "1999",
+      "tipo": "filme",
+      "direcao": "Paul Thomas Anderson",
+      "nota": 8.0,
+      "notaFonte": "https://www.imdb.com/title/tt0175880/",
+      "minutos": 189,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/magnolia",
+      "idade": 14,
+      "climas": [
+        "emocionante",
+        "inventivo"
+      ],
+      "motivo": "Mosaico de histórias cruzadas, intenso e ousado na forma, para quem gosta de drama emocional com estrutura incomum.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max e Oldflix (incluído nas respectivas assinaturas). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/magnolia",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 82,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/magnolia",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Embriagado de Amor",
+      "tituloIngles": "Punch-Drunk Love",
+      "ano": "2002",
+      "tipo": "filme",
+      "direcao": "Paul Thomas Anderson",
+      "nota": 7.3,
+      "notaFonte": "https://www.imdb.com/title/tt0272338/",
+      "minutos": 96,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/embriagado-de-amor",
+      "idade": 14,
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Romance torto e ansioso de Paul Thomas Anderson, curto e singular, próximo do universo de Brilho Eterno.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Sony One pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/embriagado-de-amor",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 79,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/embriagado-de-amor",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Sangue Negro",
+      "tituloIngles": "There Will Be Blood",
+      "ano": "2007",
+      "tipo": "filme",
+      "direcao": "Paul Thomas Anderson",
+      "nota": 8.2,
+      "notaFonte": "https://www.imdb.com/title/tt0469494/",
+      "minutos": 158,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/sangue-negro",
+      "idade": 14,
+      "climas": [
+        "emocionante"
+      ],
+      "motivo": "Estudo de personagem monumental, com direção e atuação hipnóticas, para uma sessão densa do casal.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Paramount+ (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/sangue-negro",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 92,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/sangue-negro",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Parasita",
+      "tituloIngles": "Parasite",
+      "ano": "2019",
+      "tipo": "filme",
+      "direcao": "Bong Joon Ho",
+      "nota": 8.5,
+      "notaFonte": "https://www.imdb.com/title/tt6751668/",
+      "minutos": 132,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/parasitas",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Thriller social que muda de tom com precisão cirúrgica: narrativa surpreendente para o Tiago e tensão dirigida com mão firme para a Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Prime Video e Netflix (incluído nas respectivas assinaturas). Telecine pelo Prime Video (canal adicional). Aluguel na Apple TV Store.",
+      "fonte": "https://www.justwatch.com/br/filme/parasitas",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Oldboy",
+      "tituloIngles": "Oldboy",
+      "ano": "2003",
+      "tipo": "filme",
+      "direcao": "Park Chan-wook",
+      "nota": 8.3,
+      "notaFonte": "https://www.imdb.com/title/tt0364569/",
+      "minutos": 119,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/oldboy",
+      "idade": 18,
+      "climas": [
+        "ação",
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Thriller de vingança de estrutura engenhosa e ação crua, com direção marcante; é pesado, para ver só os dois.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "MUBI (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/filme/oldboy",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 82,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/oldboy",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "A Chegada",
+      "tituloIngles": "Arrival",
+      "ano": "2016",
+      "tipo": "filme",
+      "direcao": "Denis Villeneuve",
+      "nota": 7.9,
+      "notaFonte": "https://www.imdb.com/title/tt2543164/",
+      "minutos": 116,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/arrival",
+      "idade": 10,
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Ficção científica contemplativa e emocionante, na linha de Interestelar, com uma estrutura narrativa que recompensa a atenção.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max (incluído na assinatura). Universal+ pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/arrival",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 94,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/arrival",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Blade Runner 2049",
+      "tituloIngles": "Blade Runner 2049",
+      "ano": "2017",
+      "tipo": "filme",
+      "direcao": "Denis Villeneuve",
+      "nota": 8.0,
+      "notaFonte": "https://www.imdb.com/title/tt1856101/",
+      "minutos": 164,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/blade-runner-2049",
+      "idade": 14,
+      "climas": [
+        "inventivo",
+        "emocionante",
+        "ação"
+      ],
+      "motivo": "Ficção científica melancólica e visualmente deslumbrante de Villeneuve, com a escala e o peso emocional de Interestelar.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/blade-runner-2049",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 85,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/blade-runner-2049",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Ex Machina",
+      "tituloIngles": "Ex Machina",
+      "ano": "2014",
+      "tipo": "filme",
+      "direcao": "Alex Garland",
+      "nota": 7.7,
+      "notaFonte": "https://www.imdb.com/title/tt0470752/",
+      "minutos": 108,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/ex-machina-instinto-artificial",
+      "idade": 16,
+      "climas": [
+        "inventivo"
+      ],
+      "motivo": "Ficção científica de câmara, tensa e cerebral, que instiga do começo ao fim.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/ex-machina-instinto-artificial",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 92,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/ex-machina-instinto-artificial",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Feitiço do Tempo",
+      "tituloIngles": "Groundhog Day",
+      "ano": "1993",
+      "tipo": "filme",
+      "direcao": "Harold Ramis",
+      "nota": 8.0,
+      "notaFonte": "https://www.imdb.com/title/tt0107048/",
+      "minutos": 101,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/feitico-do-tempo",
+      "idade": 12,
+      "climas": [
+        "leve",
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Comédia de premissa engenhosa (o mesmo dia repetido) que ganha profundidade emocional, clássico leve para o casal.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Sony One pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/feitico-do-tempo",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 93,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/feitico-do-tempo",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Donnie Darko",
+      "tituloIngles": "Donnie Darko",
+      "ano": "2001",
+      "tipo": "filme",
+      "direcao": "Richard Kelly",
+      "nota": 8.0,
+      "notaFonte": "https://www.imdb.com/title/tt0246578/",
+      "minutos": 113,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/donnie-darko",
+      "idade": 14,
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Enigma adolescente sombrio e cultuado, para o Tiago que gosta de histórias que pedem interpretação.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Pluto TV (grátis com anúncios). Prime Video (incluído na assinatura).",
+      "fonte": "https://www.justwatch.com/br/filme/donnie-darko",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 89,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/donnie-darko",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Cidade dos Sonhos",
+      "tituloIngles": "Mulholland Drive",
+      "ano": "2001",
+      "tipo": "filme",
+      "direcao": "David Lynch",
+      "nota": 7.9,
+      "notaFonte": "https://www.imdb.com/title/tt0166924/",
+      "minutos": 147,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/cidade-dos-sonhos",
+      "idade": 14,
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Quebra-cabeça onírico de David Lynch, uma das narrativas mais incomuns do cinema, feita para o gosto do Tiago.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store.",
+      "fonte": "https://www.justwatch.com/br/filme/cidade-dos-sonhos",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 84,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/cidade-dos-sonhos",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Peixe Grande e Suas Histórias Maravilhosas",
+      "tituloIngles": "Big Fish",
+      "ano": "2003",
+      "tipo": "filme",
+      "direcao": "Tim Burton",
+      "nota": 7.9,
+      "notaFonte": "https://www.imdb.com/title/tt0319061/",
+      "minutos": 125,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/peixe-grande",
+      "idade": 0,
+      "climas": [
+        "emocionante",
+        "inventivo",
+        "aventura",
+        "leve"
+      ],
+      "motivo": "Fábula sobre pai e filho contada por histórias fantásticas, calorosa e emocionante.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/peixe-grande",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 76,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/peixe-grande",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "O Grande Hotel Budapeste",
+      "tituloIngles": "The Grand Budapest Hotel",
+      "ano": "2014",
+      "tipo": "filme",
+      "direcao": "Wes Anderson",
+      "nota": 8.1,
+      "notaFonte": "https://www.imdb.com/title/tt2278388/",
+      "minutos": 99,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/o-grande-hotel-budapeste",
+      "idade": 14,
+      "climas": [
+        "inventivo",
+        "leve",
+        "aventura"
+      ],
+      "motivo": "Aventura cômica de Wes Anderson com narrativa em camadas e direção de estilo inconfundível.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Disney+ (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/filme/o-grande-hotel-budapeste",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 92,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/o-grande-hotel-budapeste",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Birdman ou (A Inesperada Virtude da Ignorância)",
+      "tituloIngles": "Birdman or (The Unexpected Virtue of Ignorance)",
+      "ano": "2014",
+      "tipo": "filme",
+      "direcao": "Alejandro G. Iñárritu",
+      "nota": 7.7,
+      "notaFonte": "https://www.imdb.com/title/tt2562232/",
+      "minutos": 120,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/birdman-ou-a-inesperada-virtude-da-ignorancia",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Encenado como um longo plano contínuo, mistura humor ácido e crise existencial com direção virtuosa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max (incluído na assinatura). Cindie pelo Prime Video (canal adicional).",
+      "fonte": "https://www.justwatch.com/br/filme/birdman-ou-a-inesperada-virtude-da-ignorancia",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 91,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/birdman-ou-a-inesperada-virtude-da-ignorancia",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Aftersun",
+      "tituloIngles": "Aftersun",
+      "ano": "2022",
+      "tipo": "filme",
+      "direcao": "Charlotte Wells",
+      "nota": 7.6,
+      "notaFonte": "https://www.imdb.com/title/tt19770238/",
+      "minutos": 102,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/aftersun",
+      "idade": 14,
+      "climas": [
+        "emocionante"
+      ],
+      "motivo": "Memória de férias entre pai e filha, sutil e devastadora, para o lado do Tiago que busca profundidade emocional.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "MUBI (incluído na assinatura). Aluguel na Apple TV Store.",
+      "fonte": "https://www.justwatch.com/br/filme/aftersun",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 96,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/aftersun",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Vidas Passadas",
+      "tituloIngles": "Past Lives",
+      "ano": "2023",
+      "tipo": "filme",
+      "direcao": "Celine Song",
+      "nota": 7.8,
+      "notaFonte": "https://www.imdb.com/title/tt13238346/",
+      "minutos": 106,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/past-lives",
+      "idade": 16,
+      "climas": [
+        "emocionante"
+      ],
+      "motivo": "Drama romântico contido e maduro sobre caminhos não tomados, emocionante sem ser melodramático.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Netflix (incluído na assinatura). Telecine pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/past-lives",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Anatomia de uma Queda",
+      "tituloIngles": "Anatomy of a Fall",
+      "ano": "2023",
+      "tipo": "filme",
+      "direcao": "Justine Triet",
+      "nota": 7.6,
+      "notaFonte": "https://www.imdb.com/title/tt17009710/",
+      "minutos": 152,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/anatomie-dune-chute",
+      "idade": 14,
+      "climas": [
+        "emocionante",
+        "inventivo"
+      ],
+      "motivo": "Drama de tribunal que disseca um casamento e mantém a ambiguidade até o fim, ótimo para discutir depois.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Prime Video (incluído na assinatura). Diamond Films pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/anatomie-dune-chute",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 96,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/anatomie-dune-chute",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Zona de Interesse",
+      "tituloIngles": "The Zone of Interest",
+      "ano": "2023",
+      "tipo": "filme",
+      "direcao": "Jonathan Glazer",
+      "nota": 7.3,
+      "notaFonte": "https://www.imdb.com/title/tt7160372/",
+      "minutos": 105,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/the-zone-of-interest",
+      "idade": 14,
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Abordagem formal radical e perturbadora de um tema histórico, para o Tiago que valoriza cinema de linguagem incomum.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Prime Video (incluído na assinatura). Diamond Films pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/the-zone-of-interest",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 93,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/the-zone-of-interest",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "O Agente Secreto",
+      "tituloIngles": "The Secret Agent",
+      "ano": "2025",
+      "tipo": "filme",
+      "direcao": "Kleber Mendonça Filho",
+      "nota": 7.2,
+      "notaFonte": "https://www.imdb.com/title/tt27847051/",
+      "minutos": 161,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/o-agente-secreto",
+      "idade": 16,
+      "climas": [
+        "emocionante",
+        "inventivo"
+      ],
+      "motivo": "Thriller político brasileiro do diretor de Bacurau (que a família já viu), com atmosfera e direção muito próprias.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Netflix (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/o-agente-secreto",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 98,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/o-agente-secreto",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Bugonia",
+      "tituloIngles": "Bugonia",
+      "ano": "2025",
+      "tipo": "filme",
+      "direcao": "Yorgos Lanthimos",
+      "nota": 7.4,
+      "notaFonte": "https://www.imdb.com/title/tt12300742/",
+      "minutos": 119,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/bugonia",
+      "idade": 18,
+      "climas": [
+        "inventivo",
+        "humor absurdo"
+      ],
+      "motivo": "Lanthimos em modo conspiratório e ácido, estranho e imprevisível como o Tiago gosta; violento, não é para a Luna.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Prime Video (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/bugonia",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 87,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/bugonia",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Pecadores",
+      "tituloIngles": "Sinners",
+      "ano": "2025",
+      "tipo": "filme",
+      "direcao": "Ryan Coogler",
+      "nota": 7.5,
+      "notaFonte": "https://www.imdb.com/title/tt31193180/",
+      "minutos": 137,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/pecadores",
+      "idade": 16,
+      "climas": [
+        "ação",
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Mistura de gêneros com música, terror e ação sob direção de muita personalidade, bom para a Elisa e original o bastante para o Tiago.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Netflix e HBO Max (incluído nas respectivas assinaturas). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/pecadores",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 97,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/pecadores",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Monty Python em Busca do Cálice Sagrado",
+      "tituloIngles": "Monty Python and the Holy Grail",
+      "ano": "1975",
+      "tipo": "filme",
+      "direcao": "Terry Gilliam e Terry Jones",
+      "nota": 8.1,
+      "notaFonte": "https://www.imdb.com/title/tt0071853/",
+      "minutos": 91,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/monty-python-em-busca-do-calice-sagrado",
+      "idade": 14,
+      "climas": [
+        "humor absurdo",
+        "leve",
+        "aventura"
+      ],
+      "motivo": "A matriz do humor absurdo: se o Tiago ama Apertem os Cintos, aqui está o nonsense em estado puro.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Nenhuma oferta legal de streaming localizada no Brasil.",
+      "fonte": "https://www.justwatch.com/br/filme/monty-python-em-busca-do-calice-sagrado",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 92,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/monty-python-em-busca-do-calice-sagrado",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "A Vida de Brian",
+      "tituloIngles": "Monty Python's Life of Brian",
+      "ano": "1979",
+      "tipo": "filme",
+      "direcao": "Terry Jones",
+      "nota": 8.0,
+      "notaFonte": "https://www.imdb.com/title/tt0079470/",
+      "minutos": 94,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/a-vida-de-brian",
+      "idade": 14,
+      "climas": [
+        "humor absurdo"
+      ],
+      "motivo": "Sátira do Monty Python, afiada e absurda, para o Tiago fã de paródias.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "NetMovies (grátis com anúncios). Looke (incluído na assinatura).",
+      "fonte": "https://www.justwatch.com/br/filme/a-vida-de-brian",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 96,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/a-vida-de-brian",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Top Gang! Ases Muito Loucos",
+      "tituloIngles": "Hot Shots!",
+      "ano": "1991",
+      "tipo": "filme",
+      "direcao": "Jim Abrahams",
+      "nota": 6.7,
+      "notaFonte": "https://www.imdb.com/title/tt0102059/",
+      "minutos": 85,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/top-gang-ases-muito-loucos",
+      "idade": 12,
+      "climas": [
+        "humor absurdo",
+        "leve"
+      ],
+      "motivo": "Paródia de Top Gun de Jim Abrahams, um dos criadores de Apertem os Cintos: o mesmo humor de piada por segundo.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Disney+ (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/filme/top-gang-ases-muito-loucos",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 83,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/top-gang-ases-muito-loucos",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Isto É Spinal Tap",
+      "tituloIngles": "This Is Spinal Tap",
+      "ano": "1984",
+      "tipo": "filme",
+      "direcao": "Rob Reiner",
+      "nota": 7.9,
+      "notaFonte": "https://www.imdb.com/title/tt0088258/",
+      "minutos": 82,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/spinal-tap",
+      "idade": null,
+      "climas": [
+        "humor absurdo",
+        "leve"
+      ],
+      "motivo": "Falso documentário de rock que inventou um gênero, com humor de cara séria que conversa com o gosto por Nathan Fielder.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Sony One pelo Prime Video (canal adicional). Aluguel na Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/spinal-tap",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 98,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/spinal-tap",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "O Grande Lebowski",
+      "tituloIngles": "The Big Lebowski",
+      "ano": "1998",
+      "tipo": "filme",
+      "direcao": "Joel Coen e Ethan Coen",
+      "nota": 8.1,
+      "notaFonte": "https://www.imdb.com/title/tt0118715/",
+      "minutos": 117,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/o-grande-lebowski",
+      "idade": 14,
+      "climas": [
+        "humor absurdo",
+        "leve"
+      ],
+      "motivo": "Comédia cult dos irmãos Coen, de trama propositalmente torta e personagens inesquecíveis.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/o-grande-lebowski",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 79,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/o-grande-lebowski",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Mad Max: Estrada da Fúria",
+      "tituloIngles": "Mad Max: Fury Road",
+      "ano": "2015",
+      "tipo": "filme",
+      "direcao": "George Miller",
+      "nota": 8.1,
+      "notaFonte": "https://www.imdb.com/title/tt1392190/",
+      "minutos": 121,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/mad-max-estrada-da-furia",
+      "idade": 16,
+      "climas": [
+        "ação",
+        "inventivo"
+      ],
+      "motivo": "Perseguição quase ininterrupta com direção antológica de George Miller: ação intensa na medida para a Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Prime Video e HBO Max (incluído nas respectivas assinaturas). Universal+ pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/mad-max-estrada-da-furia",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 97,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/mad-max-estrada-da-furia",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Furiosa: Uma Saga Mad Max",
+      "tituloIngles": "Furiosa: A Mad Max Saga",
+      "ano": "2024",
+      "tipo": "filme",
+      "direcao": "George Miller",
+      "nota": 7.4,
+      "notaFonte": "https://www.imdb.com/title/tt12037194/",
+      "minutos": 149,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/furiosa",
+      "idade": 16,
+      "climas": [
+        "ação",
+        "aventura"
+      ],
+      "motivo": "Epopeia de origem no universo de Mad Max, com sequências de ação grandiosas dirigidas por George Miller.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max (incluído na assinatura). Universal+ pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/furiosa",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 90,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/furiosa",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "John Wick: De Volta ao Jogo",
+      "tituloIngles": "John Wick",
+      "ano": "2014",
+      "tipo": "filme",
+      "direcao": "Chad Stahelski",
+      "nota": 7.5,
+      "notaFonte": "https://www.imdb.com/title/tt2911666/",
+      "minutos": 101,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/john-wick",
+      "idade": 16,
+      "climas": [
+        "ação"
+      ],
+      "motivo": "Ação coreografada com precisão e estilo visual marcante, referência do gênero para a Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Netflix (incluído na assinatura). Telecine pelo Prime Video (canal adicional). Sony One pelo Prime Video (canal adicional). Universal+ pelo Prime Video (canal adicional).",
+      "fonte": "https://www.justwatch.com/br/filme/john-wick",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 87,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/john-wick",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Em Ritmo de Fuga",
+      "tituloIngles": "Baby Driver",
+      "ano": "2017",
+      "tipo": "filme",
+      "direcao": "Edgar Wright",
+      "nota": 7.5,
+      "notaFonte": "https://www.imdb.com/title/tt3890160/",
+      "minutos": 115,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/baby-driver-alta-velocidade",
+      "idade": 14,
+      "climas": [
+        "ação",
+        "inventivo"
+      ],
+      "motivo": "Perseguições montadas no ritmo da trilha sonora, do mesmo Edgar Wright de Scott Pilgrim: ação com direção autoral.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Universal+ pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/baby-driver-alta-velocidade",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 92,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/baby-driver-alta-velocidade",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Os Infiltrados",
+      "tituloIngles": "The Departed",
+      "ano": "2006",
+      "tipo": "filme",
+      "direcao": "Martin Scorsese",
+      "nota": 8.5,
+      "notaFonte": "https://www.imdb.com/title/tt0407887/",
+      "minutos": 151,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/os-infiltrados",
+      "idade": 18,
+      "climas": [
+        "ação",
+        "emocionante"
+      ],
+      "motivo": "Thriller policial tenso de Scorsese, com jogo de infiltrados e elenco afiado.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Prime Video e Netflix (incluído nas respectivas assinaturas). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/os-infiltrados",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 91,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/os-infiltrados",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Fogo contra Fogo",
+      "tituloIngles": "Heat",
+      "ano": "1995",
+      "tipo": "filme",
+      "direcao": "Michael Mann",
+      "nota": 8.3,
+      "notaFonte": "https://www.imdb.com/title/tt0113277/",
+      "minutos": 170,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/fogo-contra-fogo-1995",
+      "idade": 14,
+      "climas": [
+        "ação",
+        "emocionante"
+      ],
+      "motivo": "Duelo entre policial e assaltante com tiroteios lendários e direção rigorosa de Michael Mann.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Prime Video (incluído na assinatura). Telecine pelo Prime Video (canal adicional).",
+      "fonte": "https://www.justwatch.com/br/filme/fogo-contra-fogo-1995",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 84,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/fogo-contra-fogo-1995",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Sicario: Terra de Ninguém",
+      "tituloIngles": "Sicario",
+      "ano": "2015",
+      "tipo": "filme",
+      "direcao": "Denis Villeneuve",
+      "nota": 7.7,
+      "notaFonte": "https://www.imdb.com/title/tt3397884/",
+      "minutos": 122,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/sicario-terra-de-ninguem",
+      "idade": 16,
+      "climas": [
+        "ação",
+        "emocionante"
+      ],
+      "motivo": "Tensão sufocante na fronteira, com direção de Villeneuve e sequências de ação secas e memoráveis.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/sicario-terra-de-ninguem",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 91,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/sicario-terra-de-ninguem",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Operação Invasão",
+      "tituloIngles": "The Raid: Redemption",
+      "ano": "2011",
+      "tipo": "filme",
+      "direcao": "Gareth Evans",
+      "nota": 7.6,
+      "notaFonte": "https://www.imdb.com/title/tt1899353/",
+      "minutos": 101,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/operacao-invasao",
+      "idade": 16,
+      "climas": [
+        "ação"
+      ],
+      "motivo": "Ação de artes marciais incessante dentro de um prédio, coreografia brutal e direção enxuta para a Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/operacao-invasao",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 87,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/operacao-invasao",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "No Limite do Amanhã",
+      "tituloIngles": "Edge of Tomorrow",
+      "ano": "2014",
+      "tipo": "filme",
+      "direcao": "Doug Liman",
+      "nota": 7.9,
+      "notaFonte": "https://www.imdb.com/title/tt1631867/",
+      "minutos": 113,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/no-limite-do-amanha",
+      "idade": 14,
+      "climas": [
+        "ação",
+        "inventivo",
+        "aventura"
+      ],
+      "motivo": "Ação de ficção científica com laço temporal: intensidade para a Elisa e estrutura engenhosa para o Tiago.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Prime Video e HBO Max (incluído nas respectivas assinaturas). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/no-limite-do-amanha",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 91,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/no-limite-do-amanha",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Duna",
+      "tituloIngles": "Dune",
+      "ano": "2021",
+      "tipo": "filme",
+      "direcao": "Denis Villeneuve",
+      "nota": 8.0,
+      "notaFonte": "https://www.imdb.com/title/tt1160419/",
+      "minutos": 155,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/dune",
+      "idade": 14,
+      "climas": [
+        "aventura",
+        "ação",
+        "emocionante"
+      ],
+      "motivo": "Épico de ficção científica de Villeneuve, de escala e atmosfera raras, para o casal.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max (incluído na assinatura). Universal+ pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/dune",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Duna: Parte Dois",
+      "tituloIngles": "Dune: Part Two",
+      "ano": "2024",
+      "tipo": "filme",
+      "direcao": "Denis Villeneuve",
+      "nota": 8.4,
+      "notaFonte": "https://www.imdb.com/title/tt15239678/",
+      "minutos": 167,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/dune-part-two",
+      "idade": 14,
+      "climas": [
+        "aventura",
+        "ação",
+        "emocionante"
+      ],
+      "motivo": "Continuação ainda mais grandiosa, com batalhas e direção de impacto; ver depois de Duna.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max (incluído na assinatura). Universal+ pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/dune-part-two",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 92,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/dune-part-two",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Top Gun: Maverick",
+      "tituloIngles": "Top Gun: Maverick",
+      "ano": "2022",
+      "tipo": "filme",
+      "direcao": "Joseph Kosinski",
+      "nota": 8.2,
+      "notaFonte": "https://www.imdb.com/title/tt1745960/",
+      "minutos": 131,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/top-gun-maverick",
+      "idade": 12,
+      "climas": [
+        "ação",
+        "aventura",
+        "emocionante"
+      ],
+      "motivo": "Sequências aéreas filmadas de verdade e ritmo impecável, ação de primeira para a Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Paramount+ (incluído na assinatura). Universal+ pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/top-gun-maverick",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 96,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/top-gun-maverick",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Missão: Impossível – Efeito Fallout",
+      "tituloIngles": "Mission: Impossible – Fallout",
+      "ano": "2018",
+      "tipo": "filme",
+      "direcao": "Christopher McQuarrie",
+      "nota": 7.7,
+      "notaFonte": "https://www.imdb.com/title/tt4912910/",
+      "minutos": 147,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/missao-impossivel-fallout",
+      "idade": 14,
+      "climas": [
+        "ação",
+        "aventura"
+      ],
+      "motivo": "O auge da franquia em cenas de ação práticas e direção precisa, feito para a Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Netflix, Disney+ e Paramount+ (incluído nas respectivas assinaturas). Universal+ pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/missao-impossivel-fallout",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 98,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/missao-impossivel-fallout",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Nathan for You",
+      "tituloIngles": "Nathan for You",
+      "ano": "2013",
+      "tipo": "serie",
+      "direcao": "Nathan Fielder e Michael Koman",
+      "nota": 8.9,
+      "notaFonte": "https://www.imdb.com/title/tt2297757/",
+      "minutos": 24,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/nathan-for-you",
+      "idade": 16,
+      "climas": [
+        "humor absurdo",
+        "inventivo"
+      ],
+      "motivo": "Origem do humor constrangedor e conceitual de Nathan Fielder, feita sob medida para o gosto do Tiago.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Nenhuma oferta legal de streaming localizada no Brasil.",
+      "fonte": "https://www.justwatch.com/br/serie/nathan-for-you",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "A Maldição",
+      "tituloIngles": "The Curse",
+      "ano": "2023",
+      "tipo": "serie",
+      "direcao": "Nathan Fielder e Benny Safdie",
+      "nota": 7.1,
+      "notaFonte": "https://www.imdb.com/title/tt13623608/",
+      "minutos": 53,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/the-curse",
+      "idade": 14,
+      "climas": [
+        "inventivo",
+        "humor absurdo"
+      ],
+      "motivo": "Fielder e Benny Safdie esticam o desconforto até virar algo estranho e único, na linha que o Tiago procura.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "MUBI (incluído na assinatura). Paramount+ pelo Prime Video (canal adicional).",
+      "fonte": "https://www.justwatch.com/br/serie/the-curse",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "How To with John Wilson",
+      "tituloIngles": "How To with John Wilson",
+      "ano": "2020",
+      "tipo": "serie",
+      "direcao": "John Wilson",
+      "nota": 8.7,
+      "notaFonte": "https://www.imdb.com/title/tt10801534/",
+      "minutos": 28,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/how-to-with-john-wilson",
+      "idade": 18,
+      "climas": [
+        "inventivo",
+        "humor absurdo",
+        "leve"
+      ],
+      "motivo": "Ensaios documentais que desviam para lugares imprevisíveis, com produção de Nathan Fielder; narrativa incomum para o Tiago.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "HBO Max (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/how-to-with-john-wilson",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "I Think You Should Leave with Tim Robinson",
+      "tituloIngles": "I Think You Should Leave with Tim Robinson",
+      "ano": "2019",
+      "tipo": "serie",
+      "direcao": "Tim Robinson e Zach Kanin",
+      "nota": 8.1,
+      "notaFonte": "https://www.imdb.com/title/tt10050772/",
+      "minutos": 16,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/i-think-you-should-leave-with-tim-robinson",
+      "idade": 14,
+      "climas": [
+        "humor absurdo",
+        "leve"
+      ],
+      "motivo": "Esquetes curtos de humor absurdo levado ao limite, fáceis de encaixar em qualquer noite do Tiago.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Netflix (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/i-think-you-should-leave-with-tim-robinson",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Atlanta",
+      "tituloIngles": "Atlanta",
+      "ano": "2016",
+      "tipo": "serie",
+      "direcao": "Donald Glover",
+      "nota": 8.6,
+      "notaFonte": "https://www.imdb.com/title/tt4288182/",
+      "minutos": 29,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/atlanta",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "humor absurdo"
+      ],
+      "motivo": "Cada episódio pode mudar de gênero e de tom, com uma liberdade narrativa que combina com o Tiago.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Netflix e Disney+ (incluído nas respectivas assinaturas)",
+      "fonte": "https://www.justwatch.com/br/serie/atlanta",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Barry",
+      "tituloIngles": "Barry",
+      "ano": "2018",
+      "tipo": "serie",
+      "direcao": "Alec Berg e Bill Hader",
+      "nota": 8.3,
+      "notaFonte": "https://www.imdb.com/title/tt5348176/",
+      "minutos": 32,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/barry",
+      "idade": 16,
+      "climas": [
+        "ação",
+        "inventivo",
+        "humor absurdo"
+      ],
+      "motivo": "Humor sombrio para o Tiago e sequências de ação dirigidas com muita personalidade para a Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/barry",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Fleabag",
+      "tituloIngles": "Fleabag",
+      "ano": "2016",
+      "tipo": "serie",
+      "direcao": "Phoebe Waller-Bridge",
+      "nota": 8.7,
+      "notaFonte": "https://www.imdb.com/title/tt5687612/",
+      "minutos": 25,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/fleabag",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Comédia curta que brinca com a quebra da quarta parede e emociona, boa para Tiago e Elisa verem juntos.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Prime Video (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/fleabag",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "O Urso",
+      "tituloIngles": "The Bear",
+      "ano": "2022",
+      "tipo": "serie",
+      "direcao": "Christopher Storer",
+      "nota": 8.5,
+      "notaFonte": "https://www.imdb.com/title/tt14452776/",
+      "minutos": 35,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/the-bear",
+      "idade": 14,
+      "climas": [
+        "emocionante",
+        "inventivo"
+      ],
+      "motivo": "Ritmo de thriller dentro de uma cozinha, com direção marcante e episódios formalmente ousados para o casal.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Disney+ (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/the-bear",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Succession",
+      "tituloIngles": "Succession",
+      "ano": "2018",
+      "tipo": "serie",
+      "direcao": "Jesse Armstrong",
+      "nota": 8.8,
+      "notaFonte": "https://www.imdb.com/title/tt7660850/",
+      "minutos": 64,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/succession",
+      "idade": 16,
+      "climas": [
+        "emocionante"
+      ],
+      "motivo": "Drama familiar com diálogos afiados e humor ácido, para Tiago e Elisa acompanharem juntos.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/succession",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Better Call Saul",
+      "tituloIngles": "Better Call Saul",
+      "ano": "2015",
+      "tipo": "serie",
+      "direcao": "Vince Gilligan e Peter Gould",
+      "nota": 9,
+      "notaFonte": "https://www.imdb.com/title/tt3032476/",
+      "minutos": 50,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/better-call-saul",
+      "idade": 18,
+      "climas": [
+        "emocionante",
+        "inventivo"
+      ],
+      "motivo": "Construção paciente e visualmente precisa, com tensão crescente que agrada aos dois.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Netflix (incluído na assinatura). Compra digital na Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/serie/better-call-saul",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Breaking Bad",
+      "tituloIngles": "Breaking Bad",
+      "ano": "2008",
+      "tipo": "serie",
+      "direcao": "Vince Gilligan",
+      "nota": 9.5,
+      "notaFonte": "https://www.imdb.com/title/tt0903747/",
+      "minutos": 47,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/breaking-bad",
+      "idade": 18,
+      "climas": [
+        "ação",
+        "emocionante"
+      ],
+      "motivo": "Suspense de direção marcante para a Elisa e uma transformação de personagem que prende o Tiago.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Netflix (incluído na assinatura). Compra digital na Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/serie/breaking-bad",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Twin Peaks",
+      "tituloIngles": "Twin Peaks",
+      "ano": "1990",
+      "tipo": "serie",
+      "direcao": "David Lynch e Mark Frost",
+      "nota": 8.7,
+      "notaFonte": "https://www.imdb.com/title/tt0098936/",
+      "minutos": 50,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/twin-peaks",
+      "idade": 14,
+      "climas": [
+        "inventivo",
+        "humor absurdo"
+      ],
+      "motivo": "Mistério onírico de David Lynch, referência de narrativa incomum para o Tiago.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "MUBI (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/twin-peaks",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Dark",
+      "tituloIngles": "Dark",
+      "ano": "2017",
+      "tipo": "serie",
+      "direcao": "Baran bo Odar e Jantje Friese",
+      "nota": 8.7,
+      "notaFonte": "https://www.imdb.com/title/tt5753856/",
+      "minutos": 56,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/dark",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Quebra-cabeça de ficção científica com estrutura intrincada para o Tiago e suspense constante para a Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Netflix (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/dark",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Fargo",
+      "tituloIngles": "Fargo",
+      "ano": "2014",
+      "tipo": "serie",
+      "direcao": "Noah Hawley",
+      "nota": 8.8,
+      "notaFonte": "https://www.imdb.com/title/tt2802850/",
+      "minutos": 52,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/fargo",
+      "idade": 16,
+      "climas": [
+        "ação",
+        "inventivo",
+        "humor absurdo"
+      ],
+      "motivo": "Antologia criminal com humor estranho e direção estilizada, ponto de encontro dos gostos de Tiago e Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Prime Video e Netflix (incluído nas respectivas assinaturas)",
+      "fonte": "https://www.justwatch.com/br/serie/fargo",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "BoJack Horseman",
+      "tituloIngles": "BoJack Horseman",
+      "ano": "2014",
+      "tipo": "serie",
+      "direcao": "Raphael Bob-Waksberg",
+      "nota": 8.8,
+      "notaFonte": "https://www.imdb.com/title/tt3398228/",
+      "minutos": 26,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/bojack-horseman",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "humor absurdo",
+        "emocionante"
+      ],
+      "motivo": "Animação adulta que alterna absurdo e melancolia e arrisca episódios de formato experimental, na linha do Tiago.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "Netflix (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/bojack-horseman",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "O Estúdio",
+      "tituloIngles": "The Studio",
+      "ano": "2025",
+      "tipo": "serie",
+      "direcao": "Seth Rogen e Evan Goldberg",
+      "nota": 8,
+      "notaFonte": "https://www.imdb.com/title/tt23649128/",
+      "minutos": 30,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/the-studio",
+      "idade": 16,
+      "climas": [
+        "leve",
+        "inventivo",
+        "humor absurdo"
+      ],
+      "motivo": "Sátira de Hollywood filmada em longos planos-sequência, com humor para o Tiago e direção vistosa para a Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Apple TV (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/the-studio",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Pluribus",
+      "tituloIngles": "Pluribus",
+      "ano": "2025",
+      "tipo": "serie",
+      "direcao": "Vince Gilligan",
+      "nota": 7.9,
+      "notaFonte": "https://www.imdb.com/title/tt22202452/",
+      "minutos": 50,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/pluribus",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Ficção científica de premissa incomum do criador de Breaking Bad, para o casal descobrir sem saber nada antes.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Apple TV (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/pluribus",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Chernobyl",
+      "tituloIngles": "Chernobyl",
+      "ano": "2019",
+      "tipo": "serie",
+      "direcao": "Craig Mazin",
+      "nota": 9.3,
+      "notaFonte": "https://www.imdb.com/title/tt7366338/",
+      "minutos": 65,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/chernobyl",
+      "idade": 16,
+      "climas": [
+        "emocionante"
+      ],
+      "motivo": "Minissérie tensa e de direção rigorosa, curta o bastante para o casal ver em poucas noites.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/chernobyl",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "The Leftovers",
+      "tituloIngles": "The Leftovers",
+      "ano": "2014",
+      "tipo": "serie",
+      "direcao": "Damon Lindelof e Tom Perrotta",
+      "nota": 8.3,
+      "notaFonte": "https://www.imdb.com/title/tt2699128/",
+      "minutos": 58,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/the-leftovers",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Drama que abraça o inexplicável e arrisca episódios fora do padrão, bom para o gosto do Tiago por narrativas incomuns.",
+      "pessoas": [
+        "tiago"
+      ],
+      "streaming": "HBO Max (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/the-leftovers",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Mr. Robot",
+      "tituloIngles": "Mr. Robot",
+      "ano": "2015",
+      "tipo": "serie",
+      "direcao": "Sam Esmail",
+      "nota": 8.5,
+      "notaFonte": "https://www.imdb.com/title/tt4158110/",
+      "minutos": 49,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/mr-robot",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "ação",
+        "emocionante"
+      ],
+      "motivo": "Thriller com narrador pouco confiável e enquadramentos ousados, unindo o gosto do Tiago e o da Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Universal+ pelo Prime Video (canal adicional). Compra digital na Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/serie/mr-robot",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Arcane",
+      "tituloIngles": "Arcane",
+      "ano": "2021",
+      "tipo": "serie",
+      "direcao": "Christian Linke e Alex Yee",
+      "nota": 9,
+      "notaFonte": "https://www.imdb.com/title/tt11126994/",
+      "minutos": 41,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/arcane",
+      "idade": 14,
+      "climas": [
+        "ação",
+        "emocionante",
+        "inventivo"
+      ],
+      "motivo": "Animação de ação com visual único e cenas de luta muito bem dirigidas, especialmente para a Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Netflix (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/arcane",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Adolescência",
+      "tituloIngles": "Adolescence",
+      "ano": "2025",
+      "tipo": "serie",
+      "direcao": "Jack Thorne e Stephen Graham",
+      "nota": 8.1,
+      "notaFonte": "https://www.imdb.com/title/tt31806037/",
+      "minutos": 57,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/adolescence-2025",
+      "idade": 14,
+      "climas": [
+        "emocionante",
+        "inventivo"
+      ],
+      "motivo": "Quatro episódios filmados em plano-sequência, direção marcante a serviço de um drama intenso para o casal.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Netflix (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/adolescence-2025",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "The Last of Us",
+      "tituloIngles": "The Last of Us",
+      "ano": "2023",
+      "tipo": "serie",
+      "direcao": "Craig Mazin e Neil Druckmann",
+      "nota": 8.4,
+      "notaFonte": "https://www.imdb.com/title/tt3581920/",
+      "minutos": 57,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/the-last-of-us",
+      "idade": 16,
+      "climas": [
+        "ação",
+        "emocionante",
+        "aventura"
+      ],
+      "motivo": "Aventura pós-apocalíptica com ação tensa e muito coração, para Elisa e Tiago.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "HBO Max (incluído na assinatura). Compra digital na Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/serie/the-last-of-us",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Andor",
+      "tituloIngles": "Andor",
+      "ano": "2022",
+      "tipo": "serie",
+      "direcao": "Tony Gilroy",
+      "nota": 8.6,
+      "notaFonte": "https://www.imdb.com/title/tt9253284/",
+      "minutos": 48,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/andor",
+      "idade": 14,
+      "climas": [
+        "ação",
+        "aventura",
+        "emocionante"
+      ],
+      "motivo": "Thriller de espionagem adulto dentro de Star Wars, com ação bem construída para a Elisa e roteiro afiado para o Tiago.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Disney+ (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/andor",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Bluey",
+      "tituloIngles": "Bluey",
+      "ano": "2018",
+      "tipo": "serie",
+      "direcao": "Joe Brumm",
+      "nota": 9.2,
+      "notaFonte": "https://www.imdb.com/title/tt7678620/",
+      "minutos": 7,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/bluey",
+      "idade": 0,
+      "climas": [
+        "leve"
+      ],
+      "motivo": "Episódios de poucos minutos, engraçados e ternos, que a Luna aproveita e os adultos também curtem.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Disney+ (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/bluey",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Avatar: A Lenda de Aang",
+      "tituloIngles": "Avatar: The Last Airbender",
+      "ano": "2005",
+      "tipo": "serie",
+      "direcao": "Michael Dante DiMartino e Bryan Konietzko",
+      "nota": 9.3,
+      "notaFonte": "https://www.imdb.com/title/tt0417299/",
+      "minutos": 24,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/avatar-a-lenda-de-aang",
+      "idade": 10,
+      "climas": [
+        "aventura",
+        "ação",
+        "emocionante"
+      ],
+      "motivo": "Grande aventura para a Luna, com lutas bem coreografadas para a Elisa e uma história que cresce a cada temporada.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Pluto TV (grátis com anúncios). Netflix e Paramount+ (incluído nas respectivas assinaturas).",
+      "fonte": "https://www.justwatch.com/br/serie/avatar-a-lenda-de-aang",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Hora de Aventura",
+      "tituloIngles": "Adventure Time",
+      "ano": "2010",
+      "tipo": "serie",
+      "direcao": "Pendleton Ward",
+      "nota": 8.7,
+      "notaFonte": "https://www.imdb.com/title/tt1305826/",
+      "minutos": 12,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/hora-de-aventura",
+      "idade": 12,
+      "climas": [
+        "aventura",
+        "humor absurdo",
+        "inventivo"
+      ],
+      "motivo": "Aventura leve para a Luna com o humor absurdo de que o Tiago gosta, em episódios curtos.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "HBO Max (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/hora-de-aventura",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Gravity Falls",
+      "tituloIngles": "Gravity Falls",
+      "ano": "2012",
+      "tipo": "serie",
+      "direcao": "Alex Hirsch",
+      "nota": 8.9,
+      "notaFonte": "https://www.imdb.com/title/tt1865718/",
+      "minutos": 23,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/gravity-falls",
+      "idade": 0,
+      "climas": [
+        "aventura",
+        "leve",
+        "inventivo"
+      ],
+      "motivo": "Mistérios de verão com humor esperto e enigmas escondidos, aventura na medida para a Luna e divertida para os pais.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Disney+ (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/gravity-falls",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Hilda",
+      "tituloIngles": "Hilda",
+      "ano": "2018",
+      "tipo": "serie",
+      "direcao": "Luke Pearson",
+      "nota": 8.6,
+      "notaFonte": "https://www.imdb.com/title/tt6385540/",
+      "minutos": 26,
+      "duracaoEscopo": "ep.",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/hilda",
+      "idade": 0,
+      "climas": [
+        "aventura",
+        "leve"
+      ],
+      "motivo": "Aventura tranquila com criaturas fantásticas e uma protagonista curiosa, perfeita para a Luna.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Netflix (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/serie/hilda",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "A Viagem de Chihiro",
+      "tituloIngles": "Spirited Away",
+      "ano": "2001",
+      "tipo": "filme",
+      "direcao": "Hayao Miyazaki",
+      "nota": 8.6,
+      "notaFonte": "https://www.imdb.com/title/tt0245429/",
+      "minutos": 125,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/a-viagem-de-chihiro",
+      "idade": 0,
+      "climas": [
+        "aventura",
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Aventura fantástica com uma menina de idade próxima à da Luna e uma imaginação visual que encanta os adultos.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Netflix (incluído na assinatura). Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/a-viagem-de-chihiro",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Meu Amigo Totoro",
+      "tituloIngles": "My Neighbor Totoro",
+      "ano": "1988",
+      "tipo": "filme",
+      "direcao": "Hayao Miyazaki",
+      "nota": 8.1,
+      "notaFonte": "https://www.imdb.com/title/tt0096283/",
+      "minutos": 86,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/o-meu-vizinho-totoro",
+      "idade": 0,
+      "climas": [
+        "leve",
+        "aventura"
+      ],
+      "motivo": "Filme curto, gentil e sem vilões, ideal para uma sessão leve com a Luna.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Netflix (incluído na assinatura). Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/o-meu-vizinho-totoro",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "O Serviço de Entregas da Kiki",
+      "tituloIngles": "Kiki's Delivery Service",
+      "ano": "1989",
+      "tipo": "filme",
+      "direcao": "Hayao Miyazaki",
+      "nota": 7.8,
+      "notaFonte": "https://www.imdb.com/title/tt0097814/",
+      "minutos": 103,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/o-servico-de-entregas-da-kiki",
+      "idade": 0,
+      "climas": [
+        "leve",
+        "aventura"
+      ],
+      "motivo": "Uma jovem bruxa aprendendo a se virar sozinha, aventura leve e acolhedora para a Luna.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Netflix (incluído na assinatura). Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/o-servico-de-entregas-da-kiki",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "O Fantástico Sr. Raposo",
+      "tituloIngles": "Fantastic Mr. Fox",
+      "ano": "2009",
+      "tipo": "filme",
+      "direcao": "Wes Anderson",
+      "nota": 7.9,
+      "notaFonte": "https://www.imdb.com/title/tt0432283/",
+      "minutos": 87,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/o-fantastico-sr-raposo",
+      "idade": 10,
+      "climas": [
+        "aventura",
+        "inventivo",
+        "leve"
+      ],
+      "motivo": "Stop-motion de Wes Anderson com humor seco para os adultos e uma aventura de assalto divertida para a Luna.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Disponibilidade no Brasil a conferir.",
+      "fonte": "https://www.justwatch.com/br/busca?q=O%20Fant%C3%A1stico%20Sr.%20Raposo",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Divertida Mente",
+      "tituloIngles": "Inside Out",
+      "ano": "2015",
+      "tipo": "filme",
+      "direcao": "Pete Docter",
+      "nota": 8.1,
+      "notaFonte": "https://www.imdb.com/title/tt2096673/",
+      "minutos": 95,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/divertida-mente",
+      "idade": 0,
+      "climas": [
+        "inventivo",
+        "emocionante",
+        "aventura"
+      ],
+      "motivo": "Ideia inventiva sobre as emoções de uma menina, que rende conversa boa com a Luna depois da sessão.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Disney+ (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/filme/divertida-mente",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Divertida Mente 2",
+      "tituloIngles": "Inside Out 2",
+      "ano": "2024",
+      "tipo": "filme",
+      "direcao": "Kelsey Mann",
+      "nota": 7.5,
+      "notaFonte": "https://www.imdb.com/title/tt22022452/",
+      "minutos": 97,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/divertida-mente-2",
+      "idade": 0,
+      "climas": [
+        "leve",
+        "emocionante",
+        "aventura"
+      ],
+      "motivo": "Continuação sobre crescer e lidar com novas emoções, bem no momento da Luna.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Disney+ (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/filme/divertida-mente-2",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "WALL·E",
+      "tituloIngles": "WALL·E",
+      "ano": "2008",
+      "tipo": "filme",
+      "direcao": "Andrew Stanton",
+      "nota": 8.4,
+      "notaFonte": "https://www.imdb.com/title/tt0910970/",
+      "minutos": 98,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/wall-e",
+      "idade": 0,
+      "climas": [
+        "aventura",
+        "inventivo",
+        "emocionante"
+      ],
+      "motivo": "Começo quase sem diálogos e muito inventivo para o Tiago, com uma aventura espacial terna para a Luna.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Disney+ (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/filme/wall-e",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Paddington 2",
+      "tituloIngles": "Paddington 2",
+      "ano": "2017",
+      "tipo": "filme",
+      "direcao": "Paul King",
+      "nota": 7.8,
+      "notaFonte": "https://www.imdb.com/title/tt4468740/",
+      "minutos": 104,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/paddington-2",
+      "idade": 0,
+      "climas": [
+        "leve",
+        "aventura"
+      ],
+      "motivo": "Comédia de aventura gentil e visualmente caprichada, que diverte a Luna e os adultos na mesma medida.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "MGM+ pelo Prime Video (canal adicional) ou Universal+ pelo Prime Video (canal adicional). Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/paddington-2",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Robô Selvagem",
+      "tituloIngles": "The Wild Robot",
+      "ano": "2024",
+      "tipo": "filme",
+      "direcao": "Chris Sanders",
+      "nota": 8.1,
+      "notaFonte": "https://www.imdb.com/title/tt29623480/",
+      "minutos": 102,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/the-wild-robot",
+      "idade": 0,
+      "climas": [
+        "aventura",
+        "emocionante"
+      ],
+      "motivo": "Aventura na natureza com visual de pintura e emoção para a família toda.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Netflix (incluído na assinatura). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/the-wild-robot",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Flow",
+      "tituloIngles": "Flow",
+      "ano": "2024",
+      "tipo": "filme",
+      "direcao": "Gints Zilbalodis",
+      "nota": 7.8,
+      "notaFonte": "https://www.imdb.com/title/tt4772188/",
+      "minutos": 85,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/flow-2024",
+      "idade": 0,
+      "climas": [
+        "aventura",
+        "inventivo"
+      ],
+      "motivo": "Aventura sem nenhuma fala, guiada só por imagem e som; narrativa incomum para o Tiago e bichos cativantes para a Luna.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Filmelier+ pelo Prime Video (canal adicional). Compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/flow-2024",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Homem-Aranha: Através do Aranhaverso",
+      "tituloIngles": "Spider-Man: Across the Spider-Verse",
+      "ano": "2023",
+      "tipo": "filme",
+      "direcao": "Joaquim Dos Santos, Kemp Powers e Justin K. Thompson",
+      "nota": 8.5,
+      "notaFonte": "https://www.imdb.com/title/tt9362722/",
+      "minutos": 140,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/spider-man-into-the-spider-verse-2",
+      "idade": 10,
+      "climas": [
+        "ação",
+        "aventura",
+        "inventivo"
+      ],
+      "motivo": "Ação de direção marcante para a Elisa, visual inventivo para o Tiago e aventura para a Luna; continua o filme que a família já tem na lista.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Netflix (incluído na assinatura). Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/spider-man-into-the-spider-verse-2",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Guerreiras do K-Pop",
+      "tituloIngles": "KPop Demon Hunters",
+      "ano": "2025",
+      "tipo": "filme",
+      "direcao": "Maggie Kang e Chris Appelhans",
+      "nota": 7.4,
+      "notaFonte": "https://www.imdb.com/title/tt14205554/",
+      "minutos": 95,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/k-pop-demon-hunters",
+      "idade": 10,
+      "climas": [
+        "ação",
+        "aventura",
+        "leve"
+      ],
+      "motivo": "Músicas grudentas e ação colorida, sessão animada para a Luna com cenas de luta que agradam a Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Netflix (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/filme/k-pop-demon-hunters",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Como Treinar o seu Dragão",
+      "tituloIngles": "How to Train Your Dragon",
+      "ano": "2010",
+      "tipo": "filme",
+      "direcao": "Dean DeBlois e Chris Sanders",
+      "nota": 8.1,
+      "notaFonte": "https://www.imdb.com/title/tt0892769/",
+      "minutos": 98,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/como-treinar-o-seu-dragao",
+      "idade": 0,
+      "climas": [
+        "aventura",
+        "ação",
+        "emocionante"
+      ],
+      "motivo": "Aventura com voos empolgantes e uma amizade cativante, na medida para a Luna e com ação para a Elisa.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Prime Video e Netflix (incluído nas respectivas assinaturas). Telecine pelo Prime Video (canal adicional). Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/como-treinar-o-seu-dragao",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Os Incríveis",
+      "tituloIngles": "The Incredibles",
+      "ano": "2004",
+      "tipo": "filme",
+      "direcao": "Brad Bird",
+      "nota": 8,
+      "notaFonte": "https://www.imdb.com/title/tt0317705/",
+      "minutos": 115,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/os-incriveis",
+      "idade": 0,
+      "climas": [
+        "ação",
+        "aventura",
+        "leve"
+      ],
+      "motivo": "Família de super-heróis com ação muito bem dirigida, que agrada a Elisa e a Luna ao mesmo tempo.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Disney+ (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/filme/os-incriveis",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Viva: A Vida é uma Festa",
+      "tituloIngles": "Coco",
+      "ano": "2017",
+      "tipo": "filme",
+      "direcao": "Lee Unkrich",
+      "nota": 8.4,
+      "notaFonte": "https://www.imdb.com/title/tt2380307/",
+      "minutos": 105,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/coco-2017",
+      "idade": 0,
+      "climas": [
+        "aventura",
+        "emocionante"
+      ],
+      "motivo": "Aventura musical colorida sobre família e memória, emocionante para todos.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Disney+ (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/filme/coco-2017",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Wallace & Gromit: Avengança",
+      "tituloIngles": "Wallace & Gromit: Vengeance Most Fowl",
+      "ano": "2024",
+      "tipo": "filme",
+      "direcao": "Nick Park e Merlin Crossingham",
+      "nota": 7.5,
+      "notaFonte": "https://www.imdb.com/title/tt17163970/",
+      "minutos": 79,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/wallace-and-gromit-vinganca-das-aves",
+      "idade": 10,
+      "climas": [
+        "leve",
+        "aventura",
+        "humor absurdo"
+      ],
+      "motivo": "Stop-motion curto, cheio de piadas visuais e de um humor britânico absurdo que diverte a Luna e o Tiago.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Netflix (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/filme/wallace-and-gromit-vinganca-das-aves",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "A Fuga das Galinhas",
+      "tituloIngles": "Chicken Run",
+      "ano": "2000",
+      "tipo": "filme",
+      "direcao": "Peter Lord e Nick Park",
+      "nota": 7.1,
+      "notaFonte": "https://www.imdb.com/title/tt0120630/",
+      "minutos": 84,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/a-fuga-das-galinhas",
+      "idade": 0,
+      "climas": [
+        "leve",
+        "aventura"
+      ],
+      "motivo": "Filme de fuga em stop-motion, leve e engraçado para a Luna, com referências que os adultos reconhecem.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Telecine pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/a-fuga-das-galinhas",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "O Menino e o Mundo",
+      "tituloIngles": "Boy and the World",
+      "ano": "2013",
+      "tipo": "filme",
+      "direcao": "Alê Abreu",
+      "nota": 7.5,
+      "notaFonte": "https://www.imdb.com/title/tt3183630/",
+      "minutos": 80,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/o-menino-e-o-mundo",
+      "idade": 0,
+      "climas": [
+        "inventivo",
+        "aventura",
+        "emocionante"
+      ],
+      "motivo": "Animação brasileira quase sem falas e visualmente livre, experiência diferente para ver com a Luna.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Prime Video (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/filme/o-menino-e-o-mundo",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Elio",
+      "tituloIngles": "Elio",
+      "ano": "2025",
+      "tipo": "filme",
+      "direcao": "Madeline Sharafian, Domee Shi e Adrian Molina",
+      "nota": 6.6,
+      "notaFonte": "https://www.imdb.com/title/tt4900148/",
+      "minutos": 98,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/elio",
+      "idade": 0,
+      "climas": [
+        "aventura",
+        "leve"
+      ],
+      "motivo": "Aventura espacial leve sobre um menino que quer encontrar seu lugar, para uma sessão tranquila com a Luna.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Disney+ (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/filme/elio",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Zootopia 2",
+      "tituloIngles": "Zootopia 2",
+      "ano": "2025",
+      "tipo": "filme",
+      "direcao": "Jared Bush e Byron Howard",
+      "nota": 7.3,
+      "notaFonte": "https://www.imdb.com/title/tt26443597/",
+      "minutos": 108,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/zootopia-2",
+      "idade": 6,
+      "climas": [
+        "aventura",
+        "leve",
+        "ação"
+      ],
+      "motivo": "Dupla de detetives em uma aventura policial cheia de piadas, diversão garantida para a Luna.",
+      "pessoas": [
+        "tiago",
+        "elisa",
+        "luna"
+      ],
+      "streaming": "Disney+ (incluído na assinatura)",
+      "fonte": "https://www.justwatch.com/br/filme/zootopia-2",
+      "data": "2026-12-02"
+    },
+    {
+      "titulo": "Interestelar",
+      "tituloIngles": "Interstellar",
+      "ano": "2014",
+      "tipo": "filme",
+      "direcao": "Christopher Nolan",
+      "nota": 8.7,
+      "notaFonte": "https://www.imdb.com/title/tt0816692/",
+      "minutos": 169,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/interestelar",
+      "idade": 10,
+      "climas": [
+        "inventivo",
+        "emocionante",
+        "aventura"
+      ],
+      "favorito": true,
+      "motivo": "Favorito da família, guardado aqui para rever e para conferir onde está passando.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Prime Video e HBO Max (incluído nas respectivas assinaturas). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/interestelar",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 73,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/interestelar",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Clube da Luta",
+      "tituloIngles": "Fight Club",
+      "ano": "1999",
+      "tipo": "filme",
+      "direcao": "David Fincher",
+      "nota": 8.8,
+      "notaFonte": "https://www.imdb.com/title/tt0137523/",
+      "minutos": 139,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/clube-da-luta",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "ação"
+      ],
+      "favorito": true,
+      "motivo": "Favorito da família, guardado aqui para rever e para conferir onde está passando.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Prime Video, Netflix e Paramount+ (incluído nas respectivas assinaturas). Telecine pelo Prime Video (canal adicional).",
+      "fonte": "https://www.justwatch.com/br/filme/clube-da-luta",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 81,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/clube-da-luta",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Brilho Eterno de uma Mente sem Lembranças",
+      "tituloIngles": "Eternal Sunshine of the Spotless Mind",
+      "ano": "2004",
+      "tipo": "filme",
+      "direcao": "Michel Gondry",
+      "nota": 8.3,
+      "notaFonte": "https://www.imdb.com/title/tt0338013/",
+      "minutos": 108,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/brilho-eterno-de-uma-mente-sem-lembrancas",
+      "idade": 14,
+      "climas": [
+        "inventivo",
+        "emocionante"
+      ],
+      "favorito": true,
+      "motivo": "Favorito da família, guardado aqui para rever e para conferir onde está passando.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Telecine pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/brilho-eterno-de-uma-mente-sem-lembrancas",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 93,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/brilho-eterno-de-uma-mente-sem-lembrancas",
+        "data": "2026-12-02"
+      }
+    },
+    {
+      "titulo": "Quero Ser John Malkovich",
+      "tituloIngles": "Being John Malkovich",
+      "ano": "1999",
+      "tipo": "filme",
+      "direcao": "Spike Jonze",
+      "nota": 7.7,
+      "notaFonte": "https://www.imdb.com/title/tt0120601/",
+      "minutos": 113,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/quero-ser-john-malkovich",
+      "idade": 16,
+      "climas": [
+        "inventivo",
+        "humor absurdo"
+      ],
+      "favorito": true,
+      "motivo": "Favorito da família, guardado aqui para rever e para conferir onde está passando.",
+      "pessoas": [
+        "tiago",
+        "elisa"
+      ],
+      "streaming": "Aluguel ou compra digital na Apple TV Store e Amazon Video.",
+      "fonte": "https://www.justwatch.com/br/filme/quero-ser-john-malkovich",
+      "data": "2026-12-02",
+      "critica": {
+        "valor": 94,
+        "nome": "Rotten Tomatoes",
+        "fonte": "https://www.justwatch.com/br/filme/quero-ser-john-malkovich",
+        "data": "2026-12-02"
+      }
+    }
   ],
   "titulosInglesConcluidos": {
     "Sonic 3": "Sonic the Hedgehog 3",
@@ -85,12 +4841,51 @@
     "Auto da Compadecida 2": "A Dog’s Will 2"
   },
   "ordem": {
-    "tiago": ["Adaptação","O Ensaio","Estou Pensando em Acabar com Tudo","Beastie Boys Story","Os Caça-Fantasmas","Playtime: Tempo de Diversão","Amnésia","Trama Fantasma","Sr. Ninguém","Vício Inerente"],
-    "elisa": ["Uma Batalha Após a Outra","Dunkirk","Os Bons Companheiros","Tenet","À Prova de Morte"],
-    "tiago-elisa": ["Devoradores de Estrelas","Dunkirk","Relatos Selvagens","O Segredo de Widow’s Bay","Tenet"],
-    "luna": ["Robin Robin","O Meu Pai é um Caçador de Recompensas!","A Família Mitchell e a Revolta das Máquinas"],
-    "tiago-luna": ["O Meu Pai é um Caçador de Recompensas!","Robin Robin","A Família Mitchell e a Revolta das Máquinas"],
-    "elisa-luna": ["A Família Mitchell e a Revolta das Máquinas","O Meu Pai é um Caçador de Recompensas!","Robin Robin"],
-    "tiago-elisa-luna": ["A Família Mitchell e a Revolta das Máquinas","Robin Robin","O Meu Pai é um Caçador de Recompensas!"]
+    "tiago": [
+      "Adaptação",
+      "O Ensaio",
+      "Estou Pensando em Acabar com Tudo",
+      "Beastie Boys Story",
+      "Os Caça-Fantasmas",
+      "Playtime: Tempo de Diversão",
+      "Amnésia",
+      "Trama Fantasma",
+      "Sr. Ninguém",
+      "Vício Inerente"
+    ],
+    "elisa": [
+      "Uma Batalha Após a Outra",
+      "Dunkirk",
+      "Os Bons Companheiros",
+      "Tenet",
+      "À Prova de Morte"
+    ],
+    "tiago-elisa": [
+      "Devoradores de Estrelas",
+      "Dunkirk",
+      "Relatos Selvagens",
+      "O Segredo de Widow’s Bay",
+      "Tenet"
+    ],
+    "luna": [
+      "Robin Robin",
+      "O Meu Pai é um Caçador de Recompensas!",
+      "A Família Mitchell e a Revolta das Máquinas"
+    ],
+    "tiago-luna": [
+      "O Meu Pai é um Caçador de Recompensas!",
+      "Robin Robin",
+      "A Família Mitchell e a Revolta das Máquinas"
+    ],
+    "elisa-luna": [
+      "A Família Mitchell e a Revolta das Máquinas",
+      "O Meu Pai é um Caçador de Recompensas!",
+      "Robin Robin"
+    ],
+    "tiago-elisa-luna": [
+      "A Família Mitchell e a Revolta das Máquinas",
+      "Robin Robin",
+      "O Meu Pai é um Caçador de Recompensas!"
+    ]
   }
 }

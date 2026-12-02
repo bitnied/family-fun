@@ -35,7 +35,13 @@
         "fonte": "https://www.amazon.com.br/dp/B0C4Z5X686",
         "data": "2026-11-27"
       }
-    ]
+    ],
+    "leitores": {
+      "valor": 4.26,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/87262",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "o-alienista",
@@ -69,7 +75,13 @@
         "data": "2026-11-27"
       }
     ],
-    "historico": "Lido em 2025, conforme o projeto Livros."
+    "historico": "Lido em 2025, conforme o projeto Livros.",
+    "leitores": {
+      "valor": 4.1,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/11376916-o-alienista",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "ideias-de-canario",
@@ -94,7 +106,13 @@
         "narracao": "Tiago Torres",
         "evidencia": "https://www.audible.com.br/author/Machado-de-Assis/B005EGGGVW"
       }
-    ]
+    ],
+    "leitores": {
+      "valor": 4.13,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/17234744-a-canary-s-ideas",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "a-metamorfose",
@@ -127,7 +145,13 @@
         "fonte": "https://www.amazon.com.br/dp/B09TCZCCTZ",
         "data": "2026-11-27"
       }
-    ]
+    ],
+    "leitores": {
+      "valor": 3.91,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/485894.The_Metamorphosis",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "o-irmao-alemao",
@@ -153,7 +177,13 @@
         "fonte": "https://www.amazon.com.br/dp/B00P6SC4QE",
         "data": "2026-11-27"
       }
-    ]
+    ],
+    "leitores": {
+      "valor": 3.72,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/23499274-o-irm-o-alem-o",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "cidade-muralhas-incertas",
@@ -179,7 +209,13 @@
         "fonte": "https://www.amazon.com.br/dp/B0GX2ZTCCH",
         "data": "2026-11-27"
       }
-    ]
+    ],
+    "leitores": {
+      "valor": 3.73,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/205358060-the-city-and-its-uncertain-walls",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "o-pequeno-principe",
@@ -213,7 +249,13 @@
         "fonte": "https://www.amazon.com.br/dp/B0DMFQBTD7",
         "data": "2026-11-27"
       }
-    ]
+    ],
+    "leitores": {
+      "valor": 4.34,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/157993.The_Little_Prince",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "a-fe-e-o-fuzil",
@@ -238,7 +280,13 @@
         "narracao": "Bruno Paes Manso",
         "evidencia": "https://www.audible.com.br/charts/best/pol%C3%ADtica-e-ci%C3%AAncias-sociais-audiolivros/41939382011"
       }
-    ]
+    ],
+    "leitores": {
+      "valor": 4.11,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/195465275-a-f-o-fuzil",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "confidencial",
@@ -263,7 +311,13 @@
         "narracao": "Natalia Viana",
         "evidencia": "https://www.audible.com.br/charts/best?durationLevel=threeToSixHour&exclusivity=audibleOriginal"
       }
-    ]
+    ],
+    "leitores": {
+      "valor": 4.0,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/author/show/7021255.Natalia_Viana",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "a-vegetariana",
@@ -293,7 +347,13 @@
         "narracao": "Maria Manoella e Diego Machado",
         "evidencia": "https://www.audible.com.br/author/Jae-Hyung-Woo/B0GZYXNZZL"
       }
-    ]
+    ],
+    "leitores": {
+      "valor": 3.65,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/25489025-the-vegetarian",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "o-magico-de-oz-conto",
@@ -325,17 +385,39 @@
     "id": "lista-a-historia-sem-fim",
     "titulo": "A história sem fim",
     "autor": "Michael Ende",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "The Neverending Story.",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0FJGB53W7",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 848,
+        "narracao": "Lucas Antenor"
+      }
+    ],
+    "leitores": {
+      "valor": 4.18,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/70946.The_Neverending_Story",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-a-linguagem-da-girafa",
     "titulo": "A linguagem da girafa",
     "autor": "Jean Morrison",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
@@ -345,432 +427,2801 @@
     "id": "lista-a-mao-esquerda-da-escuridao",
     "titulo": "A mão esquerda da escuridão",
     "autor": "Ursula K. Le Guin",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0DKF5P6M3",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 626,
+        "narracao": "Geraldo Côrtes"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B015EEALZU",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.09,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/18423.The_Left_Hand_of_Darkness",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-a-vida-e-as-opinioes-do-cavalheiro-tristram-shandy",
     "titulo": "A vida e as opiniões do cavalheiro Tristram Shandy",
     "autor": "Laurence Sterne",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Referência para Machado de Assis em Memórias póstumas de Brás Cubas.",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro em inglês",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0BQZQZTY2",
+        "data": "2026-12-02",
+        "idioma": "Inglês",
+        "minutos": 1318,
+        "narracao": "John Keating"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0B15KRTPX",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 3.72,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/30356792-tristram-shandy",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-brasil-no-espelho-um-guia-para-entender-o-brasil-e-os-brasileiros",
     "titulo": "Brasil no espelho: um guia para entender o Brasil e os brasileiros",
     "autor": "Felipe Nunes",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de Luigi.",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0FYRJBL7Z",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 3.99,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/243418620-brasil-no-espelho",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-capitaes-da-areia",
     "titulo": "Capitães da Areia",
     "autor": "Jorge Amado",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CK37Q7LT",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 506,
+        "narracao": "Daniel Farias"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B009WWDJXC",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.4,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/author/list/52683.Jorge_Amado",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-como-a-mente-funciona",
     "titulo": "Como a mente funciona",
     "autor": "Steven Pinker",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B07FB2FVF1",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 3.99,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/835623.How_the_Mind_Works",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-conflito-de-visoes",
     "titulo": "Conflito de visões",
     "autor": "Thomas Sowell",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em inglês",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B06XBV7WHL",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.31,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/1714472",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-contato",
     "titulo": "Contato",
     "autor": "Carl Sagan",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B09SQBK6SY",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.15,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/61666.Contact",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-cry-like-a-man",
     "titulo": "Cry Like a Man",
     "autor": "Jason Wilson",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Referência ao autor como sensei.",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro em inglês",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0C3K56ZG3",
+        "data": "2026-12-02",
+        "idioma": "Inglês",
+        "minutos": 332,
+        "narracao": "Damany Jackson"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em inglês",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B07G1YJ7DZ",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.16,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/41110784-cry-like-a-man",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-devoradores-de-estrelas",
     "titulo": "Devoradores de estrelas",
     "autor": "Andy Weir",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Project Hail Mary.",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CJX427D7",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 1046,
+        "narracao": "Rafael Maia"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B094RCZF5V",
+        "data": "2026-12-02"
+      }
+    ],
+    "critica": {
+      "categoria": "positive",
+      "fonte": "https://bookmarks.reviews/reviews/project-hail-mary/",
+      "contexto": "Recepção do original em inglês (Project Hail Mary), agregada pelo Book Marks."
+    },
+    "leitores": {
+      "valor": 4.51,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/54493401.Project_Hail_Mary",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-duna",
     "titulo": "Duna",
     "autor": "Frank Herbert",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0FK5S3X9Z",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 1622,
+        "narracao": "Regis Salvarani e Yael Pecarovich"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B015EE5JX4",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.29,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/author/list/58.Frank_Herbert",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-educar-na-curiosidade",
     "titulo": "Educar na curiosidade",
     "autor": "Catherine L’Ecuyer",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de Leo.",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B08FMRXSHQ",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.05,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/17789015-educar-en-el-asombro",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-fausto",
     "titulo": "Fausto",
     "autor": "Johann Wolfgang von Goethe",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Grátis com assinatura Kindle+ (Kindle Unlimited) ou compra na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0BVCX31T9",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 3.89,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/406373.Faust",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-hamlet",
     "titulo": "Hamlet",
     "autor": "William Shakespeare",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro (versão resumida)",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CLYM6KVH",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 275,
+        "narracao": "Paulo Carvalho"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0FC84XMWD",
+        "data": "2026-12-02"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Grátis com assinatura Kindle+ (Kindle Unlimited) ou compra na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00A3D1LL6",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.03,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/1420.Hamlet",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-how-to-take-smart-notes",
     "titulo": "How to Take Smart Notes",
     "autor": "Sönke Ahrens",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de Leo.",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro em inglês",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0DXRD63PL",
+        "data": "2026-12-02",
+        "idioma": "Inglês",
+        "minutos": 374,
+        "narracao": "Nigel Fyfe"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em inglês",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B09V5M8FR5",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.06,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/34507927-how-to-take-smart-notes",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-mar-morto",
     "titulo": "Mar morto",
     "autor": "Jorge Amado",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Sugestão para começar pelo autor.",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0GR6W7C8G",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 527,
+        "narracao": "Daniel Farias"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B009WW7FOQ",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.13,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/1397673.Mar_Morto",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-nas-montanhas-da-loucura",
     "titulo": "Nas montanhas da loucura",
     "autor": "H. P. Lovecraft",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Grátis com assinatura Kindle+ (Kindle Unlimited) ou compra na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0DTQ4TQN4",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 3.77,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/32767.At_the_Mountains_of_Madness",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-o-cheiro-do-ralo",
     "titulo": "O cheiro do ralo",
     "autor": "Lourenço Mutarelli",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CJWVXY9J",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 248,
+        "narracao": "Lourenço Mutarelli"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B083G6VYBZ",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.22,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/author/list/1188772.Louren_o_Mutarelli",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-o-deus-das-pequenas-coisas",
     "titulo": "O deus das pequenas coisas",
     "autor": "Arundhati Roy",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0H6GRFJP2",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 3.96,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/9777.The_God_of_Small_Things",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-o-estrangeiro",
     "titulo": "O estrangeiro",
     "autor": "Albert Camus",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B07STT6349",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.03,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/author/list/957894.Albert_Camus",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-o-jogo-das-contas-de-vidro",
     "titulo": "O jogo das contas de vidro",
     "autor": "Hermann Hesse",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "The Glass Bead Game. Sociedade futura que combina arte e ciência.",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B08BW359MT",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.11,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/16634.The_Glass_Bead_Game",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-o-perfume-historia-de-um-assassino",
     "titulo": "O perfume: história de um assassino",
     "autor": "Patrick Süskind",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Grátis com assinatura Kindle+ (Kindle Unlimited) ou compra na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0B64HJLTB",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.04,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/343.Perfume",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-perdido-em-marte",
     "titulo": "Perdido em Marte",
     "autor": "Andy Weir",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro em inglês",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0BNLH22PT",
+        "data": "2026-12-02",
+        "idioma": "Inglês",
+        "minutos": 659,
+        "narracao": "Wil Wheaton"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em inglês",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00EMXBDMA",
+        "data": "2026-12-02"
+      }
+    ],
+    "critica": {
+      "categoria": "rave",
+      "fonte": "https://bookmarks.reviews/reviews/the-martian/",
+      "contexto": "Recepção do original em inglês (The Martian), agregada pelo Book Marks."
+    },
+    "leitores": {
+      "valor": 4.42,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/18007564.The_Martian",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-peter-pan",
     "titulo": "Peter Pan",
     "autor": "J. M. Barrie",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Edição a confirmar.",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro (adaptação de Ivana Arruda Leite)",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0BZ38J8YX",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 65,
+        "narracao": "Sandra Silvério"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00HSNYXAU",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.03,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/author/list/5255014.J_M_Barrie",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-primavera-num-espelho-partido",
     "titulo": "Primavera num espelho partido",
     "autor": "Mario Benedetti",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00A3D16HK",
+        "data": "2026-12-02"
+      }
+    ],
+    "critica": {
+      "categoria": "positive",
+      "fonte": "https://bookmarks.reviews/reviews/springtime-in-a-broken-mirror/",
+      "contexto": "Recepção da tradução em inglês (Springtime in a Broken Mirror), agregada pelo Book Marks."
+    },
+    "leitores": {
+      "valor": 4.1,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/67196.Primavera_con_una_esquina_rota",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-ser-livre-com-sartre",
     "titulo": "Ser livre com Sartre",
     "autor": "Frédéric Allouche",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Já iniciado.",
     "estadoLeitura": "Em leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Grátis com assinatura Kindle+ (Kindle Unlimited) ou compra na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B07ZZH1747",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.0,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/48890672-ser-livre-com-sartre",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-sobre-os-ossos-dos-mortos",
     "titulo": "Sobre os ossos dos mortos",
     "autor": "Olga Tokarczuk",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B07YYGZ62M",
+        "data": "2026-12-02"
+      }
+    ],
+    "critica": {
+      "categoria": "rave",
+      "fonte": "https://bookmarks.reviews/reviews/drive-your-plow-over-the-bones-of-the-dead/",
+      "contexto": "Recepção da tradução em inglês de Antonia Lloyd-Jones, agregada pelo Book Marks."
+    },
+    "leitores": {
+      "valor": 3.92,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/42983724-drive-your-plow-over-the-bones-of-the-dead",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-suzane-assassina-e-manipuladora",
     "titulo": "Suzane: assassina e manipuladora",
     "autor": "Ullisses Campbell",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0D98NSFL3",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 3.93,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/216600764-suzane---assassina-e-manipuladora",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-talk-like-ted",
     "titulo": "Talk Like TED",
     "autor": "Carmine Gallo",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de Livia, Topper Press.",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CC8L17SB",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 547,
+        "narracao": "Diego Muras"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0GX31YGXD",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 3.88,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/17910144-talk-like-ted",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-the-disaster-artist-my-life-inside-the-room-the-greatest-bad-movie-ever-made",
     "titulo": "The Disaster Artist: My Life Inside The Room, the Greatest Bad Movie Ever Made",
     "autor": "Greg Sestero e Tom Bissell",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Edição em inglês.",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em inglês",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00V3KJYH6",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.29,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/17404078",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-uma-ovelha-negra-no-poder",
     "titulo": "Uma ovelha negra no poder",
     "autor": "Andrés Danza e Ernesto Tulbovitz",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Biografia de José “Pepe” Mujica.",
     "estadoLeitura": "Na lista de leitura",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0D4V4VNGL",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.19,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/26843192-una-oveja-negra-al-poder-confesiones-e-intimidades-de-pepe-mujica",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-2001-uma-odisseia-no-espaco",
     "titulo": "2001: Uma odisseia no espaço",
     "autor": "Arthur C. Clarke",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
     "estadoLeitura": "Status de leitura em aberto",
     "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0FJG982K1",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 539,
+        "narracao": "Mauro Ramos"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B015EE5N9E",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.18,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/70535.2001",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-a-cavalaria-vermelha",
     "titulo": "A cavalaria vermelha",
     "autor": "Isaac Bábel",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
     "estadoLeitura": "Status de leitura em aberto",
     "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B085NZY5LP",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 3.97,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/author/list/34055.Isaac_Babel",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-a-luta",
     "titulo": "A luta",
     "autor": "Norman Mailer",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
     "estadoLeitura": "Status de leitura em aberto",
     "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B08BY2HW28",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.03,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/773971.The_Fight",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-a-trilogia-de-nova-york",
     "titulo": "A trilogia de Nova York",
     "autor": "Paul Auster",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
     "estadoLeitura": "Status de leitura em aberto",
     "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro em inglês",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0BMW5PKN9",
+        "data": "2026-12-02",
+        "idioma": "Inglês",
+        "minutos": 761,
+        "narracao": "Joe Barrett"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B07XF8FG5X",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 3.86,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/51487",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-breve-historia-de-quase-tudo",
     "titulo": "Breve história de quase tudo",
     "autor": "Bill Bryson",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
     "estadoLeitura": "Status de leitura em aberto",
     "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B089GZ8T9V",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.21,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/21.A_Short_History_of_Nearly_Everything",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-corazon-tan-blanco",
     "titulo": "Corazón tan blanco",
     "autor": "Javier Marías",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
     "estadoLeitura": "Status de leitura em aberto",
     "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro em espanhol",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0G2N1Y2RN",
+        "data": "2026-12-02",
+        "idioma": "Espanhol",
+        "minutos": 657,
+        "narracao": "Martiño Rivas"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português (Coração tão branco)",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00LI26D2S",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.02,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/13573090-coraz-n-tan-blanco",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-grande-sertao-veredas",
     "titulo": "Grande sertão: veredas",
     "autor": "João Guimarães Rosa",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de 2011–2012 com status de leitura em aberto. Indicação de Firpo.",
     "estadoLeitura": "Status de leitura em aberto",
     "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0GVPSHJ89",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 1905,
+        "narracao": "Caio Blat e Sidney Ferreira"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B07MQW7DF9",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.62,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/10436828",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-historia-do-mundo-para-as-criancas",
     "titulo": "História do mundo para as crianças",
     "autor": "Monteiro Lobato",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
     "estadoLeitura": "Status de leitura em aberto",
     "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CBXY4D3K",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 643,
+        "narracao": "Léo Senna"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B09MZTSXHH",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.15,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/35924134-hist-ria-do-mundo-para-as-crian-as",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-o-aleph",
     "titulo": "O Aleph",
     "autor": "Jorge Luis Borges",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
     "estadoLeitura": "Status de leitura em aberto",
     "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B01KOZ2AF8",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.31,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/43809706-el-aleph",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-que-farei-quando-tudo-arde",
     "titulo": "Que farei quando tudo arde?",
     "autor": "António Lobo Antunes",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
     "estadoLeitura": "Status de leitura em aberto",
     "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
-    "edicoes": []
+    "edicoes": [],
+    "leitores": {
+      "valor": 3.69,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/1663296",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-suttree",
     "titulo": "Suttree",
     "autor": "Cormac McCarthy",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
     "estadoLeitura": "Status de leitura em aberto",
     "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0H3MBYLVB",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 1256,
+        "narracao": "Gustavo Falcão"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0FHQRL7ZL",
+        "data": "2026-12-02"
+      }
+    ],
+    "leitores": {
+      "valor": 4.21,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/394469.Suttree",
+      "data": "2026-12-02"
+    }
   },
   {
     "id": "lista-the-human-stain",
     "titulo": "The Human Stain",
     "autor": "Philip Roth",
-    "pessoas": [],
+    "pessoas": [
+      "tiago"
+    ],
     "curadoria": 0,
     "motivo": "Indicação de 2011–2012 com status de leitura em aberto.",
     "estadoLeitura": "Status de leitura em aberto",
     "origem": "https://docs.google.com/document/d/1UxdFHgRwmNjnokRM7gMUfFzIEhcSDSOrzj6xkgadPv4",
-    "edicoes": []
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro em português (A marca humana)",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0HH2S76D1",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 1149,
+        "narracao": "Mário Jorge Andrade"
+      },
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro em inglês",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CRHXVJY7",
+        "data": "2026-12-02",
+        "idioma": "Inglês",
+        "minutos": 791,
+        "narracao": "Dennis Boutsikaris"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português (A marca humana)",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00B7PIY4Q",
+        "data": "2026-12-02"
+      }
+    ],
+    "critica": {
+      "categoria": "rave",
+      "fonte": "https://bookmarks.reviews/reviews/the-human-stain/",
+      "contexto": "Recepção do original em inglês, agregada pelo Book Marks."
+    },
+    "leitores": {
+      "valor": 3.92,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/11734.The_Human_Stain",
+      "data": "2026-12-02"
+    }
+  },
+  {
+    "id": "dom-casmurro",
+    "titulo": "Dom Casmurro",
+    "autor": "Machado de Assis",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 10,
+    "motivo": "Depois de O alienista e Memórias póstumas, é o Machado que falta: um narrador ciumento e pouco confiável para Tiago e Elisa discutirem.",
+    "critica": {
+      "categoria": "positive",
+      "fonte": "https://bookmarks.reviews/reviews/dom-casmurro/",
+      "contexto": "Recepção da tradução em inglês de Margaret Jull Costa e Robin Patterson, agregada pelo Book Marks."
+    },
+    "leitores": {
+      "valor": 4.33,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/82888",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0BYLKCT85",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 395,
+        "narracao": "Rafael Cortez",
+        "evidencia": "https://www.audible.com.br/search?keywords=Dom+Casmurro+Machado+de+Assis"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Grátis com assinatura Kindle+ ou compra na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00BBFS758",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "quincas-borba",
+    "titulo": "Quincas Borba",
+    "autor": "Machado de Assis",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 9,
+    "motivo": "Continua o universo de Memórias póstumas e retoma a loucura de O alienista com o Humanitismo e o 'ao vencedor, as batatas'.",
+    "leitores": {
+      "valor": 3.96,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/87265",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CH1JY32S",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 626,
+        "narracao": "Tiago Torres",
+        "evidencia": "https://www.audible.com.br/search?keywords=Quincas+Borba+Machado+de+Assis"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Grátis com assinatura Kindle+ ou compra na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00BBFSDDE",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "varias-historias",
+    "titulo": "Várias histórias",
+    "autor": "Machado de Assis",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 9,
+    "motivo": "Para quem lê Machado conto a conto: reúne A cartomante, A causa secreta, Uns braços e O enfermeiro num só volume.",
+    "leitores": {
+      "valor": 4.03,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/5978900",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CHWMY6JS",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 317,
+        "narracao": "Tom Bueno",
+        "evidencia": "https://www.audible.com.br/search?keywords=A+Cartomante+Machado+de+Assis"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Grátis com assinatura Kindle+ ou compra na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0CPS176W8",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "papeis-avulsos",
+    "titulo": "Papéis avulsos",
+    "autor": "Machado de Assis",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 9,
+    "motivo": "A coletânea de O alienista traz também O espelho e Teoria do medalhão, na mesma veia irônica de Elogio da vaidade.",
+    "leitores": {
+      "valor": 4.16,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/2751322",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CH1KYR9L",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 438,
+        "narracao": "Yuri Ribeiro",
+        "evidencia": "https://www.audible.com.br/search?keywords=Pap%C3%A9is+avulsos"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B009WWFRSW",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "missa-do-galo",
+    "titulo": "Missa do Galo",
+    "autor": "Machado de Assis",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 8,
+    "motivo": "Conto curto no formato de O caso da vara e O diplomático: quase nada acontece e tudo fica subentendido.",
+    "leitores": {
+      "valor": 3.92,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/11476266",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0BWRYLQS7",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 19,
+        "narracao": "Pop Stories",
+        "evidencia": "https://www.audible.com.br/search?keywords=Missa+do+Galo+Machado+de+Assis"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Grátis com assinatura Kindle+ ou compra na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0H7FDWGR8",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "pai-contra-mae",
+    "titulo": "Pai contra mãe",
+    "autor": "Machado de Assis",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 8,
+    "motivo": "O Machado mais duro, sobre a escravidão; em menos de meia hora completa a sequência de contos que Tiago vem lendo desde 2021.",
+    "leitores": {
+      "valor": 4.27,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/20413864",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CJBZFQVS",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 28,
+        "narracao": "Everton Ferreira",
+        "evidencia": "https://www.audible.com.br/search?keywords=Pai+contra+M%C3%A3e+Machado+de+Assis"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Grátis com assinatura Kindle+ ou compra na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0CGXPYP4H",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "kafka-a-beira-mar",
+    "titulo": "Kafka à beira-mar",
+    "autor": "Haruki Murakami",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 9,
+    "motivo": "Depois de Sul da fronteira, oeste do sol e dos contos de O elefante desaparece, é o Murakami longo que ainda cita Kafka no título.",
+    "critica": {
+      "categoria": "positive",
+      "fonte": "https://bookmarks.reviews/reviews/kafka-on-the-shore/",
+      "contexto": "Recepção da edição em inglês (Kafka on the Shore), agregada pelo Book Marks."
+    },
+    "leitores": {
+      "valor": 4.11,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/239775146",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00VRUQYT8",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "norwegian-wood",
+    "titulo": "Norwegian Wood",
+    "autor": "Haruki Murakami",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 8,
+    "motivo": "O Murakami mais realista e melancólico, próximo do tom de Sul da fronteira, oeste do sol.",
+    "leitores": {
+      "valor": 3.98,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/11297",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00A3D1BUM",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "1q84",
+    "titulo": "1Q84",
+    "autor": "Haruki Murakami",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 8,
+    "motivo": "Para quando Tiago quiser um Murakami de fôlego: realidade paralela, seita e dois protagonistas que se procuram por três volumes.",
+    "critica": {
+      "categoria": "positive",
+      "fonte": "https://bookmarks.reviews/reviews/1q84/",
+      "contexto": "Recepção da tradução em inglês de Jay Rubin e Philip Gabriel, agregada pelo Book Marks."
+    },
+    "leitores": {
+      "valor": 3.95,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/10357575",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon (trilogia completa)",
+        "fonte": "https://www.amazon.com.br/dp/B00GZXHCK2",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "cronica-do-passaro-de-corda",
+    "titulo": "Crônica do Pássaro de Corda",
+    "autor": "Haruki Murakami",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 8,
+    "motivo": "Expande o clima dos contos de O elefante desaparece, cujo primeiro conto é o embrião deste romance.",
+    "leitores": {
+      "valor": 4.14,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/11275",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B076HN522T",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "o-processo",
+    "titulo": "O processo",
+    "autor": "Franz Kafka",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 9,
+    "motivo": "Depois de A metamorfose, o romance que define o kafkiano; conversa com o absurdo de Charlie Kaufman e com O estrangeiro da fila.",
+    "leitores": {
+      "valor": 3.93,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/17690",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B009WW52D2",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "na-colonia-penal",
+    "titulo": "Na colônia penal e O veredicto",
+    "autor": "Franz Kafka",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 8,
+    "motivo": "Duas novelas curtas de Kafka para ouvir em uma tarde, na linha dos contos clássicos que Tiago leu em 2023.",
+    "leitores": {
+      "valor": 3.92,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/581552",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0GGD3WMGV",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 94,
+        "narracao": "Kleber Lucas",
+        "evidencia": "https://www.audible.com.br/search?keywords=Franz+Kafka"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00HFEAQ4Y",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "budapeste",
+    "titulo": "Budapeste",
+    "autor": "Chico Buarque",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 9,
+    "motivo": "Depois de Anos de chumbo, o romance mais celebrado do Chico: um ghost-writer perdido entre duas línguas e duas vidas.",
+    "leitores": {
+      "valor": 3.72,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/440456",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B009WW58U4",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "leite-derramado",
+    "titulo": "Leite derramado",
+    "autor": "Chico Buarque",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 8,
+    "motivo": "Um narrador centenário e pouco confiável, herdeiro direto de Brás Cubas, repassa um século de Brasil.",
+    "leitores": {
+      "valor": 3.77,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/6365525",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B009OR3DTK",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "essa-gente",
+    "titulo": "Essa gente",
+    "autor": "Chico Buarque",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 7,
+    "motivo": "Romance curto e recente do Chico, no mesmo Rio em crise dos contos de Anos de chumbo.",
+    "leitores": {
+      "valor": 3.62,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/52677093",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B07YYMMMSX",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "primeiras-estorias",
+    "titulo": "Primeiras estórias",
+    "autor": "João Guimarães Rosa",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 9,
+    "motivo": "O livro de A terceira margem do rio: mais vinte contos de Rosa antes de encarar Grande sertão: veredas.",
+    "leitores": {
+      "valor": 4.3,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/2260392",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro (versão resumida, segundo o Audible)",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0F32GM8VB",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 568,
+        "narracao": "Rubens Caribé",
+        "evidencia": "https://www.audible.com.br/search?keywords=Primeiras+est%C3%B3rias+Guimar%C3%A3es+Rosa"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B07ZS2BWRD",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "salvar-o-fogo",
+    "titulo": "Salvar o fogo",
+    "autor": "Itamar Vieira Junior",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 8,
+    "motivo": "Continuação espiritual de Torto arado, narrada pelo próprio autor no Audible.",
+    "leitores": {
+      "valor": 4.2,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/102955228",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0D7C7MLZ8",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 637,
+        "narracao": "Itamar Vieira Junior",
+        "evidencia": "https://www.audible.com.br/search?keywords=Salvar+o+fogo+Itamar+Vieira+Junior"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0BYLTWZFZ",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "tudo-e-rio",
+    "titulo": "Tudo é rio",
+    "autor": "Carla Madeira",
+    "pessoas": [
+      "tiago",
+      "elisa"
+    ],
+    "curadoria": 7,
+    "motivo": "Romance brasileiro contemporâneo de leitura rápida e emoção forte, para quem gostou de Torto arado e A desumanização.",
+    "leitores": {
+      "valor": 4.15,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/41734693",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0BRDCW3B2",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 335,
+        "narracao": "Odilon Esteves",
+        "evidencia": "https://www.audible.com.br/search?keywords=Tudo+%C3%A9+rio+Carla+Madeira"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B08VBR5Y2P",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "o-avesso-da-pele",
+    "titulo": "O avesso da pele",
+    "autor": "Jeferson Tenório",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 8,
+    "motivo": "Vencedor do Jabuti sobre pai, filho e racismo em Porto Alegre; literatura contemporânea na trilha de Torto arado.",
+    "leitores": {
+      "valor": 4.52,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/54278521",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CK1KW5LD",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 310,
+        "narracao": "Jeferson Tenório"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B08BW9D4SP",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "historia-da-sua-vida",
+    "titulo": "História da sua vida e outros contos",
+    "autor": "Ted Chiang",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 9,
+    "motivo": "Contos de ficção científica de ideias, como Eu, robô; o conto-título virou o filme A chegada.",
+    "critica": {
+      "categoria": "rave",
+      "fonte": "https://bookmarks.reviews/reviews/stories-of-your-life-and-others/",
+      "contexto": "Recepção da edição original em inglês (Stories of Your Life and Others), agregada pelo Book Marks."
+    },
+    "leitores": {
+      "valor": 4.25,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/223380",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0BMSHQ9Q3",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 637,
+        "narracao": "Rodrigo Bolzan, Nanni Souza",
+        "evidencia": "https://www.audible.com.br/search?keywords=Hist%C3%B3ria+da+sua+vida+e+outros+contos+Ted+Chiang"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B01M8KJUG5",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "fahrenheit-451",
+    "titulo": "Fahrenheit 451",
+    "autor": "Ray Bradbury",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 8,
+    "motivo": "Distopia clássica e curta para ler depois de A revolução dos bichos e O senhor das moscas.",
+    "leitores": {
+      "valor": 3.97,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/13079982",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CCWBK16V",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 369,
+        "narracao": "Ingo Ostrovsky",
+        "evidencia": "https://www.audible.com.br/search?keywords=Fahrenheit+451+Ray+Bradbury"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Grátis com assinatura Kindle+ ou compra na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00B4BSNKS",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "memorias-do-subsolo",
+    "titulo": "Memórias do subsolo",
+    "autor": "Fiódor Dostoiévski",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 8,
+    "motivo": "Depois de O grande inquisidor, a porta de entrada curta para Dostoiévski, na tradução de Boris Schnaiderman.",
+    "leitores": {
+      "valor": 4.16,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/49455",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0FTM1JFH8",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 377,
+        "narracao": "Emilio de Mello",
+        "evidencia": "https://www.audible.com.br/search?keywords=Mem%C3%B3rias+do+subsolo+Dostoi%C3%A9vski"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0FWRY7LSX",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "pedro-paramo",
+    "titulo": "Pedro Páramo",
+    "autor": "Juan Rulfo",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 9,
+    "motivo": "Romance breve e fantasmagórico que marcou García Márquez e Borges; combina com Casa tomada e Torto arado.",
+    "leitores": {
+      "valor": 4.04,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/38787",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0FS3CZ6YL",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 302,
+        "narracao": "Gideão Ferreira",
+        "evidencia": "https://www.audible.com.br/search?keywords=Pedro+P%C3%A1ramo"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0FSTBHYPR",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "triste-fim-de-policarpo-quaresma",
+    "titulo": "Triste fim de Policarpo Quaresma",
+    "autor": "Lima Barreto",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 7,
+    "motivo": "Depois de O homem que sabia javanês, o romance satírico de Lima Barreto sobre um patriota levado a sério demais.",
+    "leitores": {
+      "valor": 3.81,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/830875",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0F2Q6J968",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 575,
+        "narracao": "Marco Nepomuceno",
+        "evidencia": "https://www.audible.com.br/search?keywords=Triste+fim+de+Policarpo+Quaresma"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B009WWILI0",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "ficcoes",
+    "titulo": "Ficções",
+    "autor": "Jorge Luis Borges",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 10,
+    "motivo": "Os 'contos de Borges' da lista antiga começam aqui: labirintos, bibliotecas e duplos para quem já tem O Aleph na fila.",
+    "leitores": {
+      "valor": 4.39,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/426504",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B01KOZ2ABM",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "ensaio-sobre-a-cegueira",
+    "titulo": "Ensaio sobre a cegueira",
+    "autor": "José Saramago",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 9,
+    "motivo": "Alegoria sobre o colapso da civilização, na linha de O senhor das moscas, e a prosa portuguesa que precede Valter Hugo Mãe.",
+    "leitores": {
+      "valor": 4.19,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/40495148",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00LUU7SUO",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "as-cidades-invisiveis",
+    "titulo": "As cidades invisíveis",
+    "autor": "Italo Calvino",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 8,
+    "motivo": "Fragmentos curtos e imaginativos, bons para quem gostou do Livro do desassossego e de Cortázar.",
+    "leitores": {
+      "valor": 4.09,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/9809",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CKZKT2DK",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 211,
+        "narracao": "Dan Stulbach"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B009WVX5KU",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "klara-e-o-sol",
+    "titulo": "Klara e o Sol",
+    "autor": "Kazuo Ishiguro",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 8,
+    "motivo": "Uma inteligência artificial narra com delicadeza; junta o Asimov de Eu, robô à literatura contemporânea.",
+    "critica": {
+      "categoria": "positive",
+      "fonte": "https://bookmarks.reviews/reviews/klara-and-the-sun/",
+      "contexto": "Recepção da edição original em inglês (Klara and the Sun), agregada pelo Book Marks."
+    },
+    "leitores": {
+      "valor": 3.73,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/54120408",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0HHHJMX51",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 634,
+        "narracao": "Luciana Caruso"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B08WHL94SG",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "o-problema-dos-tres-corpos",
+    "titulo": "O problema dos três corpos",
+    "autor": "Cixin Liu",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 8,
+    "motivo": "Ficção científica dura de primeiro contato, para ler junto com Contato, de Sagan, que já está na fila.",
+    "critica": {
+      "categoria": "positive",
+      "fonte": "https://bookmarks.reviews/reviews/the-three-body-problem/",
+      "contexto": "Recepção da edição em inglês (The Three-Body Problem), agregada pelo Book Marks."
+    },
+    "leitores": {
+      "valor": 4.08,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/20518872",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0D92W1TKW",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 842,
+        "narracao": "Julio Oliveira"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B01LFRFDI0",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "o-guia-do-mochileiro-das-galaxias",
+    "titulo": "O guia do mochileiro das galáxias",
+    "autor": "Douglas Adams",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 8,
+    "motivo": "Ficção científica de humor, leve e rápida, para alternar com Weir e Asimov.",
+    "leitores": {
+      "valor": 4.22,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/11",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CC96XTS8",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 364,
+        "narracao": "Jefferson Schroeder",
+        "evidencia": "https://www.audible.com.br/search?keywords=O+guia+do+mochileiro+das+gal%C3%A1xias"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00A3D9OF6",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "o-ato-criativo",
+    "titulo": "O ato criativo: uma forma de ser",
+    "autor": "Rick Rubin",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 9,
+    "motivo": "Depois de Criatividade S.A. e do exercício de Julia Cameron, reflexões curtas de um produtor musical sobre criar.",
+    "critica": {
+      "categoria": "positive",
+      "fonte": "https://bookmarks.reviews/reviews/the-creative-act-a-way-of-being/",
+      "contexto": "Recepção da edição original em inglês (The Creative Act: A Way of Being), agregada pelo Book Marks."
+    },
+    "leitores": {
+      "valor": 3.94,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/60965426",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CG2L748J",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 353,
+        "narracao": "Claudio Amado",
+        "evidencia": "https://www.audible.com.br/search?keywords=O+ato+criativo+Rick+Rubin"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0C8BF2GL6",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "rapido-e-devagar",
+    "titulo": "Rápido e devagar: duas formas de pensar",
+    "autor": "Daniel Kahneman",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 9,
+    "motivo": "A base científica dos vieses que aparecem em Neuromarketing e nos gatilhos mentais; psicologia no nível de Flow.",
+    "critica": {
+      "categoria": "rave",
+      "fonte": "https://bookmarks.reviews/reviews/thinking-fast-and-slow/",
+      "contexto": "Recepção da edição original em inglês (Thinking, Fast and Slow), agregada pelo Book Marks."
+    },
+    "leitores": {
+      "valor": 4.16,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/11468377",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CJZC4YGS",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 1577,
+        "narracao": "Sérgio Mastropasqua"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B00A3D1A44",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "o-homem-que-confundiu",
+    "titulo": "O homem que confundiu sua mulher com um chapéu",
+    "autor": "Oliver Sacks",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 8,
+    "motivo": "Casos clínicos contados como contos; une o interesse por psicologia de Lost Connections ao gosto por narrativas curtas.",
+    "leitores": {
+      "valor": 4.04,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/63697",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "comprar",
+        "rotulo": "Crédito ou compra no Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CLQP3J8X",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 588,
+        "narracao": "Fernando Prata"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B01LTC48W8",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "um-mundo-imenso",
+    "titulo": "Um mundo imenso",
+    "autor": "Ed Yong",
+    "pessoas": [
+      "tiago"
+    ],
+    "curadoria": 8,
+    "motivo": "Divulgação científica no espírito de Sagan: como os outros animais percebem o mundo.",
+    "critica": {
+      "categoria": "rave",
+      "fonte": "https://bookmarks.reviews/reviews/an-immense-world-how-animal-senses-reveal-the-hidden-realms-around-us/",
+      "contexto": "Recepção da edição original em inglês (An Immense World), agregada pelo Book Marks."
+    },
+    "leitores": {
+      "valor": 4.46,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/59575939",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0CZS3L572",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "harry-potter-1",
+    "titulo": "Harry Potter e a Pedra Filosofal",
+    "autor": "J.K. Rowling",
+    "pessoas": [
+      "luna"
+    ],
+    "curadoria": 9,
+    "motivo": "Para a Luna começar a série aos 9 anos; a narração de Ícaro Silva está incluída no Audible e serve para ouvir em família.",
+    "leitores": {
+      "valor": 4.47,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/3",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0CHGXPNFG",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 530,
+        "narracao": "Ícaro Silva",
+        "evidencia": "https://www.audible.com.br/search?keywords=Harry+Potter+e+a+Pedra+Filosofal"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Grátis com assinatura Kindle+ ou compra na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B01LQM96G4",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "matilda",
+    "titulo": "Matilda",
+    "autor": "Roald Dahl",
+    "pessoas": [
+      "luna"
+    ],
+    "curadoria": 9,
+    "motivo": "Uma menina leitora e esperta contra adultos injustos; humor de Roald Dahl na medida para a Luna.",
+    "leitores": {
+      "valor": 4.34,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/39988",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0DFK6QYRG",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 291,
+        "narracao": "Ronnie de Campos Mello",
+        "evidencia": "https://www.audible.com.br/search?keywords=Matilda+Roald+Dahl"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0B2KC9ZPN",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "reinacoes-de-narizinho",
+    "titulo": "Reinações de Narizinho",
+    "autor": "Monteiro Lobato",
+    "pessoas": [
+      "luna"
+    ],
+    "curadoria": 7,
+    "motivo": "O começo do Sítio do Picapau Amarelo para a Luna, em capítulos independentes; Lobato já aparece na lista antiga de Tiago.",
+    "leitores": {
+      "valor": 4.04,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/20733637",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0BRR5SX11",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 614,
+        "narracao": "Sandra Silvério",
+        "evidencia": "https://www.audible.com.br/search?keywords=Reina%C3%A7%C3%B5es+de+Narizinho+Monteiro+Lobato"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B07MMNT8VD",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "o-genio-do-crime",
+    "titulo": "O gênio do crime",
+    "autor": "João Carlos Marinho",
+    "pessoas": [
+      "luna"
+    ],
+    "curadoria": 8,
+    "motivo": "Aventura policial brasileira com a turma do Gordo e figurinhas de futebol, clássico para leitores de 9 a 11 anos.",
+    "leitores": {
+      "valor": 4.12,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/3452306",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro (versão resumida, segundo o Audible)",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0DPJ6Q5LS",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 206,
+        "narracao": "Cláudio Lins",
+        "evidencia": "https://www.audible.com.br/search?keywords=O+g%C3%AAnio+do+crime"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B015JQQXKU",
+        "data": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "o-leao-a-feiticeira-e-o-guarda-roupa",
+    "titulo": "O leão, a feiticeira e o guarda-roupa",
+    "autor": "C. S. Lewis",
+    "pessoas": [
+      "luna"
+    ],
+    "curadoria": 8,
+    "motivo": "Fantasia curta para a Luna entrar em Nárnia; Tiago já leu C. S. Lewis em Cartas de um diabo a seu aprendiz.",
+    "leitores": {
+      "valor": 4.24,
+      "nome": "Goodreads",
+      "fonte": "https://www.goodreads.com/book/show/132080146",
+      "data": "2026-12-02"
+    },
+    "edicoes": [
+      {
+        "formato": "audible",
+        "tipo": "Audiolivro",
+        "acesso": "incluido",
+        "rotulo": "Incluído na assinatura Audible",
+        "fonte": "https://www.audible.com.br/pd/B0DVWJFCVV",
+        "data": "2026-12-02",
+        "idioma": "Português",
+        "minutos": 296,
+        "narracao": "Alexandre Varella",
+        "evidencia": "https://www.audible.com.br/search?keywords=O+le%C3%A3o%2C+a+feiticeira+e+o+guarda-roupa"
+      },
+      {
+        "formato": "kindle",
+        "tipo": "E-book em português",
+        "acesso": "comprar",
+        "rotulo": "Consultar preço na Amazon",
+        "fonte": "https://www.amazon.com.br/dp/B0HN9J6HT1",
+        "data": "2026-12-02"
+      }
+    ]
   }
 ]

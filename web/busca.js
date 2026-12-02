@@ -3,14 +3,28 @@ export const normalizar = (valor = '') => String(valor ?? '').normalize('NFD').r
 const palavrasVazias = new Set(['a', 'as', 'o', 'os', 'e', 'de', 'da', 'do', 'das', 'dos', 'em', 'no', 'na', 'nos', 'nas', 'com', 'para', 'pra', 'um', 'uma', 'the', 'of', 'and']);
 const chaves = (valor) => normalizar(valor).match(/[a-z0-9]+/g) ?? [];
 
+function distancia(a, b, limite) {
+  if (Math.abs(a.length - b.length) > limite) return limite + 1;
+  let antes = null;
+  let anterior = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const atual = [i];
+    for (let j = 1; j <= b.length; j++) {
+      let valor = Math.min(anterior[j] + 1, atual[j - 1] + 1, anterior[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (antes && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) valor = Math.min(valor, antes[j - 2] + 1);
+      atual[j] = valor;
+    }
+    antes = anterior;
+    anterior = atual;
+  }
+  return anterior[b.length];
+}
+
+// Tolera um erro de digitação em palavras de 4 letras ou mais e dois a partir de 8 letras.
 function aproximada(a, b) {
-  if (a.length < 4 || b.length < 3 || Math.abs(a.length - b.length) > 1) return false;
-  let i = 0;
-  while (i < a.length && a[i] === b[i]) i++;
-  if (a.length > b.length) return a.slice(i + 1) === b.slice(i);
-  if (a.length < b.length) return a.slice(i) === b.slice(i + 1);
-  return a.slice(i + 1) === b.slice(i + 1)
-    || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+  if (a.length < 4 || b.length < 3) return false;
+  const limite = a.length >= 8 ? 2 : 1;
+  return distancia(a, b, limite) <= limite;
 }
 
 export function pontuarBusca(texto, titulos, contexto = []) {
@@ -44,7 +58,7 @@ const plataformas = [
   [/\b(?:nintendo )?switch\b/g, ['switch1', 'switch2']],
 ];
 const servicos = [
-  [/\bnetflix\b/g, 'Netflix'], [/\b(?:hbo(?: max)?|max)\b/g, 'HBO Max'],
+  [/\bnetflix\b/g, 'Netflix'], [/\b(?:hbo(?: max)?|(?:na|no|da|do) max)\b/g, 'HBO Max'],
   [/\b(?:(?:amazon )?prime video|(?:do|no|da|na) prime)\b/g, 'Prime Video'], [/\bapple tv(?:\+| plus)?/g, 'Apple TV'],
   [/\bdisney(?:\+| plus)/g, 'Disney+'], [/\bgloboplay\b/g, 'Globoplay'],
 ];

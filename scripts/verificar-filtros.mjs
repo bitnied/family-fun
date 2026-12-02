@@ -13,8 +13,8 @@ assert.deepEqual(ordem(listar()), ordem(listar({ pessoas: new Set(['luna']), res
 assert.deepEqual(ordem(listar()), ordem(listar({ pessoas: new Set(['tiago', 'elisa']) })));
 assert(dados.jogos.every((jogo) => !('idade' in jogo) && !('idadeFonte' in jogo)));
 const verificarNotas = (lista) => {
- const notas = lista.map(({ jogo }) => jogo.critica?.valor ?? -1);
- assert.deepEqual(notas, [...notas].sort((a, b) => b - a), 'Metacritic deve ordenar por padrão, com notas ausentes ao fim');
+ const notas = lista.map(({ jogo }) => jogo.critica?.valor ?? jogo.opencritic?.valor ?? -1);
+ assert.deepEqual(notas, [...notas].sort((a, b) => b - a), 'Metacritic (ou OpenCritic, na falta dele) deve ordenar por padrão, com notas ausentes ao fim');
 };
 verificarNotas(listar());
 verificarNotas(separarJogos(dados, { ...estado, aba: 'encaixe' }).lista);
@@ -53,7 +53,7 @@ const compartilhados = listar({ gameshare: true });
 assert(compartilhados.length >= 7);
 assert(compartilhados.every(({ modo }) => modo.gameshare && modo.multiplayer === 'local'
  && modo.aparelhos.includes('switch1') && modo.aparelhos.includes('switch2') && modo.plataforma === 'switch2'
- && modo.min === 2 && modo.max === 2 && modo.fonte.startsWith('https://') && modo.data === '2026-11-28'));
+ && modo.min === 2 && modo.max === 2 && modo.fonte.startsWith('https://') && /^2026-(11-28|12-02)$/.test(modo.data)));
 assert.equal(listar({ gameshare: true, plataformas: new Set(['switch1']) }).length, 0);
 assert.equal(listar({ gameshare: true, plataformas: new Set(['ps5']) }).length, 0);
 assert.deepEqual(ids(listar({ gameshare: true, plataformas: new Set(['switch1', 'switch2']) })), ids(compartilhados));

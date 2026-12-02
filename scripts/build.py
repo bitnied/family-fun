@@ -1,6 +1,7 @@
 """Compila os catálogos versionados e monta o site estático em dist/."""
 import json
 import re
+from datetime import date
 import shutil
 import unicodedata
 from pathlib import Path
@@ -81,7 +82,7 @@ def filmes(familia):
         if any(obra["titulo"] == extra["titulo"] and obra["ano"] == extra["ano"] for obra in saida):
             raise ValueError(f"Sugestão duplicada no catálogo: {extra['titulo']}")
         saida.append({
-            "id": chave(extra["titulo"]), "pessoas": GRUPOS["Luna-Elisa-Tiago"],
+            "id": chave(f"{extra['titulo']} {extra['ano']}"), "pessoas": GRUPOS["Luna-Elisa-Tiago"],
             "acesso": acesso, "servicos": inclusos, "extra": True, **extra,
         })
     for linha in historico.splitlines():
@@ -273,11 +274,11 @@ def jogos(familia):
             continue
         meta = importado.get("metacritic") or {}
         avaliacao = avaliacoes.get(id_jogo, {})
-        critica = avaliacao.get("metacritic") or ficha.get("critica")
+        critica = avaliacao.get("metacritic") or ficha.get("critica") or editorial.get("criticas", {}).get(id_jogo)
         if critica is None and meta.get("criticScore") is not None and meta.get("url"):
             critica = {"valor": meta["criticScore"], "fonte": meta["url"], "nome": "Metacritic"}
         data_lancamento = ficha.get("dataLancamento") or importado.get("releaseDate")
-        ano = ficha.get("ano") or (int(data_lancamento[:4]) if data_lancamento and re.match(r"^\d{4}", data_lancamento) else None)
+        ano = ficha.get("ano") or editorial.get("anos", {}).get(id_jogo, {}).get("ano") or (int(data_lancamento[:4]) if data_lancamento and re.match(r"^\d{4}", data_lancamento) else None)
         saida.append({
             "critica": critica, "id": id_jogo, "titulo": titulo, "modos": saida_modos,
             "opencritic": avaliacao.get("opencritic"), "comunidadeDeku": avaliacao.get("comunidade"),
@@ -303,11 +304,20 @@ def main():
     obras, ordem = filmes(familia)
     games, deku = jogos(familia)
     leitura = carregar(CAMINHO_DADOS / "leitura.json")
+    lidos = carregar(CAMINHO_DADOS / "lidos.json")
+    ja_lidos = {chave(item["titulo"]): item["ano"] for item in lidos}
+    for obra in leitura:
+        if chave(obra["titulo"]) in ja_lidos and not obra.get("historico"):
+            obra["historico"] = f"Tiago leu em {ja_lidos[chave(obra['titulo'])]}."
+    leitura += [{
+        "id": f"lido-{chave(item['titulo'])}-{item['ano']}", "titulo": item["titulo"], "autor": item.get("autor", ""),
+        "pessoas": ["tiago"], "concluido": str(item["ano"]), "nota": item.get("nota"), "edicoes": [],
+    } for item in lidos]
     if len({obra["id"] for obra in leitura}) != len(leitura):
         raise ValueError("IDs duplicados no catálogo de leitura")
     shutil.copytree(RAIZ / "web", DESTINO, dirs_exist_ok=True)
     dados = {
-        "familia": familia, "filmes": obras, "ordemFilmes": ordem, "jogos": games, "deku": deku, "leitura": leitura,
+        "atualizadoEm": date.today().isoformat(), "familia": familia, "filmes": obras, "ordemFilmes": ordem, "jogos": games, "deku": deku, "leitura": leitura,
     }
     (DESTINO / "catalogo.json").write_text(json.dumps(dados, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"{len(obras)} fichas de filmes, séries e histórico; {len(games)} fichas de jogos e {len(leitura)} de leitura.")

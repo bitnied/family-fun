@@ -31,9 +31,10 @@ function notaIMDb(filme) {
 }
 
 function ordenarFilmes(a, b, ordem, desempate = () => 0) {
-  return Number(Boolean(a.extra)) - Number(Boolean(b.extra))
-    || (ordem === 'imdb' ? notaIMDb(b) - notaIMDb(a) : 0)
-    || desempate(a, b);
+  const principal = ordem === 'imdb' ? notaIMDb(b) - notaIMDb(a)
+    : ordem === 'ano' ? Number(b.ano) - Number(a.ano)
+      : ordem === 'tempo' ? (a.minutos ?? 1e9) - (b.minutos ?? 1e9) : 0;
+  return principal || desempate(a, b);
 }
 
 function relevanciaFilme(filme, texto) {
@@ -72,6 +73,9 @@ export function separarFilmes(dados, estado) {
       : estado.aba === 'todos' ? catalogo.sort((a, b) => ordenarFilmes(a, b, estado.ordenacao)) : recomendados,
   };
 }
+
+// Metacritic é a nota principal; o OpenCritic (também /100, de crítica) cobre os jogos sem Metascore.
+export const notaJogo = (jogo) => jogo.critica?.valor ?? jogo.opencritic?.valor ?? -1;
 
 export function capacidade(modo, plataforma) {
   if (modo.max === null) return Infinity;
@@ -117,7 +121,7 @@ export function separarJogos(dados, estado) {
       && (!estado.gratis || (semCusto(modo.acesso) && !modo.custoOnline)));
     if (!modos.length) return [];
     const opcoes = modos.map((modo) => ({
-      jogo, modo, modos, encaixe: jogo.lancado ? encaixe(modo, estado, plataformas[modo.plataforma]) : '',
+      jogo, modo, modos, encaixe: encaixe(modo, estado, plataformas[modo.plataforma]),
     })).map((opcao) => ({
       ...opcao,
       minutos: minutosJogo(opcao.modo, estado.numero, plataformas[opcao.modo.plataforma], opcao.encaixe),
@@ -127,8 +131,11 @@ export function separarJogos(dados, estado) {
     return [{ ...melhor, modos: opcoes.filter((opcao) => !melhor.encaixe || opcao.encaixe).map((opcao) => opcao.modo) }];
   }).sort(ordenar);
   const ordem = estado.ordenacao ?? 'critica';
-  const campoNota = { critica: 'critica', opencritic: 'opencritic', comunidade: 'comunidadeDeku', usuarios: 'usuariosMetacritic' }[ordem];
-  const lista = campoNota ? [...fichas].sort((a, b) => (b.jogo[campoNota]?.valor ?? -1) - (a.jogo[campoNota]?.valor ?? -1)) : fichas;
+  const campoNota = { opencritic: 'opencritic', comunidade: 'comunidadeDeku', usuarios: 'usuariosMetacritic' }[ordem];
+  const valor = ordem === 'critica' ? ({ jogo }) => notaJogo(jogo)
+    : ordem === 'recentes' ? ({ jogo }) => Number(String(jogo.dataLancamento || jogo.ano || '').replace(/\D/g, '').padEnd(8, '0').slice(0, 8)) || (jogo.lancado ? 0 : 99999999)
+      : campoNota ? ({ jogo }) => jogo[campoNota]?.valor ?? -1 : null;
+  const lista = valor ? [...fichas].sort((a, b) => valor(b) - valor(a)) : fichas;
   const recomendados = lista.filter((ficha) => ficha.encaixe);
   return { recomendados, lista: estado.aba === 'acervo' ? lista : recomendados };
 }
@@ -138,16 +145,17 @@ export function separarLeitura(dados, estado) {
   const grupo = dados.familia.pessoas.filter((pessoa) => estado.pessoas.has(pessoa.id));
   const autores = grupo.flatMap((pessoa) => pessoa.autores || []);
   const lista = dados.leitura.flatMap((obra) => {
-    if (!relevanciaLeitura(obra, estado.busca)) return [];
-    const edicoes = obra.edicoes.filter((edicao) => (!estado.formato || edicao.formato === estado.formato)
-      && (!estado.gratis || edicao.formato !== 'audible' || semCusto(edicao.acesso)));
+    if (obra.concluido || !relevanciaLeitura(obra, estado.busca)) return [];
+    const edicoes = obra.edicoes.filter((edicao) => !estado.formato || edicao.formato === estado.formato);
+    if (estado.gratis && !edicoes.some((edicao) => semCusto(edicao.acesso))) return [];
     return edicoes.length || (!obra.edicoes.length && !estado.formato) ? [{ ...obra, edicoes }] : [];
   });
   const encaixa = (obra) => grupo.every(({ id }) => obra.pessoas.includes(id));
   const pontuar = (obra) => 10 * autores.filter((autor) => autor === obra.autor).length
     + 5 * obra.edicoes.some((edicao) => semCusto(edicao.acesso)) + (obra.curadoria || 0);
   const curadoria = [...lista].sort((a, b) => pontuar(b) - pontuar(a));
-  const ordenados = estado.ordenacao === 'critica' ? ordenarPorCritica(curadoria) : curadoria;
+  const ordenados = estado.ordenacao === 'critica' ? ordenarPorCritica(curadoria)
+    : estado.ordenacao === 'leitores' ? [...curadoria].sort((a, b) => (b.leitores?.valor ?? -1) - (a.leitores?.valor ?? -1)) : curadoria;
   const recomendados = ordenados.filter(encaixa);
   return { recomendados, lista: estado.aba === 'todos' ? ordenados : recomendados };
 }
@@ -186,12 +194,10 @@ function buscarJogos(dados, pedido) {
 function buscarLeitura(dados, pedido) {
   const estado = { pessoas: pedido.pessoas, formato: pedido.formato, busca: pedido.texto,
     gratis: pedido.gratis, aba: 'companhia' };
-  return separarLeitura(dados, estado).lista
-    .flatMap((obra) => {
-      const edicoes = pedido.gratis ? obra.edicoes.filter((edicao) => semCusto(edicao.acesso)) : obra.edicoes;
-      return edicoes.length || (!obra.edicoes.length && !pedido.gratis && !pedido.formato)
-        ? [{ ficha: { ...obra, edicoes }, relevancia: relevanciaLeitura(obra, pedido.texto) }] : [];
-    });
+  const lidos = pedido.gratis || pedido.formato || pedido.pessoas.size ? []
+    : dados.leitura.filter((obra) => obra.concluido && relevanciaLeitura(obra, pedido.texto));
+  return [...separarLeitura(dados, estado).lista, ...lidos]
+    .map((obra) => ({ ficha: obra, relevancia: relevanciaLeitura(obra, pedido.texto) }));
 }
 
 export function buscarNoCatalogo(dados, consulta) {
@@ -211,9 +217,8 @@ export function buscarNoCatalogo(dados, consulta) {
     .map(([sec, buscar]) => ({
       secao: sec,
       resultados: buscar(dados, pedido).sort((a, b) => sec === 'filmes'
-        ? Number(Boolean(a.ficha.extra)) - Number(Boolean(b.ficha.extra)) || b.relevancia - a.relevancia
-          || notaIMDb(b.ficha) - notaIMDb(a.ficha)
-        : b.relevancia - a.relevancia || (sec === 'jogos' ? valorCritica(b.ficha) - valorCritica(a.ficha) : 0)),
+        ? b.relevancia - a.relevancia || notaIMDb(b.ficha) - notaIMDb(a.ficha)
+        : b.relevancia - a.relevancia || (sec === 'jogos' ? notaJogo(b.ficha) - notaJogo(a.ficha) : 0)),
     }))
     .filter(({ resultados }) => resultados.length);
 }

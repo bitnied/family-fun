@@ -4,66 +4,57 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#10101b">
-  <meta name="description" content="Escolha o que assistir, jogar, ler ou ouvir em família.">
+  <meta name="description" content="Escolha o que assistir, jogar, ler ou ouvir em família e veja o que já está incluído nas assinaturas.">
   <title>Family Fun</title>
   <link rel="icon" href="assets/marca.svg?v=ff" type="image/svg+xml">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=ff">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="styles.css">
-  <script type="module" src="app.js"></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script type="module" src="app.js?v=3"></script>
 </head>
 <body>
   <a class="skip" href="#conteudo">Ir para o conteúdo</a>
   <header class="site-header">
     <div class="wrap header-content">
-      <a class="brand" href="#filmes"><img src="assets/marca.svg?v=ff" alt="" width="34" height="34">Family <strong>Fun</strong></a>
+      <a class="brand" href="#filmes"><img src="assets/marca.svg?v=ff" alt="" width="30" height="30">Family <strong>Fun</strong></a>
       <nav id="navegacao" class="navigation" aria-label="Seções">
         <a href="#filmes" data-page="filmes" aria-current="page"><span data-icon="film"></span>Filmes e séries</a>
         <a href="#jogos" data-page="jogos"><span data-icon="game"></span>Videogames</a>
         <a href="#leitura" data-page="leitura"><span data-icon="book"></span>Leitura</a>
       </nav>
-      <button type="button" id="abrir-configuracoes" class="settings-button">
-        <span data-icon="settings"></span><span>Configurações</span>
+      <button type="button" id="abrir-configuracoes" class="icon-button" aria-label="Configurações">
+        <span data-icon="settings"></span>
       </button>
     </div>
-    <search class="wrap global-search" id="busca-global">
+    <search class="wrap global-search">
       <form id="form-busca">
-        <label class="visually-hidden" for="termo-busca">Buscar no Family Fun</label>
+        <label class="visually-hidden" for="termo-busca">Buscar em filmes, séries, jogos e livros</label>
         <span data-icon="search"></span>
-        <input id="termo-busca" type="search" placeholder="Buscar filmes, jogos e livros" aria-describedby="ajuda-busca" aria-controls="painel-busca" autocomplete="off">
+        <input id="termo-busca" type="search" placeholder="Buscar filme, série, jogo ou livro" aria-describedby="ajuda-busca" autocomplete="off" enterkeyhint="search">
         <button type="button" id="limpar-busca" aria-label="Limpar busca" hidden><span data-icon="close"></span></button>
       </form>
-      <p class="visually-hidden" id="ajuda-busca">Você também pode buscar filmes da Netflix até 90 minutos, jogos para 8 no Switch ou Kafka no Audible.</p>
-      <p class="visually-hidden" id="contagem-busca" role="status"></p>
-      <div id="painel-busca" class="search-panel" hidden></div>
+      <p class="visually-hidden" id="ajuda-busca">A busca cobre as três seções, aceita erros de digitação e mostra se o título está incluído nas assinaturas.</p>
     </search>
   </header>
   <dialog id="configuracoes" aria-labelledby="titulo-configuracoes">
     <div class="dialog-heading">
       <h2 id="titulo-configuracoes">Configurações</h2>
       <form method="dialog">
-        <button type="submit" class="secondary" aria-label="Fechar configurações"><span data-icon="close"></span></button>
+        <button type="submit" class="icon-button" aria-label="Fechar configurações"><span data-icon="close"></span></button>
       </form>
     </div>
     <div id="opcoes-configuracoes"></div>
     <form method="dialog" class="settings-footer">
-      <button type="button" id="restaurar-configuracoes" class="secondary">Restaurar padrão</button>
-      <button type="submit" class="secondary primary">Concluir</button>
+      <button type="submit" class="button primary">Concluir</button>
     </form>
   </dialog>
   <main id="conteudo" class="wrap">
-    <section class="hero" aria-labelledby="hero-title">
-      <div>
-        <p class="hero-label" id="hero-label">Filmes e séries</p>
-        <h1 id="hero-title">O que vamos<br>assistir?</h1>
-        <p id="hero-copy">Combine companhia e tempo.</p>
-      </div>
-    </section>
     <div id="app"><p class="status" role="status">Carregando o catálogo…</p></div>
-    <noscript><p class="status">Ative o JavaScript para usar os filtros do Family Fun.</p></noscript>
+    <noscript><p class="status">Ative o JavaScript para usar o Family Fun.</p></noscript>
   </main>
+  <div id="aviso" class="toast" role="status" hidden></div>
   <footer class="wrap site-footer">
-    <span class="footer-brand">Family Fun</span><span>Disponibilidade no Brasil</span>
+    <span class="footer-brand">Family Fun</span><span id="rodape-data">Disponibilidade no Brasil</span>
   </footer>
 </body>
 </html>
