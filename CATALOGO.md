@@ -89,6 +89,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - #Luna-Tiago
 - Catálogo — [Prime Video](https://www.primevideo.com/-/pt/detail/0I1BQWAZR1UCT8MQWMGZ1J3O6O?tr=br) · consulta em 2026-11-28
 
+### Flight of the Conchords (série, 2007)
+- HBO Max (incluído na assinatura).
+- IMDb — 8,5/10
+- Direção — James Bobin, Taika Waititi e outros
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/serie/flight-of-the-conchords) · consulta em 2026-12-06
+- Crédito — Michel Gondry dirigiu “Unnatural Love”, episódio da segunda temporada. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+- Nota — [JustWatch Brasil, nota IMDb](https://www.justwatch.com/br/serie/flight-of-the-conchords) · consulta em 2026-12-06
+
 ### Homem-Aranha: No Aranhaverso (2018)
 
 - Disney+ (incluído na assinatura) ou Universal+ pelo Prime Video (canal adicional)
@@ -104,6 +113,24 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Direção — Christopher Nolan
 - #Elisa-Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/filme/amnesia-2000) · consulta em 2026-11-25
+
+### O Cavaleiro das Trevas Ressurge (2012)
+- HBO Max (incluído na assinatura). Aluguel ou compra na Apple TV Store e Amazon Video.
+- IMDb — 8,4/10
+- Direção — Christopher Nolan
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/filme/batman-o-cavaleiro-das-trevas-ressurge) · consulta em 2026-12-06
+- Crédito — Direção e roteiro de Christopher Nolan. [Fonte](https://en.wikipedia.org/wiki/Christopher_Nolan_filmography)
+- Nota — [JustWatch Brasil, nota IMDb](https://www.justwatch.com/br/filme/batman-o-cavaleiro-das-trevas-ressurge) · consulta em 2026-12-06
+
+### Glória Feita de Sangue (1957)
+- NetMovies (grátis com anúncios) e Prime Video (incluído na assinatura). Aluguel ou compra na Apple TV Store e Amazon Video.
+- IMDb — 8,4/10
+- Direção — Stanley Kubrick
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/filme/gloria-feita-de-sangue) · consulta em 2026-12-06
+- Crédito — Direção de Stanley Kubrick. [Fonte](https://stanleykubrick.de/en/filmography/)
+- Nota — [JustWatch Brasil, nota IMDb](https://www.justwatch.com/br/filme/gloria-feita-de-sangue) · consulta em 2026-12-06
 
 ### Devoradores de Estrelas (2026)
 
@@ -128,6 +155,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Direção — Florian Zeller
 - #Elisa-Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/filme/the-father) · consulta em 2026-11-25
+
+### Batman - O Início (2005)
+- Prime Video e HBO Max (incluído nas respectivas assinaturas). Aluguel ou compra na Apple TV Store e Amazon Video.
+- IMDb — 8,2/10
+- Direção — Christopher Nolan
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/filme/batman-begins) · consulta em 2026-12-06
+- Crédito — Direção e roteiro de Christopher Nolan. [Fonte](https://en.wikipedia.org/wiki/Christopher_Nolan_filmography)
+- Nota — [JustWatch Brasil, nota IMDb](https://www.justwatch.com/br/filme/batman-begins) · consulta em 2026-12-06
 
 ### O Segredo de Widow’s Bay (2026)
 
@@ -177,6 +213,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - #Elisa-Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/serie/the-white-lotus) · consulta em 2026-11-25
 
+### Kidding (série, 2018)
+- Nenhuma oferta de streaming localizada no Brasil.
+- IMDb — 8,0/10
+- Direção — Michel Gondry e outros
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/serie/kidding) · consulta em 2026-12-06
+- Crédito — Michel Gondry dirigiu oito episódios da série. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+- Nota — [JustWatch Brasil, nota IMDb](https://www.justwatch.com/br/serie/kidding) · consulta em 2026-12-06
+
 ### Boogie Nights: Prazer sem Limites (1997)
 
 - HBO Max (incluído na assinatura)
@@ -208,6 +253,24 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Direção — Hwang Dong-hyuk
 - #Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/serie/ojingeo-geim) · consulta em 2026-11-25
+
+### O Grande Golpe (1956)
+- Aluguel ou compra na Apple TV Store e Amazon Video.
+- IMDb — 7,9/10
+- Direção — Stanley Kubrick
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://br.justwatch.com/br/filme/o-grande-golpe-1956) · consulta em 2026-12-06
+- Crédito — Direção de Stanley Kubrick. [Fonte](https://stanleykubrick.de/en/filmography/)
+- Nota — [JustWatch Brasil, nota IMDb](https://br.justwatch.com/br/filme/o-grande-golpe-1956) · consulta em 2026-12-06
+
+### Spartacus (1960)
+- NetMovies (grátis com anúncios) ou Looke (assinatura adicional). Aluguel ou compra na Apple TV Store e Amazon Video.
+- IMDb — 7,9/10
+- Direção — Stanley Kubrick
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/filme/spartacus) · consulta em 2026-12-06
+- Crédito — Direção de Stanley Kubrick. [Fonte](https://stanleykubrick.de/en/filmography/)
+- Nota — [JustWatch Brasil, nota IMDb](https://www.justwatch.com/br/filme/spartacus) · consulta em 2026-12-06
 
 ### Dunkirk (2017)
 
@@ -401,6 +464,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - #Luna-Tiago
 - Catálogo — [JustWatch Brasil](https://br.justwatch.com/br/filme/de-volta-para-o-futuro-iii) · consulta em 2026-11-28
 
+### Lolita (1962)
+- HBO Max (incluído na assinatura), Oldflix (assinatura adicional). Aluguel ou compra na Apple TV Store e Amazon Video.
+- IMDb — 7,5/10
+- Direção — Stanley Kubrick
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/filme/lolita) · consulta em 2026-12-06
+- Crédito — Direção de Stanley Kubrick. [Fonte](https://stanleykubrick.de/en/filmography/)
+- Nota — [JustWatch Brasil, nota IMDb](https://www.justwatch.com/br/filme/lolita) · consulta em 2026-12-06
+
 ### Trama Fantasma (2017)
 
 - Telecine pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.
@@ -449,6 +521,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - #Tiago
 - Catálogo — [JustWatch Brasil](https://br.justwatch.com/br/filme/ultra-secreto) · consulta em 2026-11-28
 
+### Festa de Arromba (2005)
+- Aluguel ou compra na Apple TV Store e Amazon Video.
+- IMDb — 7,2/10
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/filme/festa-de-arromba) · consulta em 2026-12-06
+- Crédito — Direção de Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+- Nota — [JustWatch Brasil, nota IMDb](https://www.justwatch.com/br/filme/festa-de-arromba) · consulta em 2026-12-06
+
 ### Uma Babá Quase Perfeita (1993)
 
 - Disney+ (incluído na assinatura)
@@ -456,6 +537,33 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Direção — Chris Columbus
 - #Luna-Elisa-Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/filme/uma-baba-quase-perfeita) · consulta em 2026-11-25
+
+### Passado Sangrento (1996)
+- Aluguel ou compra na Apple TV Store e Amazon Video.
+- IMDb — 7,1/10
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://br.justwatch.com/br/filme/hard-eight) · consulta em 2026-12-06
+- Crédito — Direção de Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+- Nota — [JustWatch Brasil, nota IMDb](https://br.justwatch.com/br/filme/hard-eight) · consulta em 2026-12-06
+
+### The Master - O Mentor (2012)
+- Diamond Films pelo Prime Video (canal adicional).
+- IMDb — 7,1/10
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/filme/o-mentor) · consulta em 2026-12-06
+- Crédito — Direção de Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+- Nota — [JustWatch Brasil, nota IMDb](https://www.justwatch.com/br/filme/o-mentor) · consulta em 2026-12-06
+
+### Licorice Pizza (2021)
+- MGM+ pelo Prime Video ou Apple TV (canais adicionais). Aluguel ou compra na Apple TV Store e Amazon Video.
+- IMDb — 7,1/10
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/filme/licorice-pizza) · consulta em 2026-12-06
+- Crédito — Direção de Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+- Nota — [JustWatch Brasil, nota IMDb](https://www.justwatch.com/br/filme/licorice-pizza) · consulta em 2026-12-06
 
 ### Romance (2008)
 
@@ -472,6 +580,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Direção — Quentin Tarantino
 - #Elisa-Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/filme/a-prova-de-morte) · consulta em 2026-11-25
+
+### Jackass 2: O Filme (2006)
+- Aluguel ou compra na Apple TV Store e Amazon Video.
+- IMDb — 7,0/10
+- Direção — Jeff Tremaine
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://br.justwatch.com/br/filme/jackass-2-o-filme) · consulta em 2026-12-06
+- Crédito — Spike Jonze é um dos roteiristas. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+- Nota — [JustWatch Brasil, nota IMDb](https://br.justwatch.com/br/filme/jackass-2-o-filme) · consulta em 2026-12-06
 
 ### Wonka (2023)
 
@@ -553,6 +670,33 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - #Tiago
 - Catálogo — [Netflix](https://www.netflix.com/br/title/80211559) · consulta em 2026-11-28
 
+### O Beijo Assassino (1955)
+- Nenhuma oferta de streaming localizada no Brasil.
+- IMDb — 6,5/10
+- Direção — Stanley Kubrick
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://br.justwatch.com/br/filme/a-morte-passou-por-perto) · consulta em 2026-12-06
+- Crédito — Direção de Stanley Kubrick. [Fonte](https://stanleykubrick.de/en/filmography/)
+- Nota — [JustWatch Brasil, nota IMDb](https://br.justwatch.com/br/filme/a-morte-passou-por-perto) · consulta em 2026-12-06
+
+### A Espuma dos Dias (2013)
+- Belas Artes à La Carte (assinatura adicional).
+- IMDb — 6,5/10
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://br.justwatch.com/br/filme/a-espuma-dos-dias) · consulta em 2026-12-06
+- Crédito — Direção de Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+- Nota — [JustWatch Brasil, nota IMDb](https://br.justwatch.com/br/filme/a-espuma-dos-dias) · consulta em 2026-12-06
+
+### Por Favor Rebobine (2008)
+- Nenhuma oferta de streaming localizada no Brasil.
+- IMDb — 6,4/10
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/filme/rebobine-por-favor) · consulta em 2026-12-06
+- Crédito — Direção de Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+- Nota — [JustWatch Brasil, nota IMDb](https://www.justwatch.com/br/filme/rebobine-por-favor) · consulta em 2026-12-06
+
 ### Orion e o Escuro (2024)
 
 - Netflix (incluído na assinatura)
@@ -561,6 +705,24 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - #Luna-Elisa-Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/filme/orion-and-the-dark) · consulta em 2026-11-25
 
+### O Livro das Soluções (2023)
+- Aluguel ou compra na Apple TV Store.
+- IMDb — 6,1/10
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://br.justwatch.com/br/filme/the-book-of-solutions) · consulta em 2026-12-06
+- Crédito — Direção de Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+- Nota — [JustWatch Brasil, nota IMDb](https://br.justwatch.com/br/filme/the-book-of-solutions) · consulta em 2026-12-06
+
+### Medo e Desejo (1953)
+- NetMovies, Pluto TV e Plex (grátis com anúncios). Looke e Belas Artes à La Carte (assinaturas adicionais).
+- IMDb — 5,3/10
+- Direção — Stanley Kubrick
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://br.justwatch.com/br/filme/fear-and-desire) · consulta em 2026-12-06
+- Crédito — Direção de Stanley Kubrick. [Fonte](https://stanleykubrick.de/en/filmography/)
+- Nota — [JustWatch Brasil, nota IMDb](https://br.justwatch.com/br/filme/fear-and-desire) · consulta em 2026-12-06
+
 ### Megalópolis (2024)
 
 - Telecine pelo Prime Video (canal adicional). Aluguel na Apple TV Store ou Amazon Video.
@@ -568,6 +730,669 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Direção — Francis Ford Coppola
 - #Elisa-Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/filme/megalopolis-2024) · consulta em 2026-11-25
+
+### O Homem de Aço (2013)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Zack Snyder
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Christopher_Nolan_filmography) · consulta em 2026-12-06
+- Crédito — História de Christopher Nolan e David S. Goyer. [Fonte](https://en.wikipedia.org/wiki/Christopher_Nolan_filmography)
+
+### Doodlebug (1997)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Christopher Nolan
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Christopher_Nolan_filmography) · consulta em 2026-12-06
+- Crédito — Curta dirigido e escrito por Christopher Nolan. [Fonte](https://en.wikipedia.org/wiki/Christopher_Nolan_filmography)
+
+### Quay (2015)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Christopher Nolan
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Christopher_Nolan_filmography) · consulta em 2026-12-06
+- Crédito — Curta documental dirigido por Christopher Nolan. [Fonte](https://en.wikipedia.org/wiki/Christopher_Nolan_filmography)
+
+### Day of the Fight (1951)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Stanley Kubrick
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://stanleykubrick.de/en/filmography/) · consulta em 2026-12-06
+- Crédito — Direção de Stanley Kubrick. Curta documental. [Fonte](https://stanleykubrick.de/en/filmography/)
+
+### Flying Padre (1951)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Stanley Kubrick
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://stanleykubrick.de/en/filmography/) · consulta em 2026-12-06
+- Crédito — Direção de Stanley Kubrick. Curta documental. [Fonte](https://stanleykubrick.de/en/filmography/)
+
+### The Seafarers (1953)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Stanley Kubrick
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://stanleykubrick.de/en/filmography/) · consulta em 2026-12-06
+- Crédito — Direção de Stanley Kubrick. Curta documental. [Fonte](https://stanleykubrick.de/en/filmography/)
+
+### Sin City: A Cidade do Pecado (2005)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Robert Rodriguez e Frank Miller
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino) · consulta em 2026-12-06
+- Crédito — Quentin Tarantino dirigiu uma cena como convidado. [Fonte](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino)
+
+### Um Drink no Inferno (1996)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Robert Rodriguez
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino) · consulta em 2026-12-06
+- Crédito — Roteiro de Quentin Tarantino. [Fonte](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino)
+
+### Assassinos por Natureza (1994)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Oliver Stone
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino) · consulta em 2026-12-06
+- Crédito — História original de Quentin Tarantino; roteiro de David Veloz, Richard Rutowski e Oliver Stone. [Fonte](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino)
+
+### As Novas Aventuras de Cliff Booth (2026)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — David Fincher
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino) · consulta em 2026-12-06
+- Crédito — Roteiro de Quentin Tarantino. [Fonte](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino)
+
+### Plantão Médico (série, 1994)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michael Crichton e outros
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino) · consulta em 2026-12-06
+- Crédito — Quentin Tarantino dirigiu “Motherhood”, episódio da primeira temporada. [Fonte](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino)
+
+### CSI: Investigação Criminal (série, 2000)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Danny Cannon e outros
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino) · consulta em 2026-12-06
+- Crédito — Quentin Tarantino dirigiu o episódio duplo “Grave Danger”, na quinta temporada. [Fonte](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino)
+
+### Jackass - The Movie (2002)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Jeff Tremaine
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Spike Jonze é um dos roteiristas. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### Jackass 2.5: Sem Cortes (2007)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Jeff Tremaine
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Spike Jonze é um dos roteiristas. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### Jackass 3 (2010)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Jeff Tremaine
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Spike Jonze é um dos roteiristas. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### Jackass 3.5 (2011)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Jeff Tremaine
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Spike Jonze é um dos roteiristas. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### Jackass: Vovô Sem Vergonha (2013)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Jeff Tremaine
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Spike Jonze é um dos roteiristas. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### Jackass Presents: Bad Grandpa .5 (2014)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Jeff Tremaine
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Spike Jonze é um dos roteiristas. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### Jackass para Sempre (2022)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Jeff Tremaine
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Spike Jonze é um dos roteiristas e dirigiu a abertura. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### Jackass 4.5 (2022)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Jeff Tremaine
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Spike Jonze é um dos roteiristas. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### Jackass: Best and Last (2026)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Jeff Tremaine
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Spike Jonze é um dos roteiristas. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### How They Get There (1997)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Spike Jonze
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Spike Jonze. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### Torrance Rises (1999)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Spike Jonze
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Spike Jonze. Codireção com Lance Bangs. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### An Intimate Look Inside the Acting Process with Ice Cube (1999)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Spike Jonze
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Spike Jonze. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### We Were Once a Fairytale (2009)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Spike Jonze
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Spike Jonze. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### I’m Here (2010)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Spike Jonze
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Spike Jonze. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### The Vampire Attack (2010)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Spike Jonze
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Spike Jonze. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### Scenes from the Suburbs (2011)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Spike Jonze
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Spike Jonze. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### Mourir auprès de toi (2011)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Spike Jonze
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Spike Jonze. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### Amarillo by Morning (1998)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Spike Jonze
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Spike Jonze. Curta documental. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### What’s Up, Fatlip? (2002)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Spike Jonze
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Spike Jonze. Documentário. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### Tell Them Anything You Want: A Portrait of Maurice Sendak (2009)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Spike Jonze
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Spike Jonze. Documentário, codirigido com Lance Bangs. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### Sonhando Acordado (2006)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Direção de Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### O Besouro Verde (2011)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Direção de Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### The We and the I (2012)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Direção de Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### Microbe & Gasoline (2015)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Direção de Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### Maya, donne-moi un titre (2024)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Direção de Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### The Thorn in the Heart (2009)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Direção de Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### Is the Man Who Is Tall Happy? (2013)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Direção de Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### Tokyo! (2008)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry e outros
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Michel Gondry dirigiu o segmento “Interior Design”. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### La lettre (1998)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### Pecan Pie (2003)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### Haircut Mouse (2013)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### Détour (2017)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### A Dozen Eggs (2021)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### Get a Life (série, 1990)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Direção variada
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Charlie_Kaufman) · consulta em 2026-12-06
+- Crédito — Charlie Kaufman escreveu episódios da série. [Fonte](https://en.wikipedia.org/wiki/Charlie_Kaufman)
+
+### The Edge (série, 1992)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Direção variada
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Charlie_Kaufman) · consulta em 2026-12-06
+- Crédito — Charlie Kaufman escreveu episódios da série. [Fonte](https://en.wikipedia.org/wiki/Charlie_Kaufman)
+
+### The Trouble with Larry (série, 1993)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Direção variada
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Charlie_Kaufman) · consulta em 2026-12-06
+- Crédito — Charlie Kaufman escreveu episódios da série. [Fonte](https://en.wikipedia.org/wiki/Charlie_Kaufman)
+
+### The Dana Carvey Show (série, 1996)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Direção variada
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Charlie_Kaufman) · consulta em 2026-12-06
+- Crédito — Charlie Kaufman escreveu episódios da série. [Fonte](https://en.wikipedia.org/wiki/Charlie_Kaufman)
+
+### Ned and Stacey (série, 1995)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Direção variada
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Charlie_Kaufman) · consulta em 2026-12-06
+- Crédito — Charlie Kaufman escreveu episódios da série. [Fonte](https://en.wikipedia.org/wiki/Charlie_Kaufman)
+
+### Jackals & Fireflies (2023)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Charlie Kaufman
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Charlie_Kaufman) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Charlie Kaufman. [Fonte](https://en.wikipedia.org/wiki/Charlie_Kaufman)
+
+### How to Shoot a Ghost (2025)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Charlie Kaufman
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Charlie_Kaufman) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Charlie Kaufman. [Fonte](https://en.wikipedia.org/wiki/Charlie_Kaufman)
+
+### Junun (2015)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+
+### Cameron Winter at Carnegie Hall (2026)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+
+### The Dirk Diggler Story (1988)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+
+### Cigarettes & Coffee (1993)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+
+### Couch (2002)
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography) · consulta em 2026-12-06
+- Crédito — Direção de Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+
+### Grande Hotel (1995)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Allison Anders, Alexandre Rockwell, Robert Rodriguez e Quentin Tarantino
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino) · consulta em 2026-12-06
+- Crédito — Tarantino escreveu e dirigiu o segmento “The Man from Hollywood”. [Fonte](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino)
+
+### ANIMA (2019)
+
+- Netflix (incluído na assinatura).
+- IMDb — pendente
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://br.justwatch.com/br/filme/anima-2019) · consulta em 2026-12-06
+- Crédito — Curta musical dirigido por Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+
+### The Lost Chapter: Yuki’s Revenge (2025)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Quentin Tarantino
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino) · consulta em 2026-12-06
+- Crédito — Curta dirigido e escrito por Quentin Tarantino. [Fonte](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino)
+
+### Ciao, L.A. (1994)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Spike Jonze
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Spike_Jonze_filmography) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Spike Jonze. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
+
+### L’expédition fatale (1986)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### Jazzmosphère (1987)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### My Brother’s 24th Birthday (1988)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### Vingt p’tites tours (1989)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### One Day… (2001)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### I’ve Been Twelve Forever (2004)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### Ossamuch! – Kishu & Co (2004)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### Tiny (2004)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### Three Dead People (2004)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### Drumb and Drumber (2004)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### How to Blow Up a Helicopter (2008)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Michel Gondry
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Michel_Gondry) · consulta em 2026-12-06
+- Crédito — Curta documental dirigido por Michel Gondry. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
+
+### Flagpole Special (1998)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+
+### Production Assistant (1992)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography) · consulta em 2026-12-06
+- Crédito — Curta dirigido por Paul Thomas Anderson, lançado em 2012. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+
+### Blossoms and Blood (2003)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography) · consulta em 2026-12-06
+- Crédito — Curta de cenas de Embriagado de Amor, dirigido por Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+
+### 12 Scopitones (2003)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography) · consulta em 2026-12-06
+- Crédito — Curta de material de Embriagado de Amor, dirigido por Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+
+### Back Beyond (2013)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography) · consulta em 2026-12-06
+- Crédito — Curta de cenas de The Master, dirigido por Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+
+### Everything in This Dream (2015)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography) · consulta em 2026-12-06
+- Crédito — Curta de cenas de Vício Inerente, dirigido por Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+
+### Valentine (2017)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography) · consulta em 2026-12-06
+- Crédito — Curta de apresentação musical dirigido por Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
+
+### For the Hungry Boy (2018)
+
+- Disponibilidade no Brasil a confirmar.
+- IMDb — pendente
+- Direção — Paul Thomas Anderson
+- #Elisa-Tiago
+- Catálogo — [Filmografia; disponibilidade pendente](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography) · consulta em 2026-12-06
+- Crédito — Curta de cenas de Trama Fantasma, dirigido por Paul Thomas Anderson. [Fonte](https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography)
 
 ## Concluídos
 

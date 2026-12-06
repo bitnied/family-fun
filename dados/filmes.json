@@ -922,6 +922,549 @@
       "temporadas": 1,
       "temporadasFonte": "https://www.justwatch.com/br/serie/cowboy-bebop",
       "temporadasData": "2026-12-02"
+    },
+    "Batman - O Início (2005)": {
+      "motivo": "Direção e roteiro de Christopher Nolan.",
+      "tituloIngles": "Batman Begins",
+      "minutos": 140,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/batman-begins",
+      "idade": 10,
+      "idadeFonte": "https://www.justwatch.com/br/filme/batman-begins"
+    },
+    "O Cavaleiro das Trevas Ressurge (2012)": {
+      "motivo": "Direção e roteiro de Christopher Nolan.",
+      "tituloIngles": "The Dark Knight Rises",
+      "minutos": 165,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/batman-o-cavaleiro-das-trevas-ressurge",
+      "idade": 12,
+      "idadeFonte": "https://www.justwatch.com/br/filme/batman-o-cavaleiro-das-trevas-ressurge"
+    },
+    "O Homem de Aço (2013)": {
+      "motivo": "História de Christopher Nolan e David S. Goyer.",
+      "tituloIngles": "Man of Steel",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Christopher_Nolan_filmography"
+    },
+    "Doodlebug (1997)": {
+      "motivo": "Curta dirigido e escrito por Christopher Nolan.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Christopher_Nolan_filmography"
+    },
+    "Quay (2015)": {
+      "motivo": "Curta documental dirigido por Christopher Nolan.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Christopher_Nolan_filmography"
+    },
+    "Medo e Desejo (1953)": {
+      "motivo": "Direção de Stanley Kubrick.",
+      "tituloIngles": "Fear and Desire",
+      "minutos": 62,
+      "duracaoFonte": "https://br.justwatch.com/br/filme/fear-and-desire",
+      "idade": 12,
+      "idadeFonte": "https://br.justwatch.com/br/filme/fear-and-desire"
+    },
+    "O Beijo Assassino (1955)": {
+      "motivo": "Direção de Stanley Kubrick.",
+      "tituloIngles": "Killer’s Kiss",
+      "minutos": 68,
+      "duracaoFonte": "https://br.justwatch.com/br/filme/a-morte-passou-por-perto",
+      "idade": 12,
+      "idadeFonte": "https://br.justwatch.com/br/filme/a-morte-passou-por-perto"
+    },
+    "O Grande Golpe (1956)": {
+      "motivo": "Direção de Stanley Kubrick.",
+      "tituloIngles": "The Killing",
+      "minutos": 85,
+      "duracaoFonte": "https://br.justwatch.com/br/filme/o-grande-golpe-1956",
+      "idade": 12,
+      "idadeFonte": "https://br.justwatch.com/br/filme/o-grande-golpe-1956"
+    },
+    "Glória Feita de Sangue (1957)": {
+      "motivo": "Direção de Stanley Kubrick.",
+      "tituloIngles": "Paths of Glory",
+      "minutos": 88,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/gloria-feita-de-sangue",
+      "idade": 14,
+      "idadeFonte": "https://www.justwatch.com/br/filme/gloria-feita-de-sangue"
+    },
+    "Spartacus (1960)": {
+      "motivo": "Direção de Stanley Kubrick.",
+      "tituloIngles": "Spartacus",
+      "minutos": 197,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/spartacus",
+      "idade": 12,
+      "idadeFonte": "https://www.justwatch.com/br/filme/spartacus"
+    },
+    "Lolita (1962)": {
+      "motivo": "Direção de Stanley Kubrick.",
+      "tituloIngles": "Lolita",
+      "minutos": 152,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/lolita",
+      "idade": 12,
+      "idadeFonte": "https://www.justwatch.com/br/filme/lolita"
+    },
+    "Day of the Fight (1951)": {
+      "motivo": "Direção de Stanley Kubrick. Curta documental.",
+      "fonte": null,
+      "fonteCredito": "https://stanleykubrick.de/en/filmography/"
+    },
+    "Flying Padre (1951)": {
+      "motivo": "Direção de Stanley Kubrick. Curta documental.",
+      "fonte": null,
+      "fonteCredito": "https://stanleykubrick.de/en/filmography/"
+    },
+    "The Seafarers (1953)": {
+      "motivo": "Direção de Stanley Kubrick. Curta documental.",
+      "fonte": null,
+      "fonteCredito": "https://stanleykubrick.de/en/filmography/"
+    },
+    "Sin City: A Cidade do Pecado (2005)": {
+      "motivo": "Quentin Tarantino dirigiu uma cena como convidado.",
+      "tituloIngles": "Sin City",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino"
+    },
+    "Um Drink no Inferno (1996)": {
+      "motivo": "Roteiro de Quentin Tarantino.",
+      "tituloIngles": "From Dusk Till Dawn",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino"
+    },
+    "Assassinos por Natureza (1994)": {
+      "motivo": "História original de Quentin Tarantino; roteiro de David Veloz, Richard Rutowski e Oliver Stone.",
+      "tituloIngles": "Natural Born Killers",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino"
+    },
+    "As Novas Aventuras de Cliff Booth (2026)": {
+      "motivo": "Roteiro de Quentin Tarantino.",
+      "tituloIngles": "The Further Misadventures of Cliff Booth",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino"
+    },
+    "Plantão Médico (série, 1994)": {
+      "motivo": "Quentin Tarantino dirigiu “Motherhood”, episódio da primeira temporada.",
+      "tituloIngles": "ER",
+      "tipo": "serie",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino"
+    },
+    "CSI: Investigação Criminal (série, 2000)": {
+      "motivo": "Quentin Tarantino dirigiu o episódio duplo “Grave Danger”, na quinta temporada.",
+      "tituloIngles": "CSI: Crime Scene Investigation",
+      "tipo": "serie",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino"
+    },
+    "Jackass - The Movie (2002)": {
+      "motivo": "Spike Jonze é um dos roteiristas.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "Jackass 2: O Filme (2006)": {
+      "motivo": "Spike Jonze é um dos roteiristas.",
+      "minutos": 93,
+      "duracaoFonte": "https://br.justwatch.com/br/filme/jackass-2-o-filme"
+    },
+    "Jackass 2.5: Sem Cortes (2007)": {
+      "motivo": "Spike Jonze é um dos roteiristas.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "Jackass 3 (2010)": {
+      "motivo": "Spike Jonze é um dos roteiristas.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "Jackass 3.5 (2011)": {
+      "motivo": "Spike Jonze é um dos roteiristas.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "Jackass: Vovô Sem Vergonha (2013)": {
+      "motivo": "Spike Jonze é um dos roteiristas.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "Jackass Presents: Bad Grandpa .5 (2014)": {
+      "motivo": "Spike Jonze é um dos roteiristas.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "Jackass para Sempre (2022)": {
+      "motivo": "Spike Jonze é um dos roteiristas e dirigiu a abertura.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "Jackass 4.5 (2022)": {
+      "motivo": "Spike Jonze é um dos roteiristas.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "Jackass: Best and Last (2026)": {
+      "motivo": "Spike Jonze é um dos roteiristas.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "How They Get There (1997)": {
+      "motivo": "Direção de Spike Jonze.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "Torrance Rises (1999)": {
+      "motivo": "Direção de Spike Jonze. Codireção com Lance Bangs.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "An Intimate Look Inside the Acting Process with Ice Cube (1999)": {
+      "motivo": "Direção de Spike Jonze.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "We Were Once a Fairytale (2009)": {
+      "motivo": "Direção de Spike Jonze.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "I’m Here (2010)": {
+      "motivo": "Direção de Spike Jonze.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "The Vampire Attack (2010)": {
+      "motivo": "Direção de Spike Jonze.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "Scenes from the Suburbs (2011)": {
+      "motivo": "Direção de Spike Jonze.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "Mourir auprès de toi (2011)": {
+      "motivo": "Direção de Spike Jonze.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "Amarillo by Morning (1998)": {
+      "motivo": "Direção de Spike Jonze. Curta documental.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "What’s Up, Fatlip? (2002)": {
+      "motivo": "Direção de Spike Jonze. Documentário.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "Tell Them Anything You Want: A Portrait of Maurice Sendak (2009)": {
+      "motivo": "Direção de Spike Jonze. Documentário, codirigido com Lance Bangs.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "Sonhando Acordado (2006)": {
+      "motivo": "Direção de Michel Gondry.",
+      "tituloIngles": "The Science of Sleep",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "Por Favor Rebobine (2008)": {
+      "motivo": "Direção de Michel Gondry.",
+      "tituloIngles": "Be Kind Rewind",
+      "minutos": 102,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/rebobine-por-favor",
+      "idade": 0,
+      "idadeFonte": "https://www.justwatch.com/br/filme/rebobine-por-favor"
+    },
+    "O Besouro Verde (2011)": {
+      "motivo": "Direção de Michel Gondry.",
+      "tituloIngles": "The Green Hornet",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "The We and the I (2012)": {
+      "motivo": "Direção de Michel Gondry.",
+      "tituloIngles": "The We and the I",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "A Espuma dos Dias (2013)": {
+      "motivo": "Direção de Michel Gondry.",
+      "tituloIngles": "Mood Indigo",
+      "minutos": 131,
+      "duracaoFonte": "https://br.justwatch.com/br/filme/a-espuma-dos-dias",
+      "idade": 14,
+      "idadeFonte": "https://br.justwatch.com/br/filme/a-espuma-dos-dias"
+    },
+    "Microbe & Gasoline (2015)": {
+      "motivo": "Direção de Michel Gondry.",
+      "tituloIngles": "Microbe & Gasoline",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "O Livro das Soluções (2023)": {
+      "motivo": "Direção de Michel Gondry.",
+      "tituloIngles": "The Book of Solutions",
+      "minutos": 102,
+      "duracaoFonte": "https://br.justwatch.com/br/filme/the-book-of-solutions"
+    },
+    "Maya, donne-moi un titre (2024)": {
+      "motivo": "Direção de Michel Gondry.",
+      "tituloIngles": "Maya, Give Me a Title",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "Festa de Arromba (2005)": {
+      "motivo": "Direção de Michel Gondry.",
+      "tituloIngles": "Dave Chappelle’s Block Party",
+      "minutos": 100,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/festa-de-arromba"
+    },
+    "The Thorn in the Heart (2009)": {
+      "motivo": "Direção de Michel Gondry.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "Is the Man Who Is Tall Happy? (2013)": {
+      "motivo": "Direção de Michel Gondry.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "Tokyo! (2008)": {
+      "motivo": "Michel Gondry dirigiu o segmento “Interior Design”.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "La lettre (1998)": {
+      "motivo": "Curta dirigido por Michel Gondry.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "Pecan Pie (2003)": {
+      "motivo": "Curta dirigido por Michel Gondry.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "Haircut Mouse (2013)": {
+      "motivo": "Curta dirigido por Michel Gondry.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "Détour (2017)": {
+      "motivo": "Curta dirigido por Michel Gondry.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "A Dozen Eggs (2021)": {
+      "motivo": "Curta dirigido por Michel Gondry.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "Flight of the Conchords (série, 2007)": {
+      "motivo": "Michel Gondry dirigiu “Unnatural Love”, episódio da segunda temporada.",
+      "minutos": 27,
+      "duracaoFonte": "https://www.justwatch.com/br/serie/flight-of-the-conchords",
+      "idade": 16,
+      "idadeFonte": "https://www.justwatch.com/br/serie/flight-of-the-conchords",
+      "tipo": "serie",
+      "duracaoEscopo": "por episódio",
+      "temporadas": 2,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/flight-of-the-conchords",
+      "temporadasData": "2026-12-06"
+    },
+    "Kidding (série, 2018)": {
+      "motivo": "Michel Gondry dirigiu oito episódios da série.",
+      "minutos": 29,
+      "duracaoFonte": "https://www.justwatch.com/br/serie/kidding",
+      "idade": 14,
+      "idadeFonte": "https://www.justwatch.com/br/serie/kidding",
+      "tipo": "serie",
+      "duracaoEscopo": "por episódio",
+      "temporadas": 2,
+      "temporadasFonte": "https://www.justwatch.com/br/serie/kidding",
+      "temporadasData": "2026-12-06"
+    },
+    "Get a Life (série, 1990)": {
+      "motivo": "Charlie Kaufman escreveu episódios da série.",
+      "tipo": "serie",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Charlie_Kaufman"
+    },
+    "The Edge (série, 1992)": {
+      "motivo": "Charlie Kaufman escreveu episódios da série.",
+      "tipo": "serie",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Charlie_Kaufman"
+    },
+    "The Trouble with Larry (série, 1993)": {
+      "motivo": "Charlie Kaufman escreveu episódios da série.",
+      "tipo": "serie",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Charlie_Kaufman"
+    },
+    "The Dana Carvey Show (série, 1996)": {
+      "motivo": "Charlie Kaufman escreveu episódios da série.",
+      "tipo": "serie",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Charlie_Kaufman"
+    },
+    "Ned and Stacey (série, 1995)": {
+      "motivo": "Charlie Kaufman escreveu episódios da série.",
+      "tipo": "serie",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Charlie_Kaufman"
+    },
+    "Jackals & Fireflies (2023)": {
+      "motivo": "Curta dirigido por Charlie Kaufman.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Charlie_Kaufman"
+    },
+    "How to Shoot a Ghost (2025)": {
+      "motivo": "Curta dirigido por Charlie Kaufman.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Charlie_Kaufman"
+    },
+    "Passado Sangrento (1996)": {
+      "motivo": "Direção de Paul Thomas Anderson.",
+      "tituloIngles": "Hard Eight",
+      "minutos": 102,
+      "duracaoFonte": "https://br.justwatch.com/br/filme/hard-eight",
+      "idade": 14,
+      "idadeFonte": "https://br.justwatch.com/br/filme/hard-eight"
+    },
+    "The Master - O Mentor (2012)": {
+      "motivo": "Direção de Paul Thomas Anderson.",
+      "tituloIngles": "The Master",
+      "minutos": 137,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/o-mentor",
+      "idade": 14,
+      "idadeFonte": "https://www.justwatch.com/br/filme/o-mentor"
+    },
+    "Licorice Pizza (2021)": {
+      "motivo": "Direção de Paul Thomas Anderson.",
+      "tituloIngles": "Licorice Pizza",
+      "minutos": 133,
+      "duracaoFonte": "https://www.justwatch.com/br/filme/licorice-pizza",
+      "idade": 14,
+      "idadeFonte": "https://www.justwatch.com/br/filme/licorice-pizza"
+    },
+    "Junun (2015)": {
+      "motivo": "Direção de Paul Thomas Anderson.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography"
+    },
+    "Cameron Winter at Carnegie Hall (2026)": {
+      "motivo": "Direção de Paul Thomas Anderson.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography"
+    },
+    "The Dirk Diggler Story (1988)": {
+      "motivo": "Direção de Paul Thomas Anderson.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography"
+    },
+    "Cigarettes & Coffee (1993)": {
+      "motivo": "Direção de Paul Thomas Anderson.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography"
+    },
+    "Couch (2002)": {
+      "motivo": "Direção de Paul Thomas Anderson.",
+      "fonte": null,
+      "fonteCredito": "https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography"
+    },
+    "Grande Hotel (1995)": {
+      "motivo": "Tarantino escreveu e dirigiu o segmento “The Man from Hollywood”.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino"
+    },
+    "ANIMA (2019)": {
+      "motivo": "Curta musical dirigido por Paul Thomas Anderson.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography",
+      "minutos": 15,
+      "duracaoFonte": "https://br.justwatch.com/br/filme/anima-2019"
+    },
+    "The Lost Chapter: Yuki’s Revenge (2025)": {
+      "motivo": "Curta dirigido e escrito por Quentin Tarantino.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino"
+    },
+    "Ciao, L.A. (1994)": {
+      "motivo": "Curta dirigido por Spike Jonze.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Spike_Jonze_filmography"
+    },
+    "L’expédition fatale (1986)": {
+      "motivo": "Curta dirigido por Michel Gondry.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "Jazzmosphère (1987)": {
+      "motivo": "Curta dirigido por Michel Gondry.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "My Brother’s 24th Birthday (1988)": {
+      "motivo": "Curta dirigido por Michel Gondry.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "Vingt p’tites tours (1989)": {
+      "motivo": "Curta dirigido por Michel Gondry.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "One Day… (2001)": {
+      "motivo": "Curta dirigido por Michel Gondry.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "I’ve Been Twelve Forever (2004)": {
+      "motivo": "Curta dirigido por Michel Gondry.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "Ossamuch! – Kishu & Co (2004)": {
+      "motivo": "Curta dirigido por Michel Gondry.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "Tiny (2004)": {
+      "motivo": "Curta dirigido por Michel Gondry.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "Three Dead People (2004)": {
+      "motivo": "Curta dirigido por Michel Gondry.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "Drumb and Drumber (2004)": {
+      "motivo": "Curta dirigido por Michel Gondry.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "How to Blow Up a Helicopter (2008)": {
+      "motivo": "Curta documental dirigido por Michel Gondry.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Michel_Gondry"
+    },
+    "Flagpole Special (1998)": {
+      "motivo": "Curta dirigido por Paul Thomas Anderson.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography"
+    },
+    "Production Assistant (1992)": {
+      "motivo": "Curta dirigido por Paul Thomas Anderson, lançado em 2012.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography"
+    },
+    "Blossoms and Blood (2003)": {
+      "motivo": "Curta de cenas de Embriagado de Amor, dirigido por Paul Thomas Anderson.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography"
+    },
+    "12 Scopitones (2003)": {
+      "motivo": "Curta de material de Embriagado de Amor, dirigido por Paul Thomas Anderson.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography"
+    },
+    "Back Beyond (2013)": {
+      "motivo": "Curta de cenas de The Master, dirigido por Paul Thomas Anderson.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography"
+    },
+    "Everything in This Dream (2015)": {
+      "motivo": "Curta de cenas de Vício Inerente, dirigido por Paul Thomas Anderson.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography"
+    },
+    "Valentine (2017)": {
+      "motivo": "Curta de apresentação musical dirigido por Paul Thomas Anderson.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography"
+    },
+    "For the Hungry Boy (2018)": {
+      "motivo": "Curta de cenas de Trama Fantasma, dirigido por Paul Thomas Anderson.",
+      "fonteCredito": "https://en.wikipedia.org/wiki/Paul_Thomas_Anderson_filmography"
     }
   },
   "extras": [

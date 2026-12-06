@@ -184,7 +184,7 @@ function detalhesFilme(filme) {
       ${alternativo && alternativo !== titulo ? `<dt>Outro título</dt><dd>${escapar(alternativo)}</dd>` : ''}
       ${filme.acessibilidade ? `<dt>Acessibilidade</dt><dd>${escapar(filme.acessibilidade)}</dd>` : ''}
     </dl>
-    <p class="links">${link(youtube(`${filme.tituloIngles || filme.titulo} ${filme.ano} trailer`), 'Trailer no YouTube')}${link(filme.fonte, 'Onde assistir')}${link(filme.notaFonte, 'IMDb')}${link(filme.critica?.fonte, filme.critica?.nome || 'Crítica')}${link(filme.idadeFonte, 'Classificação')}</p>`;
+    <p class="links">${link(youtube(`${filme.tituloIngles || filme.titulo} ${filme.ano} trailer`), 'Trailer no YouTube')}${link(filme.fonte, 'Onde assistir')}${link(filme.fonteCredito, 'Créditos')}${link(filme.notaFonte, 'IMDb')}${link(filme.critica?.fonte, filme.critica?.nome || 'Crítica')}${link(filme.idadeFonte, 'Classificação')}</p>`;
 }
 
 /* ---------- Videogames ---------- */
