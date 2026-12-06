@@ -1,5 +1,11 @@
 # Histórico de atualizações
 
+## 2026-12-06
+
+- Filmografias de Christopher Nolan, Quentin Tarantino, Spike Jonze, Stanley Kubrick, Michel Gondry, Charlie Kaufman e Paul Thomas Anderson. Entraram 103 obras entre longas, curtas, documentários, montagens e séries. Nas séries com participação pontual, a ficha indica o crédito.
+- Notas e durações cruzadas com os [dados públicos do IMDb](https://developer.imdb.com/non-commercial-datasets/). Links de crédito, lojas, festivais e ofertas brasileiras ficam nas fichas. Curtas de circulação limitada e materiais de arquivo seguem na lista quando identificados.
+- Das novas obras, 58 ficaram com disponibilidade no Brasil a confirmar e 16 com nota pendente. A ficha de A Odisseia foi atualizada para compra digital.
+
 ## 2026-12-02
 
 - **Revisão de usabilidade** do site, a pedido da família: as três seções abrem direto no catálogo, com cards compactos (nota, título, dados e selo de acesso), filtros recolhíveis, listas de vistos, jogados e lidos marcadas no aparelho, botão Sortear e um único campo de busca tolerante a erros de digitação. A seção “Para hoje” e o campo “Filtrar este catálogo” saíram. As decisões estão em [AGENTS.md](AGENTS.md).
