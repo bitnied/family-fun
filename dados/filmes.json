@@ -1645,6 +1645,259 @@
       "tituloIngles": "How to Shoot a Ghost",
       "idade": 16,
       "idadeFonte": "https://mostra.org/filmes/como-fotografar-um-fantasma"
+    },
+    "Planeta Terra II (2016)": {
+      "tipo": "serie",
+      "tituloIngles": "Planet Earth II",
+      "idade": 10,
+      "minutos": 50,
+      "temporadas": 1,
+      "climas": [
+        "aventura"
+      ],
+      "temas": [
+        "animais",
+        "vida selvagem",
+        "documentário",
+        "habitats",
+        "iguanas"
+      ],
+      "motivo": "Dos bichos que vivem em ilhas aos que se adaptaram às cidades, cada episódio muda de habitat. Há perseguições entre predadores e presas.",
+      "idadeFonte": "https://www.justwatch.com/br/serie/planet-earth-ii",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/planet-earth-ii",
+      "fonteCredito": "https://www.bbcearth.com/news/snakes-and-iguanas-as-wed-never-seen-them-before",
+      "temporadasFonte": "https://www.justwatch.com/br/serie/planet-earth-ii",
+      "temporadasData": "2026-12-10"
+    },
+    "Nosso Planeta (2019)": {
+      "tipo": "serie",
+      "tituloIngles": "Our Planet",
+      "idade": 10,
+      "minutos": 50,
+      "temporadas": 2,
+      "duracaoEscopo": "T1E1",
+      "climas": [
+        "aventura",
+        "emocionante"
+      ],
+      "temas": [
+        "animais",
+        "vida selvagem",
+        "documentário",
+        "pinguins",
+        "migração",
+        "conservação"
+      ],
+      "motivo": "Pinguins, ursos-polares e animais migratórios ajudam a entender como cada espécie depende do lugar onde vive. Há cenas de predação e de animais em perigo.",
+      "idadeFonte": "https://www.netflix.com/br/title/80049832",
+      "duracaoFonte": "https://www.netflix.com/br/title/80049832",
+      "fonteCredito": "https://www.imdb.com/title/tt9253866/fullcredits/",
+      "temporadasFonte": "https://www.netflix.com/br/title/80049832",
+      "temporadasData": "2026-12-10"
+    },
+    "Pequenas Maravilhas (2020)": {
+      "tipo": "serie",
+      "tituloIngles": "Tiny World",
+      "idade": 10,
+      "minutos": 33,
+      "temporadas": 2,
+      "duracaoEscopo": "T1E6",
+      "temporadasFonte": "https://www.justwatch.com/br/serie/tiny-world",
+      "climas": [
+        "aventura",
+        "inventivo"
+      ],
+      "temas": [
+        "animais",
+        "vida selvagem",
+        "documentário",
+        "animais pequenos",
+        "jardim",
+        "recife"
+      ],
+      "acessibilidade": "Áudio em português do Brasil com audiodescrição.",
+      "motivo": "As câmeras mostram de perto o que geralmente passa despercebido. O episódio “Jardim” transforma um quintal em lugar de exploração.",
+      "idadeFonte": "https://tv.apple.com/br/show/pequenas-maravilhas/umc.cmc.1sid6bqjoez4sxonuulq12af7",
+      "duracaoFonte": "https://tv.apple.com/br/show/pequenas-maravilhas/umc.cmc.1sid6bqjoez4sxonuulq12af7",
+      "fonteCredito": "https://coolmusicltd.com/wp-content/uploads/2025/07/Benjamin-Wallfisch-.pdf#page=6",
+      "temporadasData": "2026-12-10"
+    },
+    "Ilhas Selvagens (2023)": {
+      "tipo": "serie",
+      "tituloIngles": "Wild Isles",
+      "idade": 12,
+      "minutos": 58,
+      "temporadas": 1,
+      "climas": [
+        "aventura"
+      ],
+      "temas": [
+        "animais",
+        "vida selvagem",
+        "documentário",
+        "castores",
+        "orcas",
+        "aves",
+        "focas"
+      ],
+      "acessibilidade": "Áudio e legendas em português do Brasil.",
+      "motivo": "Castores, orcas e aves mostram a variedade de animais das ilhas britânicas. A classificação varia por episódio no Prime Video. “Nossas ilhas preciosas” é Livre, e “Oceano” é 12 anos.",
+      "idadeFonte": "https://www.primevideo.com/-/pt/detail/0P8LLZ41N3WFD3Y6VEPWVC72MX?tr=br",
+      "duracaoFonte": "https://www.primevideo.com/-/pt/detail/0P8LLZ41N3WFD3Y6VEPWVC72MX?tr=br",
+      "fonteCredito": "https://www.justwatch.com/br/serie/wild-isles/temporada-1",
+      "temporadasFonte": "https://www.primevideo.com/-/pt/detail/0P8LLZ41N3WFD3Y6VEPWVC72MX?tr=br",
+      "temporadasData": "2026-12-10"
+    },
+    "A Vida Secreta dos Animais (2024)": {
+      "tipo": "serie",
+      "tituloIngles": "The Secret Lives of Animals",
+      "idade": 10,
+      "minutos": 30,
+      "temporadas": 1,
+      "duracaoEscopo": "T1E2",
+      "climas": [
+        "inventivo",
+        "aventura"
+      ],
+      "temas": [
+        "animais",
+        "vida selvagem",
+        "documentário",
+        "filhotes",
+        "chimpanzés",
+        "suricatos"
+      ],
+      "acessibilidade": "Áudio em português do Brasil com audiodescrição.",
+      "motivo": "Em “Criando uma Família”, uma chimpanzé usa gravetos para conseguir comida para os filhotes e suricatos se ajudam para escapar do perigo.",
+      "idadeFonte": "https://tv.apple.com/br/show/a-vida-secreta-dos-animais/umc.cmc.2o8al5w2z01dnm4f9aw11d2w7",
+      "duracaoFonte": "https://tv.apple.com/br/show/a-vida-secreta-dos-animais/umc.cmc.2o8al5w2z01dnm4f9aw11d2w7",
+      "fonteCredito": "https://www.imdb.com/title/tt34555672/fullcredits/",
+      "temporadasFonte": "https://tv.apple.com/br/show/a-vida-secreta-dos-animais/umc.cmc.2o8al5w2z01dnm4f9aw11d2w7",
+      "temporadasData": "2026-12-10"
+    },
+    "A Vida em Cores com David Attenborough (2021)": {
+      "tipo": "serie",
+      "tituloIngles": "Life in Color with David Attenborough",
+      "idade": 0,
+      "minutos": 49,
+      "temporadas": 1,
+      "duracaoEscopo": "T1E1",
+      "climas": [
+        "leve",
+        "inventivo"
+      ],
+      "temas": [
+        "animais",
+        "vida selvagem",
+        "documentário",
+        "camuflagem",
+        "cores",
+        "aves",
+        "borboletas"
+      ],
+      "motivo": "Câmeras especiais mostram cores que nossos olhos não percebem e ajudam a descobrir os truques de camuflagem dos bichos.",
+      "idadeFonte": "https://www.netflix.com/br/title/81036559",
+      "duracaoFonte": "https://www.netflix.com/br/title/81036559",
+      "fonteCredito": "https://www.classification.gov.au/titles/david-attenboroughs-life-colour",
+      "temporadasFonte": "https://www.netflix.com/br/title/81036559",
+      "temporadasData": "2026-12-10"
+    },
+    "Dança dos Pássaros (2019)": {
+      "tipo": "filme",
+      "tituloIngles": "Dancing with the Birds",
+      "idade": 0,
+      "minutos": 51,
+      "duracaoFonte": "https://br.justwatch.com/br/filme/dancing-with-the-birds",
+      "climas": [
+        "leve",
+        "inventivo"
+      ],
+      "temas": [
+        "animais",
+        "vida selvagem",
+        "documentário",
+        "aves",
+        "pássaros"
+      ],
+      "motivo": "Pássaros reais exibem penas coloridas, dançam e até preparam o chão para impressionar um par. É uma sessão curta e divertida.",
+      "idadeFonte": "https://www.netflix.com/br/title/80186796",
+      "fonteCredito": "https://media.netflix.com/en/only-on-netflix/80186796"
+    },
+    "Selvagens por Natureza (2025)": {
+      "tipo": "serie",
+      "tituloIngles": "Born to Be Wild",
+      "idade": 10,
+      "minutos": 37,
+      "temporadas": 1,
+      "duracaoEscopo": "T1E1",
+      "climas": [
+        "aventura",
+        "emocionante"
+      ],
+      "temas": [
+        "animais",
+        "vida selvagem",
+        "documentário",
+        "filhotes",
+        "resgate",
+        "elefantes",
+        "pinguins"
+      ],
+      "acessibilidade": "Áudio em inglês e legendas em português do Brasil.",
+      "motivo": "Cada episódio acompanha um filhote resgatado ou nascido em um programa de conservação. Há um elefantinho, um pinguim e dois guepardos, entre outros.",
+      "idadeFonte": "https://tv.apple.com/br/show/selvagens-por-natureza/umc.cmc.5sgng9umkaa6mylh0k5kqsepp",
+      "duracaoFonte": "https://tv.apple.com/br/show/selvagens-por-natureza/umc.cmc.5sgng9umkaa6mylh0k5kqsepp",
+      "fonteCredito": "https://www.imdb.com/title/tt28445317/fullcredits/",
+      "temporadasFonte": "https://tv.apple.com/br/show/selvagens-por-natureza/umc.cmc.5sgng9umkaa6mylh0k5kqsepp",
+      "temporadasData": "2026-12-10"
+    },
+    "Professor Polvo (2020)": {
+      "tipo": "filme",
+      "tituloIngles": "My Octopus Teacher",
+      "idade": 0,
+      "minutos": 85,
+      "duracaoFonte": "https://www.bbfc.co.uk/release/my-octopus-teacher-q29sbgvjdglvbjpwwc01mjg1otm",
+      "climas": [
+        "emocionante"
+      ],
+      "temas": [
+        "animais",
+        "vida selvagem",
+        "documentário",
+        "oceano",
+        "polvos",
+        "vida marinha"
+      ],
+      "motivo": "Um mergulhador volta à mesma floresta submarina para observar um polvo. Para a Luna, é uma chance de acompanhar de perto como um único animal aprende e se esconde.",
+      "idadeFonte": "https://www.netflix.com/br/title/81045007",
+      "fonteCredito": "https://media.netflix.com/en/only-on-netflix/81045007"
+    },
+    "Filhotes Selvagens (2022)": {
+      "tipo": "serie",
+      "tituloIngles": "Wild Babies",
+      "idade": 10,
+      "minutos": 34,
+      "temporadas": 1,
+      "duracaoEscopo": "T1E1",
+      "climas": [
+        "aventura",
+        "emocionante"
+      ],
+      "temas": [
+        "animais",
+        "vida selvagem",
+        "documentário",
+        "filhotes",
+        "leões",
+        "elefantes",
+        "pinguins"
+      ],
+      "motivo": "Leõezinhos, elefantinhos e pinguins dão os primeiros passos na natureza. O foco está nos filhotes e em como aprendem ao lado da família.",
+      "idadeFonte": "https://www.netflix.com/br/title/81170676",
+      "duracaoFonte": "https://www.netflix.com/br/title/81170676",
+      "fonteCredito": "https://theemmys.tv/wp-content/uploads/2023/05/Daytime-Nominations-with-Credits-2023-05-10-1700.pdf#page=55",
+      "temporadasFonte": "https://www.netflix.com/br/title/81170676",
+      "temporadasData": "2026-12-10"
     }
   },
   "extras": [

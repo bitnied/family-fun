@@ -39,7 +39,7 @@ function ordenarFilmes(a, b, ordem, desempate = () => 0) {
 
 function relevanciaFilme(filme, texto) {
   return pontuarBusca(texto, [filme.titulo, filme.tituloIngles, filme.tituloOriginal],
-    [filme.direcao, filme.ano, filme.streaming, ...(filme.climas || [])]);
+    [filme.direcao, filme.ano, filme.streaming, ...(filme.climas || []), ...(filme.temas || [])]);
 }
 
 export function separarFilmes(dados, estado) {
@@ -58,7 +58,7 @@ export function separarFilmes(dados, estado) {
   const pontuar = (filme) => {
     const posicao = ordem.indexOf(filme.titulo);
     const curadoria = posicao < 0 ? 0 : 24 - 2 * posicao;
-    const aderencia = gostos.filter((gosto) => filme.climas?.includes(gosto)).length;
+    const aderencia = gostos.filter((gosto) => filme.climas?.includes(gosto) || filme.temas?.includes(gosto)).length;
     const etiqueta = filme.pessoas.length === pessoas.length && filme.pessoas.every((id) => pessoas.includes(id));
     return curadoria + 4 * aderencia + 5 * etiqueta + 9 * semCusto(filme.acesso) + (filme.nota || 0);
   };

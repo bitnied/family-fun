@@ -8,6 +8,15 @@ Os títulos para assistir seguem a nota do IMDb em ordem decrescente. Use as has
 
 Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Matrix Revolutions** e **De Volta para o Futuro → De Volta para o Futuro II → De Volta para o Futuro III**. Confira a classificação de cada filme na ficha.
 
+### Planeta Terra II (2016)
+
+- HBO Max (incluído na assinatura)
+- IMDb — 9,4/10
+- Direção — Elizabeth White, Fredi Devas e outros
+- #Luna-Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/serie/planet-earth-ii) · consulta em 2026-12-10
+- Nota — [IMDb](https://www.imdb.com/title/tt5491994/) · consulta em 2026-12-10
+
 ### Família Soprano (1999)
 
 - HBO Max (incluído na assinatura)
@@ -23,6 +32,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Direção — Francis Ford Coppola
 - #Elisa-Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/filme/o-poderoso-chefao) · consulta em 2026-11-25
+
+### Nosso Planeta (2019)
+
+- Netflix (incluído na assinatura)
+- IMDb — 9,2/10
+- Direção — Sophie Lanfear, Hugh Pearson e outros
+- #Luna-Elisa-Tiago
+- Catálogo — [Netflix](https://www.netflix.com/br/title/80049832) · consulta em 2026-12-10
+- Nota — [IMDb](https://www.imdb.com/title/tt9253866/) · consulta em 2026-12-10
 
 ### Irmão do Jorel (2014)
 
@@ -48,6 +66,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Direção — Shinichirō Watanabe
 - #Elisa-Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/serie/cowboy-bebop) · consulta em 2026-11-25
+
+### Pequenas Maravilhas (2020)
+
+- Apple TV (incluído na assinatura)
+- IMDb — 8,8/10
+- Direção — Alex Ranken, Ed Watkins e outros
+- #Luna-Elisa-Tiago
+- Catálogo — [Apple TV](https://tv.apple.com/br/show/pequenas-maravilhas/umc.cmc.1sid6bqjoez4sxonuulq12af7) · consulta em 2026-12-10
+- Nota — [IMDb](https://www.imdb.com/title/tt13007904/) · consulta em 2026-12-10
 
 ### Os Bons Companheiros (1990)
 
@@ -82,6 +109,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Direção — Joe Bennett e outros
 - #Elisa-Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/serie/scavengers-reign) · consulta em 2026-11-25
+
+### Ilhas Selvagens (2023)
+
+- Prime Video (incluído na assinatura)
+- IMDb — 8,6/10
+- Direção — Gisle Sverdrup, Nicholas Gates e outros
+- #Luna-Elisa-Tiago
+- Catálogo — [Prime Video](https://www.primevideo.com/-/pt/detail/0P8LLZ41N3WFD3Y6VEPWVC72MX?tr=br) · consulta em 2026-12-10
+- Nota — [IMDb](https://www.imdb.com/title/tt23844450/) · consulta em 2026-12-10
 
 ### O Ensaio (2022)
 
@@ -145,6 +181,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Crédito — Direção de Stanley Kubrick. [Fonte](https://stanleykubrick.de/en/filmography/)
 - Nota — [IMDb](https://www.imdb.com/title/tt0050825/) · consulta em 2026-12-06
 
+### A Vida Secreta dos Animais (2024)
+
+- Apple TV (incluído na assinatura)
+- IMDb — 8,4/10
+- Direção — Will Foster-Grundy e outros
+- #Luna-Elisa-Tiago
+- Catálogo — [Apple TV](https://tv.apple.com/br/show/a-vida-secreta-dos-animais/umc.cmc.2o8al5w2z01dnm4f9aw11d2w7) · consulta em 2026-12-10
+- Nota — [IMDb](https://www.imdb.com/title/tt34555672/) · consulta em 2026-12-10
+
 ### Devoradores de Estrelas (2026)
 
 - Prime Video (incluído na assinatura)
@@ -178,6 +223,33 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/filme/batman-begins) · consulta em 2026-12-06
 - Crédito — Direção e roteiro de Christopher Nolan. [Fonte](https://en.wikipedia.org/wiki/Christopher_Nolan_filmography)
 - Nota — [IMDb](https://www.imdb.com/title/tt0372784/) · consulta em 2026-12-06
+
+### A Vida em Cores com David Attenborough (2021)
+
+- Netflix (incluído na assinatura)
+- IMDb — 8,2/10
+- Direção — Bridget Appleby, Adam Geiger e outros
+- #Luna-Elisa-Tiago
+- Catálogo — [Netflix](https://www.netflix.com/br/title/81036559) · consulta em 2026-12-10
+- Nota — [IMDb](https://www.imdb.com/title/tt11053426/) · consulta em 2026-12-10
+
+### Dança dos Pássaros (2019)
+
+- Netflix (incluído na assinatura)
+- IMDb — 8,2/10
+- Direção — Huw Cordey
+- #Luna-Elisa-Tiago
+- Catálogo — [Netflix](https://www.netflix.com/br/title/80186796) · consulta em 2026-12-10
+- Nota — [IMDb](https://www.imdb.com/title/tt11101698/) · consulta em 2026-12-10
+
+### Selvagens por Natureza (2025)
+
+- Apple TV (incluído na assinatura)
+- IMDb — 8,2/10
+- Direção — Tom Barton-Humphreys, Stephanie Holt e outros
+- #Luna-Elisa-Tiago
+- Catálogo — [Apple TV](https://tv.apple.com/br/show/selvagens-por-natureza/umc.cmc.5sgng9umkaa6mylh0k5kqsepp) · consulta em 2026-12-10
+- Nota — [IMDb](https://www.imdb.com/title/tt28445317/) · consulta em 2026-12-10
 
 ### O Segredo de Widow’s Bay (2026)
 
@@ -219,6 +291,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - #Elisa-Tiago
 - Crédito — Charlie Kaufman escreveu episódios da série. [Fonte](https://en.wikipedia.org/wiki/Charlie_Kaufman)
 - Nota — [IMDb](https://www.imdb.com/title/tt0098802/) · consulta em 2026-12-06
+
+### Professor Polvo (2020)
+
+- Netflix (incluído na assinatura)
+- IMDb — 8,1/10
+- Direção — Pippa Ehrlich e James Reed
+- #Luna-Elisa-Tiago
+- Catálogo — [Netflix](https://www.netflix.com/br/title/81045007) · consulta em 2026-12-10
+- Nota — [IMDb](https://www.imdb.com/title/tt12888462/) · consulta em 2026-12-10
 
 ### Perdido em Marte (2015)
 
@@ -454,6 +535,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - #Elisa-Tiago
 - Crédito — Direção de Spike Jonze. [Fonte](https://en.wikipedia.org/wiki/Spike_Jonze_filmography)
 - Nota — [IMDb](https://www.imdb.com/title/tt1571404/) · consulta em 2026-12-06
+
+### Filhotes Selvagens (2022)
+
+- Netflix (incluído na assinatura)
+- IMDb — 7,7/10
+- Direção — Gemma Brandt e Sally Cryer
+- #Luna-Elisa-Tiago
+- Catálogo — [Netflix](https://www.netflix.com/br/title/81170676) · consulta em 2026-12-10
+- Nota — [IMDb](https://www.imdb.com/title/tt19398016/) · consulta em 2026-12-10
 
 ### Uma Batalha Após a Outra (2025)
 
