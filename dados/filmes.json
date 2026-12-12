@@ -1898,6 +1898,313 @@
       "fonteCredito": "https://theemmys.tv/wp-content/uploads/2023/05/Daytime-Nominations-with-Credits-2023-05-10-1700.pdf#page=55",
       "temporadasFonte": "https://www.netflix.com/br/title/81170676",
       "temporadasData": "2026-12-10"
+    },
+    "Planeta Azul II (2017)": {
+      "tipo": "serie",
+      "tituloIngles": "Blue Planet II",
+      "idade": 0,
+      "minutos": 58,
+      "temporadas": 1,
+      "climas": [
+        "aventura",
+        "emocionante"
+      ],
+      "temas": [
+        "educativo",
+        "ciências",
+        "biologia",
+        "oceanos",
+        "animais",
+        "vida selvagem",
+        "documentário"
+      ],
+      "motivo": "Explora a vida nos oceanos, dos recifes de coral às profundezas, com imagens raras e descobertas de biologia marinha.",
+      "idadeFonte": "https://www.justwatch.com/br/serie/planeta-azul-ii",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/planeta-azul-ii",
+      "temporadasFonte": "https://www.justwatch.com/br/serie/planeta-azul-ii",
+      "temporadasData": "2026-12-12"
+    },
+    "A História do Universo (2010)": {
+      "tipo": "serie",
+      "tituloIngles": "How the Universe Works",
+      "idade": 0,
+      "minutos": 43,
+      "temporadas": 11,
+      "climas": [
+        "inventivo",
+        "aventura"
+      ],
+      "temas": [
+        "educativo",
+        "ciências",
+        "astronomia",
+        "espaço",
+        "física",
+        "universo",
+        "documentário",
+        "como funciona o universo"
+      ],
+      "motivo": "Também conhecida como Como Funciona o Universo. Explica planetas, estrelas, buracos negros e física espacial de forma visual e acessível para assistir em família.",
+      "idadeFonte": "https://www.justwatch.com/br/serie/como-funciona-o-universo",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/como-funciona-o-universo",
+      "temporadasFonte": "https://www.justwatch.com/br/serie/como-funciona-o-universo",
+      "temporadasData": "2026-12-12"
+    },
+    "O Lab da Emily (2020)": {
+      "tipo": "serie",
+      "tituloIngles": "Emily’s Wonder Lab",
+      "idade": 0,
+      "minutos": 13,
+      "temporadas": 1,
+      "climas": [
+        "leve",
+        "inventivo"
+      ],
+      "temas": [
+        "educativo",
+        "ciências",
+        "experimentos",
+        "química",
+        "física",
+        "engenharia",
+        "tecnologia"
+      ],
+      "motivo": "Episódios curtos com experimentos práticos de química e física que dão vontade de testar em casa.",
+      "idadeFonte": "https://www.netflix.com/br/title/81099602",
+      "duracaoFonte": "https://www.netflix.com/br/title/81099602",
+      "temporadasFonte": "https://www.netflix.com/br/title/81099602",
+      "temporadasData": "2026-12-12"
+    },
+    "Pergunte aos StoryBots (2016)": {
+      "tipo": "serie",
+      "tituloIngles": "Ask the StoryBots",
+      "idade": 0,
+      "minutos": 23,
+      "temporadas": 3,
+      "climas": [
+        "leve",
+        "inventivo"
+      ],
+      "temas": [
+        "educativo",
+        "ciências",
+        "tecnologia",
+        "computadores",
+        "lógica",
+        "matemática",
+        "espaço",
+        "animação"
+      ],
+      "motivo": "Apesar do visual mais infantil, traz explicações muito claras sobre como computadores funcionam, eletricidade, números, gravidade e DNA.",
+      "idadeFonte": "https://www.netflix.com/br/title/80107729",
+      "duracaoFonte": "https://www.netflix.com/br/title/80107729",
+      "temporadasFonte": "https://www.netflix.com/br/title/80107729",
+      "temporadasData": "2026-12-12"
+    },
+    "Planeta Pré-Histórico (2022)": {
+      "tipo": "serie",
+      "tituloIngles": "Prehistoric Planet",
+      "idade": 0,
+      "minutos": 41,
+      "temporadas": 3,
+      "climas": [
+        "aventura",
+        "emocionante"
+      ],
+      "temas": [
+        "educativo",
+        "história",
+        "história natural",
+        "paleontologia",
+        "dinossauros",
+        "animais",
+        "ciências",
+        "documentário"
+      ],
+      "motivo": "Une paleontologia atualizada e visual fotorrealista para recriar dinossauros e a Era do Gelo como um documentário de natureza.",
+      "idadeFonte": "https://tv.apple.com/br/show/planeta-pre-historico/umc.cmc.4rhcgv15frmozacjqz3bxrs66",
+      "duracaoFonte": "https://tv.apple.com/br/show/planeta-pre-historico/umc.cmc.4rhcgv15frmozacjqz3bxrs66",
+      "temporadasFonte": "https://tv.apple.com/br/show/planeta-pre-historico/umc.cmc.4rhcgv15frmozacjqz3bxrs66",
+      "temporadasData": "2026-12-12"
+    },
+    "Noite na Terra em Cores (2020)": {
+      "tipo": "serie",
+      "tituloIngles": "Earth at Night in Color",
+      "idade": 10,
+      "minutos": 29,
+      "temporadas": 2,
+      "climas": [
+        "aventura",
+        "inventivo"
+      ],
+      "temas": [
+        "educativo",
+        "ciências",
+        "biologia",
+        "tecnologia",
+        "animais",
+        "vida selvagem",
+        "documentário",
+        "a terra à noite em cores"
+      ],
+      "motivo": "Câmeras de altíssima sensibilidade revelam como os animais vivem à noite em cores vivas, unindo tecnologia de filmagem e biologia. Classificação TV-PG na Apple TV.",
+      "idadeFonte": "https://tv.apple.com/br/show/noite-na-terra-em-cores/umc.cmc.25g8f4a1x0cuzw05sqt0e37z7",
+      "duracaoFonte": "https://tv.apple.com/br/show/noite-na-terra-em-cores/umc.cmc.25g8f4a1x0cuzw05sqt0e37z7",
+      "temporadasFonte": "https://tv.apple.com/br/show/noite-na-terra-em-cores/umc.cmc.25g8f4a1x0cuzw05sqt0e37z7",
+      "temporadasData": "2026-12-12"
+    },
+    "Eu e o Universo (2018)": {
+      "tipo": "serie",
+      "tituloIngles": "Brainchild",
+      "idade": 0,
+      "minutos": 24,
+      "temporadas": 1,
+      "climas": [
+        "leve",
+        "inventivo"
+      ],
+      "temas": [
+        "educativo",
+        "ciências",
+        "tecnologia",
+        "espaço",
+        "lógica",
+        "cérebro",
+        "experimentos"
+      ],
+      "motivo": "Feita sob medida para pré-adolescentes: explica ciência do cotidiano, cérebro, espaço, germes, redes sociais e método científico com humor e ritmo ágil.",
+      "idadeFonte": "https://www.netflix.com/br/title/80231331",
+      "duracaoFonte": "https://www.netflix.com/br/title/80231331",
+      "temporadasFonte": "https://www.netflix.com/br/title/80231331",
+      "temporadasData": "2026-12-12"
+    },
+    "A Vida no Nosso Planeta (2023)": {
+      "tipo": "serie",
+      "tituloIngles": "Life on Our Planet",
+      "idade": 10,
+      "minutos": 48,
+      "temporadas": 1,
+      "climas": [
+        "aventura",
+        "emocionante"
+      ],
+      "temas": [
+        "educativo",
+        "história",
+        "história natural",
+        "ciências",
+        "evolução",
+        "geologia",
+        "dinossauros",
+        "animais",
+        "documentário"
+      ],
+      "motivo": "Percorre bilhões de anos de história natural, evolução e mudanças geológicas na Terra, conectando espécies pré-históricas aos animais atuais.",
+      "idadeFonte": "https://www.netflix.com/br/title/81062955",
+      "duracaoFonte": "https://www.netflix.com/br/title/81062955",
+      "temporadasFonte": "https://www.netflix.com/br/title/81062955",
+      "temporadasData": "2026-12-12"
+    },
+    "Nossos Oceanos (2024)": {
+      "tipo": "serie",
+      "tituloIngles": "Our Oceans",
+      "idade": 0,
+      "minutos": 60,
+      "temporadas": 1,
+      "climas": [
+        "aventura",
+        "leve"
+      ],
+      "temas": [
+        "educativo",
+        "ciências",
+        "biologia",
+        "geografia",
+        "oceanos",
+        "animais",
+        "vida selvagem",
+        "documentário"
+      ],
+      "motivo": "Explora os cinco oceanos do planeta, as correntes marítimas e as adaptações surpreendentes da fauna marinha.",
+      "idadeFonte": "https://www.netflix.com/br/title/81206129",
+      "duracaoFonte": "https://www.netflix.com/br/title/81206129",
+      "temporadasFonte": "https://www.netflix.com/br/title/81206129",
+      "temporadasData": "2026-12-12"
+    },
+    "Grandes Animais (2023)": {
+      "tipo": "serie",
+      "tituloIngles": "Big Beasts",
+      "idade": 10,
+      "minutos": 29,
+      "temporadas": 1,
+      "climas": [
+        "aventura"
+      ],
+      "temas": [
+        "educativo",
+        "ciências",
+        "biologia",
+        "animais",
+        "vida selvagem",
+        "documentário",
+        "grandes feras"
+      ],
+      "motivo": "Também conhecida como Grandes Feras. Mostra como o tamanho extremo molda a biologia e a sobrevivência dos maiores animais da Terra. Classificação TV-PG na Apple TV.",
+      "idadeFonte": "https://www.justwatch.com/br/serie/big-beasts",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/big-beasts",
+      "temporadasFonte": "https://www.justwatch.com/br/serie/big-beasts",
+      "temporadasData": "2026-12-12"
+    },
+    "Carmen Sandiego (2019)": {
+      "tipo": "serie",
+      "tituloIngles": "Carmen Sandiego",
+      "idade": 0,
+      "minutos": 24,
+      "temporadas": 4,
+      "climas": [
+        "aventura",
+        "leve",
+        "inventivo"
+      ],
+      "temas": [
+        "educativo",
+        "geografia",
+        "história",
+        "culturas",
+        "países",
+        "animação"
+      ],
+      "motivo": "Aventura animada em que cada episódio se passa em um país diferente e ensina geografia, capitais, culturas e fatos históricos de forma divertida.",
+      "idadeFonte": "https://www.netflix.com/br/title/80167821",
+      "duracaoFonte": "https://www.netflix.com/br/title/80167821",
+      "temporadasFonte": "https://www.netflix.com/br/title/80167821",
+      "temporadasData": "2026-12-12"
+    },
+    "Isto é Ciência com Mark Rober (2023)": {
+      "tipo": "serie",
+      "tituloIngles": "This Is Mark Rober",
+      "idade": 0,
+      "minutos": 42,
+      "temporadas": 1,
+      "climas": [
+        "inventivo",
+        "leve"
+      ],
+      "temas": [
+        "educativo",
+        "engenharia",
+        "tecnologia",
+        "robótica",
+        "ciências",
+        "física",
+        "experimentos",
+        "invenções"
+      ],
+      "motivo": "Ex-engenheiro da NASA mostra os bastidores científicos e de engenharia por trás de invenções criativas e experimentos em grande escala.",
+      "idadeFonte": "https://www.justwatch.com/br/serie/this-is-mark-rober",
+      "duracaoFonte": "https://www.justwatch.com/br/serie/this-is-mark-rober",
+      "temporadasFonte": "https://www.justwatch.com/br/serie/this-is-mark-rober",
+      "temporadasData": "2026-12-12"
     }
   },
   "extras": [

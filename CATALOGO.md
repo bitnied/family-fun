@@ -17,6 +17,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/serie/planet-earth-ii) · consulta em 2026-12-10
 - Nota — [IMDb](https://www.imdb.com/title/tt5491994/) · consulta em 2026-12-10
 
+### Planeta Azul II (2017)
+
+- HBO Max (incluído na assinatura)
+- IMDb — 9,3/10
+- Direção — James Honeyborne, Mark Brownlow e outros
+- #Luna-Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/serie/planeta-azul-ii) · consulta em 2026-12-12
+- Nota — [IMDb](https://www.imdb.com/title/tt6769208/) · consulta em 2026-12-12
+
 ### Família Soprano (1999)
 
 - HBO Max (incluído na assinatura)
@@ -66,6 +75,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Direção — Shinichirō Watanabe
 - #Elisa-Tiago
 - Catálogo — [Fonte](https://www.justwatch.com/br/serie/cowboy-bebop) · consulta em 2026-11-25
+
+### A História do Universo (2010)
+
+- HBO Max (incluído na assinatura)
+- IMDb — 8,9/10
+- Direção — Mark Bridge, Paul O’Connor e outros
+- #Luna-Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/serie/como-funciona-o-universo) · consulta em 2026-12-12
+- Nota — [IMDb](https://www.imdb.com/title/tt1832668/) · consulta em 2026-12-12
 
 ### Pequenas Maravilhas (2020)
 
@@ -145,6 +163,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Crédito — Michel Gondry dirigiu “Unnatural Love”, episódio da segunda temporada. [Fonte](https://en.wikipedia.org/wiki/Michel_Gondry)
 - Nota — [IMDb](https://www.imdb.com/title/tt0863046/) · consulta em 2026-12-06
 
+### O Lab da Emily (2020)
+
+- Netflix (incluído na assinatura)
+- IMDb — 8,5/10
+- Direção — Sarah Fox
+- #Luna-Elisa-Tiago
+- Catálogo — [Netflix](https://www.netflix.com/br/title/81099602) · consulta em 2026-12-12
+- Nota — [IMDb](https://www.imdb.com/title/tt10687464/) · consulta em 2026-12-12
+
 ### Homem-Aranha: No Aranhaverso (2018)
 
 - Disney+ (incluído na assinatura) ou Universal+ pelo Prime Video (canal adicional)
@@ -189,6 +216,24 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - #Luna-Elisa-Tiago
 - Catálogo — [Apple TV](https://tv.apple.com/br/show/a-vida-secreta-dos-animais/umc.cmc.2o8al5w2z01dnm4f9aw11d2w7) · consulta em 2026-12-10
 - Nota — [IMDb](https://www.imdb.com/title/tt34555672/) · consulta em 2026-12-10
+
+### Pergunte aos StoryBots (2016)
+
+- Netflix (incluído na assinatura)
+- IMDb — 8,4/10
+- Direção — Evan Spiridellis e Gregg Spiridellis
+- #Luna-Elisa-Tiago
+- Catálogo — [Netflix](https://www.netflix.com/br/title/80107729) · consulta em 2026-12-12
+- Nota — [IMDb](https://www.imdb.com/title/tt5899268/) · consulta em 2026-12-12
+
+### Planeta Pré-Histórico (2022)
+
+- Apple TV (incluído na assinatura)
+- IMDb — 8,4/10
+- Direção — Adam Valdez, Andrew R. Jones e outros
+- #Luna-Elisa-Tiago
+- Catálogo — [Apple TV](https://tv.apple.com/br/show/planeta-pre-historico/umc.cmc.4rhcgv15frmozacjqz3bxrs66) · consulta em 2026-12-12
+- Nota — [IMDb](https://www.imdb.com/title/tt10324164/) · consulta em 2026-12-12
 
 ### Devoradores de Estrelas (2026)
 
@@ -251,6 +296,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Catálogo — [Apple TV](https://tv.apple.com/br/show/selvagens-por-natureza/umc.cmc.5sgng9umkaa6mylh0k5kqsepp) · consulta em 2026-12-10
 - Nota — [IMDb](https://www.imdb.com/title/tt28445317/) · consulta em 2026-12-10
 
+### Noite na Terra em Cores (2020)
+
+- Apple TV (incluído na assinatura)
+- IMDb — 8,2/10
+- Direção — Simon Muriel, Tom Payne e outros
+- #Luna-Elisa-Tiago
+- Catálogo — [Apple TV](https://tv.apple.com/br/show/noite-na-terra-em-cores/umc.cmc.25g8f4a1x0cuzw05sqt0e37z7) · consulta em 2026-12-12
+- Nota — [IMDb](https://www.imdb.com/title/tt13008036/) · consulta em 2026-12-12
+
 ### O Segredo de Widow’s Bay (2026)
 
 - Apple TV (incluído na assinatura)
@@ -301,6 +355,33 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Catálogo — [Netflix](https://www.netflix.com/br/title/81045007) · consulta em 2026-12-10
 - Nota — [IMDb](https://www.imdb.com/title/tt12888462/) · consulta em 2026-12-10
 
+### Eu e o Universo (2018)
+
+- Netflix (incluído na assinatura)
+- IMDb — 8,1/10
+- Direção — Adam “Tex” Davis e Jerry Kolber
+- #Luna-Elisa-Tiago
+- Catálogo — [Netflix](https://www.netflix.com/br/title/80231331) · consulta em 2026-12-12
+- Nota — [IMDb](https://www.imdb.com/title/tt9203042/) · consulta em 2026-12-12
+
+### A Vida no Nosso Planeta (2023)
+
+- Netflix (incluído na assinatura)
+- IMDb — 8,1/10
+- Direção — Adam Chapman, Sophie Lanfear e outros
+- #Luna-Elisa-Tiago
+- Catálogo — [Netflix](https://www.netflix.com/br/title/81062955) · consulta em 2026-12-12
+- Nota — [IMDb](https://www.imdb.com/title/tt23181388/) · consulta em 2026-12-12
+
+### Nossos Oceanos (2024)
+
+- Netflix (incluído na assinatura)
+- IMDb — 8,1/10
+- Direção — Abraham Joffe, Nick Lyon e outros
+- #Luna-Elisa-Tiago
+- Catálogo — [Netflix](https://www.netflix.com/br/title/81206129) · consulta em 2026-12-12
+- Nota — [IMDb](https://www.imdb.com/title/tt23181400/) · consulta em 2026-12-12
+
 ### Perdido em Marte (2015)
 
 - Disney+ (incluído na assinatura)
@@ -336,6 +417,15 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Catálogo — [Fonte da oferta](https://www.justwatch.com/br/filme/sin-city) · consulta em 2026-12-06
 - Crédito — Quentin Tarantino dirigiu uma cena como convidado. [Fonte](https://en.wikipedia.org/wiki/List_of_works_by_Quentin_Tarantino)
 - Nota — [IMDb](https://www.imdb.com/title/tt0401792/) · consulta em 2026-12-06
+
+### Grandes Animais (2023)
+
+- Apple TV (incluído na assinatura)
+- IMDb — 8,0/10
+- Direção — Ed Watkins, Robert Wilcox e outros
+- #Luna-Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/serie/big-beasts) · consulta em 2026-12-12
+- Nota — [IMDb](https://www.imdb.com/title/tt27371495/) · consulta em 2026-12-12
 
 ### Boogie Nights: Prazer sem Limites (1997)
 
@@ -410,6 +500,23 @@ Para Tiago e Luna, a ordem das trilogias é **Matrix → Matrix Reloaded → Mat
 - Catálogo — [Fonte da oferta](https://www.justwatch.com/br/filme/tell-them-anything-you-want-a-portrait-of-maurice-sendak) · consulta em 2026-12-06
 - Crédito — Documentário codirigido por Spike Jonze e Lance Bangs. [Fonte](https://isotopefilms.com/pressbooks/tellthemanythingyouwant.pdf)
 - Nota — [IMDb](https://www.imdb.com/title/tt1509268/) · consulta em 2026-12-06
+
+### Carmen Sandiego (2019)
+
+- Netflix (incluído na assinatura)
+- IMDb — 7,9/10
+- Direção — Duane Capizzi
+- #Luna-Elisa-Tiago
+- Catálogo — [Netflix](https://www.netflix.com/br/title/80167821) · consulta em 2026-12-12
+- Nota — [IMDb](https://www.imdb.com/title/tt7042146/) · consulta em 2026-12-12
+
+### Isto é Ciência com Mark Rober (2023)
+
+- HBO Max (incluído na assinatura)
+- IMDb — 7,9/10
+- Direção — Mark Rober e equipe
+- #Luna-Elisa-Tiago
+- Catálogo — [JustWatch Brasil](https://www.justwatch.com/br/serie/this-is-mark-rober) · consulta em 2026-12-12
 
 ### Dunkirk (2017)
 
