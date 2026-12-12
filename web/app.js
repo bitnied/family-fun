@@ -39,6 +39,8 @@ const campoBusca = $('#termo-busca');
 const botaoLimpar = $('#limpar-busca');
 const aviso = $('#aviso');
 const dialogo = $('#configuracoes');
+const confirmacao = $('#confirmacao');
+let acaoConfirmacao = null;
 
 const padrao = {
   filmes: () => ({ pessoas: new Set(), gratis: false, restringirIdade: false, aba: 'companhia', busca: '', tipo: '', servico: '', tempo: 0, ordenacao: 'imdb', clima: '' }),
@@ -548,6 +550,31 @@ function avisar(texto, desfazer) {
   avisoTimer = setTimeout(() => { aviso.hidden = true; }, 6000);
 }
 
+function textoConfirmacao(secao, bruto) {
+  if (secao === 'filmes' && bruto.tipo === 'serie') {
+    return { titulo: 'Marcar série como vista?', subtitulo: 'A série será retirada da lista.', botao: 'Marcar como vista' };
+  }
+  if (secao === 'filmes') {
+    return { titulo: 'Marcar filme como visto?', subtitulo: 'O filme será retirado da lista.', botao: 'Marcar como visto' };
+  }
+  if (secao === 'jogos') {
+    return { titulo: 'Marcar jogo como jogado?', subtitulo: 'O jogo será retirado da lista.', botao: 'Marcar como jogado' };
+  }
+  return { titulo: 'Marcar livro como lido?', subtitulo: 'O livro será retirado da lista.', botao: 'Marcar como lido' };
+}
+
+function pedirConfirmacao(secao, bruto, aoConfirmar) {
+  const { titulo, subtitulo, botao } = textoConfirmacao(secao, bruto);
+  const resumo = secoes[secao].resumo(bruto);
+  $('#titulo-confirmacao').textContent = titulo;
+  $('#subtitulo-confirmacao').textContent = subtitulo;
+  $('#item-confirmacao').textContent = resumo.ano ? `${resumo.titulo} (${resumo.ano})` : resumo.titulo;
+  $('#aceitar-confirmacao').textContent = botao;
+  acaoConfirmacao = aoConfirmar;
+  confirmacao.showModal();
+  $('#cancelar-confirmacao').focus();
+}
+
 function gravarMarca(chave, valor) {
   if (valor) marcas[chave] = valor;
   else delete marcas[chave];
@@ -565,6 +592,15 @@ function marcar(chave) {
   avisar(s.feito ? `“${titulo}” saiu de ${abas[1]}.` : `“${titulo}” marcado como ${feito}.`, () => gravarMarca(chave, anterior));
 }
 
+function solicitarMarcacao(chave) {
+  const item = registro.get(chave);
+  if (!item) return;
+  if (situacao(item.secao, item.bruto).feito) return marcar(chave);
+  pedirConfirmacao(item.secao, item.bruto, () => {
+    if (registro.has(chave)) marcar(chave);
+  });
+}
+
 function marcarTemporadas(chave, vistas) {
   const { secao, bruto } = registro.get(chave);
   const titulo = secoes[secao].resumo(bruto).titulo;
@@ -575,6 +611,19 @@ function marcarTemporadas(chave, vistas) {
   const texto = !vistas ? (antes.fixo ? `“${titulo}” saiu de Vistos.` : `“${titulo}”: nenhuma temporada vista.`)
     : `“${titulo}”: ${vistas === 1 ? 'temporada 1 vista' : `temporadas ${faixa(vistas)} vistas`}${depois.total ? ` (de ${depois.total})` : ''}.${depois.feito ? '' : ' Continua em Para assistir.'}`;
   avisar(texto, () => gravarMarca(chave, anterior));
+}
+
+function solicitarTemporadas(chave, vistas) {
+  const item = registro.get(chave);
+  if (!item) return;
+  const antes = situacao(item.secao, item.bruto);
+  const vaiConcluir = Boolean(vistas && !(antes.total && vistas < antes.total));
+  if (!antes.feito && vaiConcluir) {
+    return pedirConfirmacao(item.secao, item.bruto, () => {
+      if (registro.has(chave)) marcarTemporadas(chave, vistas);
+    });
+  }
+  marcarTemporadas(chave, vistas);
 }
 
 function abrirTemporadas(artigo) {
@@ -622,9 +671,9 @@ elementos.addEventListener('click', (event) => {
   const { action, value } = botao.dataset;
   const artigo = botao.closest('.item');
   if (action === 'abrir') return alternarDetalhes(artigo);
-  if (action === 'marcar') return marcar(artigo.dataset.key);
+  if (action === 'marcar') return solicitarMarcacao(artigo.dataset.key);
   if (action === 'temporadas') return abrirTemporadas(artigo);
-  if (action === 'temporada') return marcarTemporadas(artigo.dataset.key, Number(value));
+  if (action === 'temporada') return solicitarTemporadas(artigo.dataset.key, Number(value));
   const estado = estados[pagina];
   if (action === 'sortear') return sortear();
   if (action === 'mais') {
@@ -736,6 +785,18 @@ function mostrarConfiguracoes() {
       <button type="button" class="button" id="limpar-marcas" ${total ? '' : 'disabled'}>Apagar marcações</button>
     </div>`;
 }
+$('#cancelar-confirmacao').addEventListener('click', () => confirmacao.close());
+$('#aceitar-confirmacao').addEventListener('click', () => {
+  const acao = acaoConfirmacao;
+  acaoConfirmacao = null;
+  confirmacao.close();
+  acao?.();
+});
+confirmacao.addEventListener('click', (event) => {
+  if (event.target === confirmacao) confirmacao.close();
+});
+confirmacao.addEventListener('close', () => { acaoConfirmacao = null; });
+
 $('#abrir-configuracoes').addEventListener('click', () => {
   mostrarConfiguracoes();
   dialogo.showModal();

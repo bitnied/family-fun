@@ -163,6 +163,11 @@ dialog h3 { margin: 1.2rem 0 .2rem; font-size: 1rem; }
 .field select { min-height: 44px; background: #151522; border: 1px solid var(--line); border-radius: 9px; padding: .5rem .7rem; font-size: 1rem; color: var(--text); }
 .settings-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .7rem; }
 .settings-footer { display: flex; justify-content: flex-end; margin-top: 1.2rem; }
+.confirm-dialog { width: min(410px, 100% - 1.6rem); padding: 1.25rem; }
+.confirm-dialog h2 { margin: 0; font-size: 1.2rem; line-height: 1.25; letter-spacing: -.02em; }
+.confirm-subtitle { margin: .45rem 0 0; color: var(--muted); font-size: .95rem; }
+.confirm-item { margin: .85rem 0 0; padding: .55rem .75rem; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-raised); font-weight: 680; font-size: .94rem; overflow-wrap: anywhere; }
+.confirm-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .5rem; margin-top: 1.15rem; }
 .site-footer { margin-top: 2rem; border-top: 1px solid var(--line); padding-block: 1.1rem; color: var(--muted); font-size: .88rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; }
 .footer-brand { color: var(--text); font-weight: 700; }
 
