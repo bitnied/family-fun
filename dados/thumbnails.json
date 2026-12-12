@@ -1,0 +1,2555 @@
+{
+  "consultadoEm": "2026-12-12",
+  "filmes": {
+    "2001-uma-odisseia-no-espaco-1968": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNjU0NDFkMTQtZWY5OS00MmZhLTg3Y2QtZmJhMzMzMWYyYjc2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "500-dias-com-ela-2009": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTk5MjM4OTU1OV5BMl5BanBnXkFtZTcwODkzNDIzMw@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-casa-do-dragao-2022": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOWU2ZDA0M2EtNWEyYy00MWUwLWI4NjAtYzkxMDFjYzZkNGFiXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-chegada-2016": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTExMzU0ODcxNDheQTJeQWpwZ15BbWU4MDE1OTI4MzAy._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-dozen-eggs-2021": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMmYwM2U5ZmItZGRkMi00ODQ5LWFjZTEtZDkzNDllM2JmZTY2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-espuma-dos-dias-2013": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTExYzhiZDgtMGI3Yi00ZjdkLWIwZTgtMTEzOGZiNDAxOGZhXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-familia-mitchell-e-a-revolta-das-maquinas-2021": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNzAyOWNiMjAtNWUzMi00ZDk1LWE5NzYtNDUzMWE1Y2M0NDM2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-fuga-das-galinhas-2000": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZGViZmJjMTQtNDk3NC00NjQ4LTg0ODItYWI3MjY3YmUwMjczXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-lista-de-schindler-1993": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNjM1ZDQxYWUtMzQyZS00MTE1LWJmZGYtNGUyNTdlYjM3ZmVmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-maldicao-2023": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTZjMDgzYzktZDUxNi00ZWVhLWI1Y2UtZTlhZWQ2NDk3ZTg1XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-malta-e-eu-2012": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNTEzMDk3NDk0Nl5BMl5BanBnXkFtZTcwOTU1OTEyOQ@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-morte-do-demonio-2013": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjkwODM5ZWUtMjI2Ni00Y2RiLWJkNDYtZWQ2ZTRhMjI1N2FmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-odisseia-2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNTcyNmJlZmQtNDUwYy00NDBjLTg1NGQtYTY2Y2UxMWM3NmI1XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-origem-2010": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-prova-de-morte-2007": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjRlOTM0OTktZTBjNi00ZjZiLWJkMzktMmU2ZDBkMTQxN2FmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-viagem-de-chihiro-2001": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNTEyNmEwOWUtYzkyOC00ZTQ4LTllZmUtMjk0Y2YwOGUzYjRiXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-vida-de-brian-1979": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNDMzY2E4NjEtMTJiZC00Y2UzLWFiM2MtZWVhNTg5OGQxNjk1XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-vida-em-cores-com-david-attenborough-2021": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMzA1ZDBkOGQtOWNhOS00MTViLTkxZTktYmIwNDc2NDQwZTUzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "a-vida-secreta-dos-animais-2024": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDcwZTAxNDktZmIyYy00YmQ0LTlhYjQtMjQ0MDFjZGFkMTI1XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "adaptacao-2002": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMmQ1MWMxZjEtNmNmYi00ZGFhLWExZDItODcwNzlmZjg0YzNlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "adolescencia-2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNGY1YjBiNzMtYWZhNC00OWViLWE0MzItNjc4YzczOGNiM2I0XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "aftersun-2022": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZWU5Y2MyZjQtNGVjYi00ZDRkLTk1MGYtYmNlMzI0MTFmNDU2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "amarillo-by-morning-1998": {
+      "url": "https://m.media-amazon.com/images/M/MV5BODM0Njc0MDg3N15BMl5BanBnXkFtZTcwOTUxMjQyMQ@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "amnesia-2000": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMGQ3Y2Q4NjktN2E4Ny00Y2Q2LTliZDUtZTNiNjRhY2I0NGIyXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "amor-a-queima-roupa-1993": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYzQ5OGMwMDAtMzcyOS00YTA4LWEwM2MtOTA1MDZjZGEyYmI1XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "an-intimate-look-inside-the-acting-process-with-ice-cube-1999": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOTk5MDkxNjYtZWM3MS00YTViLTk5NTItMDczNzU3M2JiMTdlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "anatomia-de-uma-queda-2023": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTk3MjFkZmQtMThiYi00N2JhLTk2YzItZTE5ZGUxZTIyZDVkXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "andor-2022": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNGI2MTJjMjUtMTJhOC00YTY2LTg1NjUtMTdmMjg4YTk2YjM5XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "anima-2019": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTZmZmMzZDctZjk2Ny00YmMzLThhZWMtMTFmYTgzZWUxNWNlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "anomalisa-2015": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTQ3NDQyODg1MV5BMl5BanBnXkFtZTgwMDQxNjQ0NzE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "apertem-os-cintos-o-piloto-sumiu-1980": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNGMxMDRhMjItMDNlZi00MDIzLWE5MDQtODljMDQ3MWM1Y2E4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "arcane-2021": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjA2NzhlMDItNWRmZC00MzRjLWE3ZjAtZjBlZDAwOWY2ODdjXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "as-bicicletas-de-belleville-2003": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNGJhNjk2NjctZDdlOC00ZjUxLTljNGItMjI5MTBlZDc1NjViXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "as-novas-desventuras-de-cliff-booth-2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMDgzOWExNGMtOWVhNy00ZGVlLTg1MDQtODA4NWFjOTM5MzE1XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "assassinos-por-natureza-1994": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjFhNDg0MzctYzQwZC00MzRmLTg1ODQtOTc1NjFlY2QzZmU5XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "atlanta-2016": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMDAzMDdkZmEtN2QxMi00NGQ2LTg3MTEtYTBlMmNmYmJjOTc1XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "avatar-a-lenda-de-aang-2005": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMDMwMThjYWYtY2Q2OS00OGM2LTlkODQtNDJlZTZmMjAyYmFhXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "barry-2018": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYzdlYWZkNjQtMWYwNi00YjNkLTljYjgtZjRhMmQ2YTQ1MWQ0XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "barry-lyndon-1975": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNmM2MGQ5Y2UtYzA3ZC00ZDJlLTkwNDYtMjBmZGExZDJiN2RlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "bastardos-inglorios-2009": {
+      "url": "https://m.media-amazon.com/images/M/MV5BODZhMWJlNjYtNDExNC00MTIzLTllM2ItOGQ2NGVjNDQ3MzkzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "batman-o-cavaleiro-das-trevas-2008": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "batman-o-inicio-2005": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMzA2NDQzZDEtNDU5Ni00YTlkLTg2OWEtYmQwM2Y1YTBjMjFjXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "beastie-boys-story-2020": {
+      "url": "https://m.media-amazon.com/images/M/MV5BY2M4MDYwYTEtNWY1OC00N2U3LWFmNzQtNWM1NTRhZmEwMjEwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "better-call-saul-2015": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTAxOTQ0MjUzMzJeQTJeQWpwZ15BbWU4MDY0NTAxNzMx._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "bingo-o-rei-das-manhas-2017": {
+      "url": "https://m.media-amazon.com/images/M/MV5BY2U1NjVmY2ItNTViOS00NDUwLWI1MjktNzg3NDhkMjU2ZDEwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "birdman-ou-a-inesperada-virtude-da-ignorancia-2014": {
+      "url": "https://m.media-amazon.com/images/M/MV5BODAzNDMxMzAxOV5BMl5BanBnXkFtZTgwMDMxMjA4MjE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "blade-runner-2049-2017": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNzA1Njg4NzYxOV5BMl5BanBnXkFtZTgwODk5NjU3MzI@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "blossoms-and-blood-2003": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYmZjNTMzM2EtNGJhZC00NmFhLWExZWQtODlkMWM1MDJlYmNlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "bluey-2018": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYWU1YmQzMjEtMDNjOS00MGIyLWExY2ItZDAzNmU5NWViMGZmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "bojack-horseman-2014": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZmMwMDlkNTEtMmQzZS00ODQ0LWJlZmItOTgwYWMwZGM4MzFiXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "boogie-nights-prazer-sem-limites-1997": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOTFmZmE4OTMtNDYxNi00MmZmLThlYjktMmExMzMwY2YzOTFiXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "breaking-bad-2008": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMzU5ZGYzNmQtMTdhYy00OGRiLTg0NmQtYjVjNzliZTg1ZGE4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "brilho-eterno-de-uma-mente-sem-lembrancas-2004": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTY4NzcwODg3Nl5BMl5BanBnXkFtZTcwNTEwOTMyMw@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "bugonia-2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNzIzNWQxMjEtZmQ3MS00OTk2LWFlZjktZDUyYWRkM2M3NWVlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "caes-de-aluguel-1992": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMmMzYjg4NDctYWY0Mi00OGViLWIzMTMtYWNlZGY5ZDJmYjk3XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "cameron-winter-at-carnegie-hall-2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjEzMTQxYTItMDljNy00NDIzLTk1YWQtNDcwZmVkZDZkZDUyXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "chernobyl-2019": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNzU0OTI4YTQtNGQ1ZS00ZjA4LTg3MTMtZjkyZWNjN2RiZDJmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "ciao-l-a-1994": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYmNiNDNkZWUtOGU4MS00N2QwLTgzNzUtNjJiMmNhM2E5NGI3XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "cidade-dos-sonhos-2001": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNjliY2UwMjQtYjVlNi00NzExLTg1MDMtMjE2OTYwYjI0NTcxXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "cigarettes-coffee-1993": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMDIxZWE5YTAtOTI5Zi00NWU4LTlmYWUtNDVkMjUwZTRmMWQzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "clube-da-luta-1999": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOTgyOGQ1NDItNGU3Ny00MjU3LTg2YWEtNmEyYjBiMjI1Y2M5XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "como-fotografar-um-fantasma-2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZWFjMWQ2ZmUtMWM5Zi00Y2YxLTlhMWItOGZkNDY5YjNkZWQ2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "como-treinar-o-seu-dragao-2010": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjA5NDQyMjc2NF5BMl5BanBnXkFtZTcwMjg5ODcyMw@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "comportamento-apropriado-2014": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTQzMzQ5MTE2OV5BMl5BanBnXkFtZTgwOTQ3ODI2MzE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "confissoes-de-uma-mente-perigosa-2002": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZjI1NDZhNDgtNjgyNS00YzJjLWJjNzctZjk3ZmZlMWNlYWI2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "contatos-imediatos-do-terceiro-grau-1977": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjM1NjE5NjQxN15BMl5BanBnXkFtZTgwMjYzMzQxMDE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "corra-que-a-policia-vem-ai-1988": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZTI5N2I1MjAtNTc0Yy00ZDIyLThkZTctMGQ5NTBhNjIwMWQ0XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "couch-2002": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYWRjMWUyNGItNWI1YS00NjNiLTlhMzgtMDYxZDhlMzJkOTAxXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "cowboy-bebop-1998": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTU3ZTdiOGQtYmYwYy00OGM5LThmNjMtZGJmNTVlZjk1ZmEyXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "csi-crime-sob-investigacao-serie-2000": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDljMTA5YjgtODg2OS00YTAxLWI5NjktNTcxNmFjMWViNmEzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "danca-dos-passaros-2019": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNTUyYzc0ZTAtOTgwYS00YWM0LWFlMDctZGM4YTJkMTI2NTYyXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "dark-2017": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTUzNjQ2MTY5NV5BMl5BanBnXkFtZTgwOTAzNTQxNDM@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "day-of-the-fight-1951": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZWFjODFjMzYtMWI5Ni00NjIwLThiNWYtNDkyOTUzNGI1OGE4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "de-olhos-bem-fechados-1999": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZTQ0MmM5MDAtYmYyZS00MzlmLTlhZTAtZDJlZWY5ZTZkZjZmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "de-volta-para-o-futuro-1985": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZmM3ZjE0NzctNjBiOC00MDZmLTgzMTUtNGVlOWFlOTNiZDJiXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "de-volta-para-o-futuro-ii-1989": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTNlOTRmOTEtMTAyMi00NjFiLTk3NDMtNWI0YzA3ZTZlYjZiXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "de-volta-para-o-futuro-iii-1990": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNTNkNzJmY2MtOGNjYi00NDJmLWIyZTQtNmFmMGQ5M2VlOTI0XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "desculpe-te-incomodar-2018": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjA3ZTYwMzctZTM2ZS00MTllLWE5YzYtOTBjZGRlOTNkODVlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "detour-2017": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjM0MDdiMWEtMWNkMS00NzlmLWEwOTAtYzVhODljYzg0ZGZjXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "devoradores-de-estrelas-2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNTkwNzJiYTctNzI3NC00NjE1LTlhYjktY2Q5MTdmMWFmNzcxXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "dia-d-2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDVkYjkxMzMtZjEzYS00N2ZmLTg1YzQtN2NiNmQwYTkxNzhiXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "divertida-mente-2-2024": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYWY3MDE2Y2UtOTE3Zi00MGUzLTg2MTItZjE1ZWVkMGVlODRmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "divertida-mente-2015": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOTgxMDQwMDk0OF5BMl5BanBnXkFtZTgwNjU5OTg2NDE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "django-livre-2012": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjIyNTQ5NjQ1OV5BMl5BanBnXkFtZTcwODg1MDU4OA@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "donnie-darko-2001": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMWE3NTYzZmEtM2U5MS00MDZhLTk2ZTQtZTgzNjg0ZGQ5ZjM0XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "doodlebug-1997": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNGYyMmIwNzYtMzU5Ni00NjkzLWI2ZTYtNzAzZTViNTUxMDI0XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "dr-fantastico-1964": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjFjYzBlOTktMTI2OS00ZWVhLTgxMDUtNzAwODY2NmI3YTAzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "duna-2021": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNWIyNmU5MGYtZDZmNi00ZjAwLWJlYjgtZTc0ZGIxMDE4ZGYwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "duna-parte-dois-2024": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "dunkirk-2017": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTE0Mjg4MTMwMDZeQTJeQWpwZ15BbWU4MDAwMDQ1ODAy._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "e-t-o-extraterrestre-1982": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTNhNmY0YWMtMTczYi00MTA0LThhMmUtMTIxYzE0Y2QwMzRlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "ela-2013": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjA1Nzk0OTM2OF5BMl5BanBnXkFtZTgwNjU2NjEwMDE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "elio-2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOWE5ZDMyMWEtOTZjMi00YzFhLWE4OTEtNDc3MDMzZjFmMmIzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "em-ritmo-de-fuga-2017": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjM3MjQ1MzkxNl5BMl5BanBnXkFtZTgwODk1ODgyMjI@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "embriagado-de-amor-2002": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZTYyMTQ2MDAtMzYzYS00YjZiLWJiNDUtZjEwNzM4YzE1ZDhhXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "encontros-e-desencontros-2003": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTUxMzk0NDg1MV5BMl5BanBnXkFtZTgwNDg0NjkxMDI@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "era-uma-vez-em-hollywood-2019": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMzMzNmViNjYtN2ViNi00NDM3LWFlMmItNDYyMGIzY2EzZjE2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "estou-pensando-em-acabar-com-tudo-2020": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTgxNWU0MGMtMDI1Ny00NDIwLTllYzYtZDkyOTVmYmFhZGM0XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "euphoria-temporada-2-2022": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMDQ0YTYwNWEtYjc2My00MTIxLTg0NzktYjAwYTIwNjAyOGU2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "euphoria-temporada-3-2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTRiMGMzOWUtNGFmZC00ODY4LWJlNmEtODJjNDdmNTBlYTgwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "ex-machina-2014": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTUxNzc0OTIxMV5BMl5BanBnXkFtZTgwNDI3NzU2NDE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "expresso-do-amanha-serie-2020": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMmM1ODg0MjktY2U3ZC00ZDc4LTkxMjAtMzljY2VkZmI3MmE5XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "familia-soprano-1999": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZjYwNWQwOTMtMzYwOS00NTcxLWFhNTYtNGQ4YjdmYTcyNDFkXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "fargo-2014": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjMzMTIzMTUwN15BMl5BanBnXkFtZTgwNjE0NTg0MTE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "feitico-do-tempo-1993": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOWE3MjQ3ZDAtNDQ2MC00YjBjLTk0ZWYtNjQ0YzQ4YWE3YTEyXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "felicidade-1998": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNzczYzIyNGEtNWRlNi00NmU4LWI5YjgtNTFjMmUyMjhkOTBhXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "festa-de-arromba-2005": {
+      "url": "https://m.media-amazon.com/images/M/MV5BM2UzZGY4OWItN2E3Mi00ZGM5LWI1NjMtMjlmMmQ1MDVmMjRjXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "filhotes-selvagens-2022": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYmQyMjQxNDQtZTU1NC00MzE5LWFlYjEtY2VhNGUxZmFmOGRiXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "flagpole-special-1998": {
+      "url": "https://m.media-amazon.com/images/M/MV5BY2ZkZmRjYjYtMGZkZi00ZjU3LWJkMDMtMzlmYmIzNDUyMDUwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "fleabag-2016": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjA4MzU5NzQxNV5BMl5BanBnXkFtZTgwOTg3MDA5NzM@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "flight-of-the-conchords-serie-2007": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjQzYTdhNjYtN2IzOC00YzBiLTg5NDQtYzU4OTdmYzUxMjIxXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "flow-2024": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTcxYjk2MzItNTgxNy00MjM5LTg5NTItM2EzZTQ4NzgxMDU0XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "flying-padre-1951": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjAzZTI4MzktNjgzZC00MGU3LTk1MjctMGNmNzI4YmM4ZjQyXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "fogo-contra-fogo-1995": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTkxYjU1OTMtYWViZC00ZjAzLWI3MDktZGQ2N2VmMjVjNDRlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "following-1998": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTQxYzIwMTAtYjZlNi00YzkwLWI4ZGYtNzNlZjU3N2MyNzI4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "furiosa-uma-saga-mad-max-2024": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNTcwYWE1NTYtOWNiYy00NzY3LWIwY2MtNjJmZDkxNDNmOWE1XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "get-a-life-serie-1990": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTk1MmE1Y2ItNGIzNy00NDZjLTg5NGItODM0NjM0NGNhNTVmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "gloria-feita-de-sangue-1957": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNmQ2NmI2ODYtMDQzNS00NzQyLTkzZjgtZmZlYTQ5MTc1OWU3XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "grande-hotel-1995": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMmNlMjE5YTEtZTU1My00MDc1LTgwNzctNTZlYmJmNTM3ZjYzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "gravity-falls-2012": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTEzNDc3MDQ2NzNeQTJeQWpwZ15BbWU4MDYzMzUwMDIx._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "grindhouse-2007": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjA0MzExNzc3MV5BMl5BanBnXkFtZTcwODAxMzM0MQ@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "guerreiras-do-k-pop-2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNTBiYWJlMjQtOTIyMy00NTY4LWFhOWItOWZhNzc3NGMyMjc2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "hilda-2018": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYmI2ZGE3ODQtYzk1ZC00ZDY3LWI3YzItNjhiOGE2OTM3NjVhXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "homem-aranha-atraves-do-aranhaverso-2023": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNThiZjA3MjItZGY5Ni00ZmJhLWEwN2EtOTBlYTA4Y2E0M2ZmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "homem-aranha-no-aranhaverso-2018": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjMwNDkxMTgzOF5BMl5BanBnXkFtZTgwNTkwNTQ3NjM@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "hora-de-aventura-2010": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjkxMzIwNmQtMzM5Ni00YWJiLTg4YjQtNjBiN2IxMjZhMGQ2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "how-they-get-there-1997": {
+      "url": "https://m.media-amazon.com/images/M/MV5BN2VhZTA4ZmItMzA4ZC00OGFiLTlkOGQtZmEwOWEzNTUxYzBkXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "how-to-blow-up-a-helicopter-2008": {
+      "url": "https://m.media-amazon.com/images/M/MV5BY2U1ZGNmYTctMTYwOS00YjlmLWI4MTMtMDliZTY2ZjhkN2I3XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "how-to-with-john-wilson-2020": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTQwMTMyODYtNzkwOC00MmM0LTkyNGItNDAxYjE0Yjc1NjhhXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "i-think-you-should-leave-with-tim-robinson-2019": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjg3MzdmMzctNjEyNC00ZDY3LTg1NzUtYzE1MjliYWIyOTg1XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "idiocracia-2006": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNmNhN2NiOGUtOGM0Yy00ZjA3LTljNjAtNGZjZDZlNzdlZDcxXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "ilhas-selvagens-2023": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMWFkYTFiZTItMDY3Ni00MGQ3LWIyMWEtN2I0ZGI2MzEyYTAwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "im-here-2010": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNDQwZTBhOWQtMDU4Mi00MjNjLTg3YTQtZGJjNzJjZmExNDdmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "insonia-2002": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOTE2NzQ0MzQtMDRmZi00ZWRiLWE4MDEtY2M1Mjc3OGY5N2JkXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "interestelar-2014": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "irmao-do-jorel-2014": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNzIwNTc4ODg1M15BMl5BanBnXkFtZTgwMzc4Mzc0NTE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "is-the-man-who-is-tall-happy-2013": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTU3MTYzMjgwM15BMl5BanBnXkFtZTgwMDkzMDY1MDE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "isto-e-spinal-tap-1984": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTQ2MTIzMzg5Nl5BMl5BanBnXkFtZTgwOTc5NDI1MDE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "ive-been-twelve-forever-2004": {
+      "url": "https://m.media-amazon.com/images/M/MV5BODc0Y2U0ZWEtNjg1Yy00YTQ4LWJhMDEtNDkxYjU3NDgzZGJiXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "jackals-fireflies-2023": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMzViY2JhMmQtMTAxNy00MmYxLTg1ZTgtZDg3YTk5ZTMyNDUzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "jackass-2-5-sem-cortes-2007": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYmQ2Y2Q3YzItNjYwMC00ZmZlLTg1YzMtN2Y3YjY0M2E0ODg4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "jackass-2-o-filme-2006": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNzgzNDYyOTcxNl5BMl5BanBnXkFtZTcwODczNzUzMQ@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "jackass-3-2010": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjI3NTQ1NTE4OV5BMl5BanBnXkFtZTcwMzEzMzA3NA@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "jackass-3-5-sem-censura-2011": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjZhMTcxZDItNjRkNS00MWJmLWFmOTUtZTdmNGNiZmM1YTFmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "jackass-4-5-2022": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNTkxNDA3YzctMzk2Ny00YTI2LWE2NjMtNzkyOTZhNzFlZGQ1XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "jackass-apresenta-vovo-sem-vergonha-2013": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMGQzMDNhZWEtY2Y4OC00OTk2LWJjY2EtMzIzOWY5MTBiZjNmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "jackass-apresenta-vovo-sem-vergonha-5-2014": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNjIwMjI2Mjg2Nl5BMl5BanBnXkFtZTgwMTQ1MjM5MTE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "jackass-o-filme-2002": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDkzNmZmZDUtNjA5Mi00OTM4LTk2MDAtNmRhYTkzM2Y4MWNiXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "jackass-para-sempre-2022": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDg5NDRjMDItN2M2YS00MzI2LTgwMTQtMTkzN2ZmZmUwYjQxXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "jackass-serie-2000": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjA1ZTFhMTYtNzI0ZC00ODAwLThhZTQtOTEwYTNkN2QwMjRkXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "jackass-ultimo-shot-de-loucura-2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTRlYzQwYjItNDljNC00YmI2LWEwYmEtMjhhM2NiMGFhNTYyXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "jackie-brown-1997": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZmUxZjY3MDktNGI5NS00MTQ5LWE0YWItZWQzNmZhNjhkZDYyXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "john-wick-de-volta-ao-jogo-2014": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTU2NjA1ODgzMF5BMl5BanBnXkFtZTgwMTM2MTI4MjE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "junun-2015": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOTc2Njc1NTAxNl5BMl5BanBnXkFtZTgwODYyODM1NzE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "jurassic-park-1993": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjM2MDgxMDg0Nl5BMl5BanBnXkFtZTgwNTM2OTM5NDE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "kidding-serie-2018": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMDU0NGI0ZjUtMTNlNy00Y2ZlLTliMTUtMmU4ODNhMmM5N2NmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "kill-bill-the-whole-bloody-affair-2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDc2YzhkODAtZmRmZS00YzcxLWJkYWEtM2ZhZjY3MmMyZmJiXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "kill-bill-volume-1-2003": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZmMyYzJlZmYtY2I3NC00NjAyLTkyZWItZjdjZDI1YTYyYTEwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "kill-bill-volume-2-2004": {
+      "url": "https://m.media-amazon.com/images/M/MV5BY2FiNzhiZTctNzU1Mi00NDkwLWExNDMtZTg0MjYyNzhkNWNkXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "la-lettre-1998": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTUyMzY1MzE3OF5BMl5BanBnXkFtZTcwMDMxNTgxMQ@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "laranja-mecanica-1971": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTY3MjM1Mzc4N15BMl5BanBnXkFtZTgwODM0NzAxMDE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "licorice-pizza-2021": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjU5MjRiOWMtNmI0OC00ZTU1LThlNGItYTViNzU2YzAzMWMxXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "lolita-1962": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNmY2ZTEwZTAtOThkZS00MzkxLTk3MDUtOTJiMTgzOGI1MzdjXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "mad-max-estrada-da-furia-2015": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDRkODJhOTgtOTc1OC00NTgzLTk4NjItNDgxZDY4YjlmNDY2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "magnolia-1999": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOWY0Zjk1YTMtMGFlYi00OTFmLWEyOTAtNmRkYjE0ZDJiZWMwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "matrix-1999": {
+      "url": "https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "matrix-reloaded-2003": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNjAxYjkxNjktYTU0YS00NjFhLWIyMDEtMzEzMTJjMzRkMzQ1XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "matrix-revolutions-2003": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMmNmMTEzODQtNmExMS00OGUxLWFkNTItMTM3NzBlNDk0YWU5XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "maya-donne-moi-un-autre-titre-2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMzE4ZmE5YTQtMTdkZC00YWMwLTkzN2ItYTExZGVjNDE4OGI2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "maya-me-de-um-titulo-2024": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNmVlOGUyNWMtMjVhYS00YjU2LTljZGUtMjdhY2YxMWE0NjlhXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "medo-e-desejo-1953": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMzU5OGNkMDItMzU4Yi00ZmZjLWI2MmQtZGFkOGMzNGIxMTcwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "megalopolis-2024": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOTQ2MTcwODgtOTg3Yi00M2RmLWEyMDQtY2IzZmRlYzM3YzhjXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "meu-amigo-totoro-1988": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYWM3MDE3YjEtMzIzZC00ODE5LTgxNTItNmUyMTBkM2M2NmNiXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "meu-pai-2020": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYzUxMDAyMDAtNzIyZi00OGQ1LTllMjEtYzRjOThkZTUxNTliXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "microbio-gasolina-2015": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjQzMTk5OTg2Nl5BMl5BanBnXkFtZTgwOTIzNzI5ODE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "minority-report-a-nova-lei-2002": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTdmNzM3YzItZTRkYS00MTY5LTg4ZmItNjFmNTk2N2Q2NmNlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "missao-impossivel-efeito-fallout-2018": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZmUwZTg2YmMtMmZjOS00ZDYwLWI2ZDgtZDcyY2ZmMWMwZDdlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "monty-python-em-busca-do-calice-sagrado-1975": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYWY4YmUzZmUtMzQ0ZS00N2Y2LWJlODQtN2IwMDc1MWQwMmU3XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "mourir-aupres-de-toi-2011": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNjM4YTJiYmEtMzU4ZS00M2VhLThmZjctYzg1YWI0NWVkMGQ5XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "mr-robot-2015": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOTg4NTBiZDAtZTc0YS00NzZlLTg4Y2ItNGQ3M2ZlMDM5MWQzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "my-best-friends-birthday-1987": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMWRmZDc5NDctZmM5Zi00Mjg2LWJhODEtZWE4NWE1NzY3MzY5XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "nascido-para-matar-1987": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYWUzNzZkNzUtNDdiYy00Nzk5LTgxMmItNTk0MjRjNjdjNDA0XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "nathan-for-you-2013": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNDU5OTA3YWUtYTIxYi00MWEwLTljZDEtYjhiYjEwYmJhMGVlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "natureza-quase-humana-2001": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNGM0ZmMxZDItOGE4ZS00NmFkLTkyNmYtZTJlZjI2NGZlZDJlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "ned-and-stacey-serie-1995": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMGU0MTE3MDEtMGM5YS00YTZlLTllNTQtNDlhYzdjMjVkZjdmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "no-limite-do-amanha-2014": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTc5OTk4MTM3M15BMl5BanBnXkFtZTgwODcxNjg3MDE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "nosso-planeta-2019": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDE1NzlkNWMtNzFiMC00ZTgxLTgyMmItOTU5OGI2NWQ4MDMxXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-agente-secreto-2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNDlkMzNhYzgtNTk1Yi00M2I1LTlkOTMtY2RmZGU3YzVmMzE2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-beijo-assassino-1955": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTMyODMxOTUtZWI0ZS00Y2ZhLWJmMjMtZDIzYThlNmMwYTEwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-besouro-verde-2011": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTcwOTMwMDYyMl5BMl5BanBnXkFtZTcwMzAxMjMyNA@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-cavaleiro-das-trevas-ressurge-2012": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTk4ODQzNDY3Ml5BMl5BanBnXkFtZTcwODA0NTM4Nw@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-ensaio-2022": {
+      "url": "https://m.media-amazon.com/images/M/MV5BY2IxZDU5YmQtNGRjYi00ZDA1LTljYmYtYzkwYjExZGQ0Yjc2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-estudio-2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDA4MWUyNDYtODNjYi00NjE4LTk0ZTMtZmMzZTU5MzkzMTBlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-fantastico-sr-raposo-2009": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTA1ZTIxZDUtNGFjYS00YTc5LTgzNDMtZWNjYjBlMzI2OTk3XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-grande-golpe-1956": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNGNhNTNiZjMtM2U1Yy00MTYwLWJhZGMtM2E1ZWU0NWFlYWMxXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-grande-hotel-budapeste-2014": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMzM5NjUxOTEyMl5BMl5BanBnXkFtZTgwNjEyMDM0MDE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-grande-lebowski-1998": {
+      "url": "https://m.media-amazon.com/images/M/MV5BY2E3OWQ5OWYtYTRkMC00NjVjLWIzZDQtNmRmM2ZiYTIyYmYxXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-grande-truque-2006": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZWU0NWZhYzMtZmNlYy00MjA1LTgyZWEtYmNjNzdjYmRkOTkzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-homem-de-aco-2013": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTk5ODk1NDkxMF5BMl5BanBnXkFtZTcwNTA5OTY0OQ@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-iluminado-1980": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNmM5ZThhY2ItOGRjOS00NzZiLWEwYTItNDgyMjFkOTgxMmRiXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-lagosta-2015": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNDQ1NDE5NzQ1NF5BMl5BanBnXkFtZTgwNzA5OTM2NTE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-livro-das-solucoes-2023": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZGJjMWQzMWYtOGY5My00MDhkLWE1OTQtNWVlMzJmMmQxMGEyXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-menino-e-o-mundo-2013": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTY4MTAwODg1NF5BMl5BanBnXkFtZTgwMTUyMDQyNzE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-meu-pai-e-um-cacador-de-recompensas-2023": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOTI1ODllOTMtNmUzMC00MTUyLTg3YzEtMjIxOTA0Zjc5MjhhXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-poderoso-chefao-1972": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-resgate-do-soldado-ryan-1998": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZGZhZGQ1ZWUtZTZjYS00MDJhLWFkYjctN2ZlYjE5NWYwZDM2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-segredo-de-widows-bay-2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDBiMWZlMDQtNzkzMi00YzQzLTkwNTUtNzYwOGY3YmUxNDJjXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-senhor-das-moscas-2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZTNkYmE5ZGQtMTUzNi00ZDE3LWE5YWQtODk4N2Q3Yzc0YzViXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-servico-de-entregas-da-kiki-1989": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOTFhYWI1NGUtZWFhZS00MTdkLWIzZTItMDBhNWNiZDNlMjYyXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-show-de-truman-1998": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNzA3ZjZlNzYtMTdjMy00NjMzLTk5ZGYtMTkyYzNiOGM1YmM3XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "o-urso-2022": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjk2NWI5OTctODcwYy00NGRmLWFmN2YtOTZiNzFiYjVlODBkXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "oldboy-2003": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTAwNzNjYWItZmI0Ni00ZTcyLWIwNWMtZjlmNGMxZTEyYTJmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "onde-vivem-os-monstros-2009": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNzQ1NzAwODEwM15BMl5BanBnXkFtZTcwNTE4MjI4Mg@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "one-day-2001": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjdiOGU5ZTYtYWRjNS00NTRmLTk4N2EtOWNhM2I4Mzg0YWMwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "operacao-invasao-2011": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOGUxM2Q0MzItZDRmYy00ZWY1LWFiNzctNmY3Njg2ODJjZWNmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "oppenheimer-2023": {
+      "url": "https://m.media-amazon.com/images/M/MV5BN2JkMDc5MGQtZjg3YS00NmFiLWIyZmQtZTJmNTM5MjVmYTQ4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "orion-e-o-escuro-2024": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMzgwNGU0NzEtZjMyMy00Mjc5LWFiMmYtMzIxNmY1OTIwYmU3XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "os-bons-companheiros-1990": {
+      "url": "https://m.media-amazon.com/images/M/MV5BN2E5NzI2ZGMtY2VjNi00YTRjLWI1MDUtZGY5OWU1MWJjZjRjXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "os-caca-fantasmas-1984": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYWE0YzYxNDUtMjk2ZC00NTEyLWE1MjktNzFkMjdjOWEwNTcyXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "os-cacadores-da-arca-perdida-1981": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOGNhMjg2ZjgtYzk4Ni00MTViLTg1MmUtYzM2MDZiYjZlMmU3XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "os-dinossauros-2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjdkYmIwOWQtNjQxNy00MTBmLWE1NTctNTdmYjhjYTA4NWM1XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "os-fabelmans-2022": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNDY5OWY4ZWYtYTM3OC00Zjg5LWFlYzYtYWI5ZGM1MDcxYzY4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "os-goonies-1985": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjE1OWU4ODEtZmEzMC00NTcwLWFlMWUtYjhlNzExOTIxYzVlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "os-incriveis-2004": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTY5OTU0OTc2NV5BMl5BanBnXkFtZTcwMzU4MDcyMQ@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "os-infiltrados-2006": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTI1MTY2OTIxNV5BMl5BanBnXkFtZTYwNjQ4NjY3._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "os-oito-odiados-2015": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjA1MTc1NTg5NV5BMl5BanBnXkFtZTgwOTM2MDEzNzE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "paddington-2-2017": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNTk1YzlhMTUtZmU5MC00NmRmLTlkZjItYzQ0NTY4Y2NiNzc4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "parasita-2019": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjk1Y2U4MjQtY2ZiNS00OWQyLWI3MmYtZWUwNmRjYWRiNWNhXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "passado-sangrento-1996": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOWQyNjBiZWMtYzFjMS00ZDEzLWEyNTYtZGFiZDE4Mjk4M2E2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "pecadores-2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNjIwZWY4ZDEtMmIxZS00NDA4LTg4ZGMtMzUwZTYyNzgxMzk5XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "pecan-pie-2003": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjJjMWU1OWUtOWUyYy00NTljLWJkYjMtNmQ2YTdhNGRmMzM4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "peixe-grande-e-suas-historias-maravilhosas-2003": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNTVlNjc4ZmItMDZjYy00YWZjLTg1OWEtOTNlZjJlN2FlMjEwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "pequenas-maravilhas-2020": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYzBhOTU4ZDUtNWU5ZC00NDkwLWFhMjMtZTQ5MzhhNjQ2OGRlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "perdido-em-marte-2015": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTc2MTQ3MDA1Nl5BMl5BanBnXkFtZTgwODA3OTI4NjE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "perfume-a-historia-de-um-assassino-2006": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTg2Mzk2NjkzNl5BMl5BanBnXkFtZTYwMzIzOTc2._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "planeta-dos-abutres-2023": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZmEyOWU1YjctNjgxNS00MTcyLTk3NDgtZmY3ZjBkY2RkN2YxXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "planeta-terra-ii-2016": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMzY4NDBkMWYtYzdkYy00YzBjLWJmODctMWM4YjYzZTdjNWE5XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "plantao-medico-serie-1994": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMzM5NjQ4M2QtNWQyMy00OWUxLWIyZjktNmY2ZjMyZjA2NWE0XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "playtime-tempo-de-diversao-1967": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMDA4NTU0YzItNjc0MS00ODE2LWE1MDYtMWY3ZTk3MWE2N2M5XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "pluribus-2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOWNlM2E1MDMtYmI5MS00NDQ1LWI3NTctM2VlNjQ5OTAxYTNmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "pobres-criaturas-2023": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYWU2MjRjZTYtMjVkMS00MTBjLWFiMTAtYmZlYTk1YjkyMWFkXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "por-favor-rebobine-2008": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTU4MjY2MTU2MV5BMl5BanBnXkFtZTYwNjUzODc4._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "prenda-me-se-for-capaz-2002": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTY5MzYzNjc5NV5BMl5BanBnXkFtZTYwNTUyNTc2._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "production-assistant-1992": {
+      "url": "https://m.media-amazon.com/images/M/MV5BM2E3ZDYwOWMtZGZhMi00MmNkLTk2NzQtMGEyNWVkYWUyM2Q4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "professor-polvo-2020": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYWU5OGMxYjktMWY5Ny00NDJhLTgwMDktNjVmMTExZGIyODljXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "psicopata-americano-2000": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNzBjM2I5ZjUtNmIzNy00OGNkLWIwZDMtOTAwYWUwMzA2YjdlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "pulp-fiction-tempo-de-violencia-1994": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTViYTE3ZGQtNDBlMC00ZTAyLTkyODMtZGRiZDg0MjA2YThkXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "quay-2015": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYzg5ODlhMDQtMGQ4Zi00N2U0LTg2NDUtMmY1OTg4YTAyYTQzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "quero-ser-john-malkovich-1999": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNDExODk1MTktNzRiYS00MWEyLTgyOWItYTI1OWY4NzI1NDM2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "rambo-programado-para-matar-1982": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYzc4ZmQ5YzEtYTQzYy00ZDdiLWI2NmQtZTA3MzM1ZGIyYmUzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "raya-e-o-ultimo-dragao-2021": {
+      "url": "https://m.media-amazon.com/images/M/MV5BN2QzZTQ3MzktN2JiYS00MDEzLTgxMWQtZWFmMDI3NWFkZTY0XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "relatos-selvagens-2014": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNzAzMjA1ODAxOV5BMl5BanBnXkFtZTgwODg4NTQzNDE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "robin-robin-2021": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNjVhOGRkMjUtYTU4NS00YTU3LThjNzEtNjA4ZWU4NjhkMDc4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "robins-wish-2020": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjU5YzZhMDctNTc4NC00ZTI4LTk3OWUtOTg2OThhMTdkMTFjXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "robo-selvagem-2024": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZWNiZjVlZTUtNGUwYi00MjJmLTg2MDctNWEzYTJiMzY1ODc4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "romance-2008": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTgzNGJiNTAtZDdjNy00ZTg4LWIxOTItZDIzYmQ5MzQ1MzE3XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "round-6-2021": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMDcxYjg1OTctYmUxZi00ZjhjLWIwNTMtNmI2M2Y4OTU1YWU2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "saneamento-basico-o-filme-2007": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNGE1YzIzYmMtMTg4OC00ZTNlLThmZGItMjRkMjQ3OWNjNGE1XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "sangue-negro-2007": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjAxODQ4MDU5NV5BMl5BanBnXkFtZTcwMDU4MjU1MQ@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "scenes-from-the-suburbs-2011": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTMxNDEwMDI5Nl5BMl5BanBnXkFtZTcwODEwMzg0NA@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "scott-pilgrim-contra-o-mundo-2010": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNTA5ZWMwNmYtNWI1ZS00NDRlLTkxNzktMzdhZDU2ZDhjNDJmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "selvagens-por-natureza-2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNzljZDk1MGItOWQ2Zi00NTU3LWJkNTEtZDdmNDUxZmJiOWNlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "sicario-terra-de-ninguem-2015": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjA5NjM3NTk1M15BMl5BanBnXkFtZTgwMzg1MzU2NjE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "sin-city-a-cidade-do-pecado-2005": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNWE2YmYyYzQtNGMwMi00Yzk0LTk3ZTYtYTcxNmFjMDE1MGExXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "sinedoque-nova-york-2008": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjA0MjIyOTI3MF5BMl5BanBnXkFtZTcwODM5NTY5MQ@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "sonhando-acordado-2006": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTg3NTcxNzY5NV5BMl5BanBnXkFtZTcwODk5NTQzMQ@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "spartacus-1960": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTcyOThhYzktMTYyMi00NDU5LWExZWMtOWUzNGJiZGFlMWQwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "sr-ninguem-2009": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTg4ODkzMDQ3Nl5BMl5BanBnXkFtZTgwNTEwMTkxMDE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "succession-2018": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTY4YTVkY2QtMjRmOS00YzliLWIxOWQtMTdkOTVkN2UzODNmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "tell-them-anything-you-want-a-portrait-of-maurice-sendak-2009": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTYyNDcwMjI3MF5BMl5BanBnXkFtZTcwMzMzMDAyMw@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "tempos-de-guerra-1995": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNGRlODIxOTItYzdhZC00OTVmLThlODctODhhNGViNGZmNjliXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "tenet-2020": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNTIzNDIxMzktMzlkMi00MmUyLWFmMjQtZDgwMjBmOGJmNTI3XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "the-dana-carvey-show-serie-1996": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjljZTRjYzUtNTkyOS00ZTc5LTgyYTItODIwNjM0OWZjM2E3XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "the-dirk-diggler-story-1988": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDExZTg0N2UtZDExOC00YmQwLWEyY2UtMGEyOTE1MDgxZTc4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "the-dropout-a-historia-de-uma-fraude-2022": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOTc2Zjg4MDktZWQzNC00YTM1LTk3NzYtY2JiNjc4Y2MwNWNhXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "the-edge-serie-1992": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZGQ2N2E3ODMtYmRlYi00NzVkLWE1M2YtODRhNmFiZDdlODZkXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "the-last-of-us-2023": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYWI3ODJlMzktY2U5NC00ZjdlLWE1MGItNWQxZDk3NWNjN2RhXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "the-leftovers-2014": {
+      "url": "https://m.media-amazon.com/images/M/MV5BODAwNjJkZDctOWM5Ny00ODY0LWJjZDItMTE3YWUxMWJkMGJkXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "the-lost-chapter-yukis-revenge-2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNWQ5MjM0YTMtZjIzZi00MjllLTliN2EtNjIwNDU4OTdmNGVjXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "the-master-o-mentor-2012": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTQ2NjQ5MzMwMF5BMl5BanBnXkFtZTcwMjczNTAzOA@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "the-seafarers-1953": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTFlYWM2ZmMtYjFiMS00ZGZhLTk2Y2UtYTY3ODhhYTRkNjU4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "the-thorn-in-the-heart-2009": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNzg2MDIwMzAwN15BMl5BanBnXkFtZTcwMzc1Nzk1Mg@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "the-trouble-with-larry-serie-1993": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYmE0ODRmZGYtZDJlYy00NGIxLWFmZTQtNzI3MTIzZTM2ZThjXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "the-vampire-attack-2010": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTg2MGQ1YjgtMTE4Ni00ZDE2LThiMDItODc4Yzk2NWE0Y2Y4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "the-white-lotus-2021": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZmM1MGM0MDQtZTAzNy00ZGJkLWI4MDUtNjBmMzdhYjhlM2QwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "three-dead-people-2004": {
+      "url": "https://m.media-amazon.com/images/M/MV5BN2UyZjE2ZjEtZDk4MC00MTM2LTkyMDQtNjMyMzkzMzljMDkzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "top-gang-ases-muito-loucos-1991": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYzY1OGNkZTMtNjRjYy00MWRkLTkxM2ItMTU1OWZlZTBkZTYwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "top-gun-maverick-2022": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMDBkZDNjMWEtOTdmMi00NmExLTg5MmMtNTFlYTJlNWY5YTdmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "toquio-2008": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOWY4Y2MzYzAtNDdiNi00YWE4LWIwZWItYzNhYWM1MTc4MGYzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "torrance-rises-1999": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTVjYWZjYTgtZjFiMy00ZGQyLTljODMtNDY4OGYxMTMyMmJiXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "trama-fantasma-2017": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOTMzNWNhNDctMTM2MC00N2EwLThjYTEtMmQ2ZDAyNDVlNzgyXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "tubarao-1975": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjViNDQzNmUtYzkxZi00NTk5LTljMmItYjJlZmZkODIxNjU1XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "tudo-em-todo-lugar-ao-mesmo-tempo-2022": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOWNmMzAzZmQtNDQ1NC00Nzk5LTkyMmUtNGI2N2NkOWM4MzEyXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "tudo-pode-ser-visto-2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMDkwNGRiNjYtZTQ4MC00MWFhLWI3MjYtNzk1MDY2ZTNiY2Q4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "twin-peaks-1990": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTExNzk2NjcxNTNeQTJeQWpwZ15BbWU4MDcxOTczOTIx._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "ultra-secreto-1984": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYWQ0ZDZjYjAtNTM3My00ZGI4LWJjNDYtMjVmM2IwOTdjMjU2XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "um-cadaver-para-sobreviver-2016": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTk0OTEyMjM1OF5BMl5BanBnXkFtZTgwMzMzODM4ODE@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "um-drink-no-inferno-1996": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZGNjMWMwNWEtYTQ2YS00N2E5LTg5ZWYtMDgzM2UxMTE1ZTE4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "uma-baba-quase-perfeita-1993": {
+      "url": "https://m.media-amazon.com/images/M/MV5BY2E2MDc5ZGEtOTNlZS00Mjg4LThlNzUtMDY2Zjc4ZTViNWY0XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "uma-batalha-apos-a-outra-2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMzBkZmQ0NjMtNTZlMy00ZjdlLTg5ODUtYWFlNGM0YzE3MTg0XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "valentine-2017": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMmY5ZDZlOTUtZDY0Ni00YWMxLTgzZGYtNzhhNmJkOWEwMjhlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "vicio-inerente-2014": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMmU3YjYzZWEtZDEzYy00YjA4LWI0YTUtY2RiMzVlYzZkZjg3XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "vidas-passadas-2023": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjQyMTNhNjUtN2VmYy00NWRhLTkwOTctMGVmNTBmNDIxYjZhXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "visto-a-baleia": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYmNhOWMyNTYtNTljNC00NTU3LWFiYmQtMDBhOGU5NWFhNGU5XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "visto-ainda-estou-aqui": {
+      "url": "https://m.media-amazon.com/images/M/MV5BM2FjMjBiZjgtZDkyYy00YTRlLTk5N2QtODE2ZWIyYWE0Yzg0XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "visto-auto-da-compadecida-2": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMWM3Y2FkMTMtMzMxMy00MDZhLWI3OWUtNjlmM2ZjNWIxNTNjXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "visto-bacurau": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNDE4OTMyOGQtODNiNy00YjIzLWFjNTAtMmY2Yjg3ZWJiY2YxXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "visto-barbie": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjI3NDU0ZGYtYjA2YS00Y2RlLTgwZDAtYTE2YTM5ZjE1M2JlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "visto-black-mirror": {
+      "url": "https://m.media-amazon.com/images/M/MV5BODcxMWI2NDMtYTc3NC00OTZjLWFmNmUtM2NmY2I1ODkxYzczXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "visto-buy-now": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTkyMzhhNWMtMTdiMi00MTkxLWFjNWQtZGY3ODJmMmVhMTkxXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "visto-chico-bento": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZmI4OThkYTItMmY0Mi00YTIwLThkNGUtY2VlMmZmZjI2NzQwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "visto-moana-2": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDUxNThhYTUtYjgxNy00MGQ4LTgzOTEtZjg1YTU5NTcwNThlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "visto-ruptura": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDI5YzJhODQtMzQyNy00YWNmLWIxMjUtNDBjNjA5YWRjMzExXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "visto-shiva-baby": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZTU5ZjRiNDctZWJkMy00NWIxLTgzMTAtZGYzODU5NTIyMzlmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "visto-sonic-3": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjZjNjE5NDEtOWJjYS00Mjk2LWI1ZDYtOWI1ZWI3MzRjM2UzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "visto-substance": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDQ1NGE5MGMtYzdlZC00ODExLWJlMDMtNWU4NjA5OWYwMDEwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "visto-taxi-driver": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDNhMGYwM2UtMTdlZS00MGQ1LWI2YzAtODY5YWI1MjYyNzRmXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "viva-a-vida-e-uma-festa-2017": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMDIyM2E2NTAtMzlhNy00ZGUxLWI1NjgtZDY5MzhiMDc5NGU3XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "wallace-gromit-avenganca-2024": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMTk3M2YwMGUtZDJiZS00MDNkLWIyZDEtY2VjMWYyZDFmZjMzXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "walle-2008": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjExMTg5OTU0NF5BMl5BanBnXkFtZTcwMjMxMzMzMw@@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "we-were-once-a-fairytale-2009": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMzdjMTJiODktOWMxZi00NzIzLTlmMTEtZWNhOTM0MzZkYTMwXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "whats-up-fatlip-2002": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZGJiZDgwYTctNmE2Mi00ZTY0LWE2MDItMmFjNzdiN2E0MjI4XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "wonka-2023": {
+      "url": "https://m.media-amazon.com/images/M/MV5BM2Y1N2ZhNjctYjVhZC00MDg2LWFhNTItMzI3ZjAwZDhjYmFiXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "zona-de-interesse-2023": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNjk4MTQ3MGEtZmI4OS00N2NhLWI5ZjgtYWE5ZWVkZGExYTQ1XkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    },
+    "zootopia-2-2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjg1Mjc3MjQtMTZjNy00YWVlLWFhMWEtMWI3ZTgxYjJmNmRlXkEyXkFqcGc@._V1_QL75_UX240_.jpg",
+      "fonte": "IMDb",
+      "data": "2026-12-12"
+    }
+  },
+  "jogos": {
+    "12-orbits": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529950/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "a-gummy-s-life": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/585190/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "absolum": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1904480/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "aeolis-tournament": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1097770/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "all-hands-on-deck": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2122880/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "among-us": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945360/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "apex-legends": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "awaysis": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3334760/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "back-4-blood": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/924970/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "baldur-s-gate-3": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "barony": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/371970/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "big-walk": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "boggle-party-netflix": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Boggle.jpg/330px-Boggle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fonte": "Wikipedia",
+      "data": "2026-12-12"
+    },
+    "boomerang-fu": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/965680/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "borderlands-3": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397540/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "borderlands-4": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "can-t-drive-this": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/466980/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "captain-toad-treasure-tracker": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000002722/7d17e538e855a6214e27ce1eb782068d09bffa6ccbc75fb7a4e61773040c1ab5",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "castle-crashers": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204360/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "cat-quest-3": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2305840/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "chained-together": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "chicory-a-colorful-tale": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1123450/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "clubhouse-games-51-worldwide-classics": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000029716/6d0cf8758e634a00d201ce0784e48f13c643b1b935f286d82689bf0a56a1f5e6",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "clusterpuck-99": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337960/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "content-warning": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881650/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "core-keeper": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "crossy-road-castle": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/7b/a1/497ba1bb-7d59-e921-9a80-f0807dff24dd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "fonte": "App Store",
+      "data": "2026-12-12"
+    },
+    "cuphead": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "death-squared": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/471810/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "deep-rock-galactic": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "diablo-iv": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "disney-illusion-island-switch": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054660/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "divinity-original-sin-2": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/435150/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "don-t-starve-together": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "donkey-kong-bananza": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000096809/3c8219fbdcd3bdd0ebd6239cf32c651fe10f2157aa7730fcc6a7d96cd27460e5",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "donkey-kong-country-returns-hd": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000084604/50b3b71a75022699ab39d631df7a6b1571df102f96d5f10e6267cbecadfa4cd6",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "drink-more-glurp": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1056690/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "duck-game": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312530/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "elden-ring-nightreign": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "escape-academy": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812090/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "everybody-1-2-switch": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000068159/de4985f3b03b7b50565be4b906ded22186f8365cc8c25bcbe1ed76882df39a17",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "fall-guys": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000042975/937afd0c84319831009b44c93369faf0a2c926a454809f73523df9bfb6cf6233",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "fantasy-life-i-the-girl-who-steals-time": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2993780/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "fling-to-the-finish": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054430/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "full-metal-furies": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/416600/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "gang-beasts": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/285900/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "gangs-of-asia": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2382670/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "gartic-phone": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/b8/3d/32b83df8-9b8b-6808-b669-96a660507644/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg",
+      "fonte": "App Store",
+      "data": "2026-12-12"
+    },
+    "ghostbusters-spirits-unleashed-ecto-edition": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2383990/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "golf-with-your-friends": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431240/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "grounded": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/962130/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "he-man-and-the-masters-of-the-universe-dragon-pearl-of-destruction": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749580/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "heave-ho-2": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2802740/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "heavenly-bodies": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138850/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "hela-of-mice-magic": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "helldivers-2": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "horizon-chase-turbo": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/4c/35/974c3560-7798-4e4b-9e7c-69a6981495d6/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/256x256bb.jpg",
+      "fonte": "App Store",
+      "data": "2026-12-12"
+    },
+    "human-fall-flat": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/477160/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "hyrule-warriors-age-of-imprisonment": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000103459/463c88b9defa517be9227d851857d27926c9e2ffe18337790d47a948a3af1ef5",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "it-takes-two": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "john-carpenter-s-toxic-commando": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2157830/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "just-dance-2026-edition": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/7/77/Just_Dance_2026_Edition_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "fonte": "Wikipedia",
+      "data": "2026-12-12"
+    },
+    "karmazoo": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1661630/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "keep-talking-and-nobody-explodes": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/341800/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "killer-queen-black": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/663670/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "kirby-and-the-forgotten-land-switch-2-edition": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000096829/0a06bf277f1eb585fcbb7ddeb4f70014fd1c860d326eb33c8accf4d4827ade72",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "kirbys-return-to-dream-land-deluxe-switch": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000058797/f37d3c4f766c56db53734e7b74328b66d2a1d9cf37257dcc623435862b145bad",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "lego-batman-legacy-of-the-dark-knight": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215200/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "lego-party-netflix": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969370/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "lego-star-wars-the-skywalker-saga": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "lego-voyagers": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1538550/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "looney-tunes-wacky-world-of-sports": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2330430/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "lovers-in-a-dangerous-spacetime": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252110/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "luigis-mansion-3": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000001620/2b166fb3197dacfde1d939acd6a976b9fbe3b1a32c54f9f0d2c8d23efb22412d",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "lumberhill": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/976900/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "manic-mechanics": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2569820/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "mario-kart-8-deluxe": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000000153/de697f487a36d802dd9a5ff0341f717c8486221f2f1219b675af37aca63bc453",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "mario-tennis-fever": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000105869/86a26a6d9a870eee16d0ff1b5591f055d63dee475fe688c42c46fcd96a199805",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "marooners": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/423810/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "marvel-cosmic-invasion": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "minecraft": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "minecraft-dungeons-ii": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1912410/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "monster-hunter-rise": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "monster-hunter-wilds": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "moving-out-2": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641700/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "nicktoons-the-dice-of-destiny": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3051490/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "nintendo-switch-sports-resort": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/3/3e/Nintendo_Switch_Sports_Resort_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "fonte": "Wikipedia",
+      "data": "2026-12-12"
+    },
+    "nippon-marathon": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746940/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "no-man-s-sky": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "nobody-saves-the-world": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1432050/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "nour-play-with-your-food": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1141050/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "oblin-party": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2643290/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "orbitals-game": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/e8/9b/3c/e89b3c8f-1a83-f97b-4caa-fce9ce67d6ab/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-7.png/256x256bb.jpg",
+      "fonte": "App Store",
+      "data": "2026-12-12"
+    },
+    "out-of-space-couch-edition": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/400080/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "out-of-words": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000115859/b6a70a65ef1c26637e54c2c855142815ed618f836d5c2c16f2235eed8b81448d",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "outbound": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2681030/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "overcooked-2": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "overcooked-all-you-can-eat": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "palworld": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "party-animals": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "payday-3": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "phogs": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850320/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "pico-park": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1509960/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "pico-park-2": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644470/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "plateup": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599600/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "plunder-panic": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455900/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "pokemon-pokopia": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/6/6a/Pok%C3%A9mon_Pokopia_box_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "fonte": "Wikipedia",
+      "data": "2026-12-12"
+    },
+    "powerwash-simulator": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1290000/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "powerwash-simulator-2": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968420/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "rayman-legends": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242550/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "rayman-legends-retold": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "ready-steady-ship": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2225610/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "reanimal": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "remnant-2": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "rhythm-heaven-groove": {
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/90/Rhythm_Heaven_Groove.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "fonte": "Wikipedia",
+      "data": "2026-12-12"
+    },
+    "risk-of-rain-2": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "river-city-girls": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049320/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "rubber-bandits": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1206610/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "runbow": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/464650/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "sackboy-a-big-adventure": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599660/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "scott-pilgrim-ex": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640950/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "sedap-a-culinary-adventure": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2650730/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "sky-children-of-the-light": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2325290/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "songpop-party": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/a4/ea/21a4ea31-d211-909a-8fe7-34687f09e5ed/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg",
+      "fonte": "App Store",
+      "data": "2026-12-12"
+    },
+    "sonic-pico-park": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304060/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "sonic-racing-crossworlds": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2486820/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "speed-crew": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2367480/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "spiderheck": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329500/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "spiritfarer": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1202910/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "split-fiction": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "stardew-valley": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "startenders-intergalactic-bartending": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1571380/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "stick-fight-the-game": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/674940/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "streets-of-rage-4": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/985890/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "sunderfolk": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2414270/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "super-bomberman-r-2": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1913740/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "teenage-mutant-ninja-turtles-mutants-unleashed": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2460130/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "teenage-mutant-ninja-turtles-shredder-s-revenge": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361510/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "teenage-mutant-ninja-turtles-the-cowabunga-collection": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659600/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "terraria": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-dark-pictures-anthology-house-of-ashes": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1281590/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-dark-pictures-anthology-man-of-medan": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/939850/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-first-descendant": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074920/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-jackbox-naughty-pack": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2652000/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-jackbox-party-pack": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/331670/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-jackbox-party-pack-10": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2216830/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-jackbox-party-pack-11": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3364070/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-jackbox-party-pack-12": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4199960/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-jackbox-party-pack-2": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/397460/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-jackbox-party-pack-3": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/434170/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-jackbox-party-pack-4": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/610180/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-jackbox-party-pack-5": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774461/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-jackbox-party-pack-6": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1005300/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-jackbox-party-pack-7": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1211630/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-jackbox-party-pack-8": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1552350/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-jackbox-party-pack-9": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850960/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-jackbox-party-starter": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755580/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "the-jackbox-survey-scramble": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2948640/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "tmnt-splintered-fate": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2996040/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "tools-up": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1004490/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "towerfall": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2094720/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "tricky-towers": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/437920/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "trine-4-the-nightmare-prince": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/690640/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "trivia-murder-party-3": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3048060/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "trombone-champ": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1059990/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "ultimate-chicken-horse": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/386940/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "uno": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/470220/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "unrailed": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016920/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "unrailed-2-back-on-track": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2211170/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "unravel-two": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1225570/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "unspottable": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243960/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "untitled-goose-game": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/837470/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "use-your-words": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/521350/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "very-very-valet": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1448840/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "warhammer-40-000-darktide": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "warhammer-vermintide-2": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552500/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "we-were-here-together": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/865360/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "we-were-here-too": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/677160/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "what-the-dub": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1495860/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "wildermyth": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/763890/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "witchbrook": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846700/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "witchtastic": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1080010/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "wobbly-life": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1211020/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    }
+  },
+  "pendencias": [
+    {
+      "secao": "jogos",
+      "id": "hello-kitty-party-land",
+      "titulo": "Hello Kitty Party Land",
+      "data": "2026-12-12"
+    }
+  ]
+}

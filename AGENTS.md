@@ -11,6 +11,7 @@ Leia este guia e [PREFERENCIAS.md](PREFERENCIAS.md) antes de sugerir ou editar. 
 - [CATALOGO.md](CATALOGO.md) é a fonte dos filmes e séries e do histórico. [dados/filmes.json](dados/filmes.json) guarda metadados editoriais e sugestões avulsas.
 - [dados/leitura.json](dados/leitura.json) guarda obras, edições do Audible e Kindle, acesso, recepção crítica e indicações por pessoa.
 - [dados/jogos.json](dados/jogos.json) guarda curadoria, modos, inclusões em assinaturas, faixa etária, acessibilidade e instruções de jogo.
+- [dados/thumbnails.json](dados/thumbnails.json) guarda os thumbnails (pôsteres e capas) de filmes, séries e jogos, atualizados por `python3 scripts/importar-thumbnails.py` e compilados em `imagem` pelo `scripts/build.py`.
 - [referencias/multiplayer-games](referencias/multiplayer-games) contém todos os arquivos versionados da revisão original `2b8d597`, com 173 fichas, fontes brutas, guias, pesquisa e o app de origem. Os dados para consulta rápida do Family Fun são compilados dessa base junto às fichas locais.
 - [dados/deku](dados/deku) guarda os snapshots atuais da coleção e dos desejos do Deku Deals, suas fontes e a data da consulta.
 - Lembretes é a origem do histórico importado em 25/11/2026. A lista de consulta e as mudanças futuras são feitas nesta pasta e publicadas pelo repositório.

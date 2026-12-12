@@ -302,10 +302,29 @@ def jogos(familia):
         **carregar(CAMINHO_DADOS / "deku/fontes.json"),
     }
 
+def carregar_thumbnails():
+    caminho = CAMINHO_DADOS / "thumbnails.json"
+    if not caminho.exists():
+        return {"filmes": {}, "jogos": {}}
+    dados = carregar(caminho)
+    return {
+        "filmes": dados.get("filmes", {}),
+        "jogos": dados.get("jogos", {}),
+    }
+
 def main():
     familia = carregar(CAMINHO_DADOS / "familia.json")
     obras, ordem = filmes(familia)
     games, deku = jogos(familia)
+    thumbs = carregar_thumbnails()
+    for obra in obras:
+        thumb = thumbs["filmes"].get(obra["id"])
+        if thumb and thumb.get("url"):
+            obra["imagem"] = thumb["url"]
+    for jogo in games:
+        thumb = thumbs["jogos"].get(jogo["id"])
+        if thumb and thumb.get("url"):
+            jogo["imagem"] = thumb["url"]
     leitura = carregar(CAMINHO_DADOS / "leitura.json")
     lidos = carregar(CAMINHO_DADOS / "lidos.json")
     ja_lidos = {chave(item["titulo"]): item["ano"] for item in lidos}

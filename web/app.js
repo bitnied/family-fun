@@ -157,11 +157,13 @@ function acessoFilme(filme) {
 
 function resumoFilme(filme) {
   const titulo = tituloFilme(filme);
+  const thumb = { imagem: filme.imagem || '', formatoThumb: 'poster', iconeThumb: 'film' };
   if (filme.concluido) {
-    return { titulo, nota: { valor: icon('tick'), rotulo: 'Visto' }, meta: pontos(tipoNome[filme.tipo], ...nomes(filme.pessoas)), acesso: { texto: `Visto em ${dataBR(filme.concluido)}`, tom: 'quiet' } };
+    return { ...thumb, titulo, nota: { valor: icon('tick'), rotulo: 'Visto' }, meta: pontos(tipoNome[filme.tipo], ...nomes(filme.pessoas)), acesso: { texto: `Visto em ${dataBR(filme.concluido)}`, tom: 'quiet' } };
   }
   const tempo = filme.minutos ? `${minutosTexto(filme.minutos)}${filme.tipo === 'serie' ? `/${filme.duracaoEscopo || 'ep.'}` : ''}` : '';
   return {
+    ...thumb,
     titulo, ano: filme.ano,
     nota: { valor: filme.nota == null ? '–' : decimal(filme.nota), rotulo: 'IMDb' },
     meta: pontos(tipoNome[filme.tipo], porTemporada('filmes', filme) && filme.temporadas ? plural(filme.temporadas, 'temporada', 'temporadas') : '', tempo, filme.direcao),
@@ -221,6 +223,7 @@ function resumoJogo({ jogo, modo, modos, encaixe, minutos }) {
   const principal = jogo.critica || jogo.opencritic;
   const rodizio = encaixe === 'rodizio' ? 'revezando' : '';
   return {
+    imagem: jogo.imagem || '', formatoThumb: 'capa', iconeThumb: 'game',
     titulo: jogo.titulo, ano: jogo.ano || '',
     nota: { valor: principal ? principal.valor : '–', rotulo: principal ? (principal.nome === 'OpenCritic' ? 'OpenCr.' : 'Metacr.') : 'Crítica' },
     meta: pontos(vagas(modo), rodizio, jogo.coop ? 'Coop' : '', minutos ? `${modo.tempo.estimativa || rodizio ? '≈ ' : ''}${minutosTexto(minutos)}` : '', plataformas.join(', ')),
@@ -346,10 +349,13 @@ function cartao(secao, bruto) {
     : { texto: s.vistas ? `${s.vistas === 1 ? 'Temporada' : 'Temporadas'} ${faixa(s.vistas)}${s.total ? ` de ${s.total}` : ''} · ${quando}` : `${feito[0].toUpperCase()}${feito.slice(1)} em ${quando}`, tom: 'quiet' };
   const etiqueta = !s.feito && s.vistas ? `${s.vistas === 1 ? 'Vista' : 'Vistas'} T${faixa(s.vistas)}` : r.etiqueta;
   const rotulo = s.feito ? `Tirar de ${abas[1]}` : serie ? 'Marcar temporadas vistas' : `Marcar como ${feito}`;
+  const visual = r.formatoThumb
+    ? `<span class="thumb thumb--${r.formatoThumb}${r.imagem ? '' : ' is-empty'}">${r.imagem ? `<img src="${escapar(r.imagem)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ''}<span class="thumb-fallback" aria-hidden="true">${icon(r.iconeThumb)}</span><span class="thumb-score" title="${escapar(r.nota.rotulo)}"><b>${r.nota.valor}</b></span></span>`
+    : `<span class="score"><b>${r.nota.valor}</b><small>${escapar(r.nota.rotulo)}</small></span>`;
   return `<article class="item${s.feito ? ' done' : ''}" data-key="${escapar(chave)}">
     <div class="item-row">
       <button type="button" class="item-main" data-action="abrir" aria-expanded="${aberto}">
-        <span class="score"><b>${r.nota.valor}</b><small>${escapar(r.nota.rotulo)}</small></span>
+        ${visual}
         <span class="item-text">
           <span class="item-title">${escapar(r.titulo)}${r.ano ? ` <span class="year">${escapar(r.ano)}</span>` : ''}${etiqueta ? ` <span class="tag">${escapar(etiqueta)}</span>` : ''}</span>
           ${r.meta ? `<span class="item-meta">${r.meta}</span>` : ''}
@@ -653,6 +659,13 @@ elementos.addEventListener('click', (event) => {
 
 elementos.addEventListener('toggle', ({ target }) => {
   if (target.matches?.('details.filters')) filtrosAbertos = target.open;
+}, true);
+
+elementos.addEventListener('error', ({ target }) => {
+  if (target.matches?.('.thumb img')) {
+    target.closest('.thumb')?.classList.add('is-empty');
+    target.remove();
+  }
 }, true);
 
 elementos.addEventListener('change', ({ target }) => {
