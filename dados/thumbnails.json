@@ -2128,6 +2128,11 @@
       "fonte": "Steam",
       "data": "2026-12-12"
     },
+    "party-crashers-netflix": {
+      "url": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQaFSxnJqQ1lBG9AP5ioUrtCSADmgZDam-WTUbrej4Gdte-YtCVUjfGUSC6Bu45WR5ToX0l7IbU18ejvnXKQtQyn9h6ml50ajKS9HM_u-Rx4gIr__Gcf8ZG-UO2AQRNdkD1-aTEiTp30l0PXfyP-KfeRxrKs.jpg?r=38d",
+      "fonte": "Netflix",
+      "data": "2026-12-12"
+    },
     "payday-3": {
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1272080/header.jpg",
       "fonte": "Steam",
@@ -2146,6 +2151,16 @@
     "pico-park-2": {
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644470/header.jpg",
       "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "pictionary-netflix": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/a8/27/d8a8279d-55bb-9bea-3d4e-27075ab6ec18/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg",
+      "fonte": "App Store",
+      "data": "2026-12-12"
+    },
+    "pikmin-4-nintendo-switch-2-edition": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000135059/0570495cf4662da29c5af864da6c1180830fd7dd4a94764dcff6786a385dcfb0",
+      "fonte": "Nintendo",
       "data": "2026-12-12"
     },
     "plateup": {
@@ -2183,6 +2198,11 @@
       "fonte": "Steam",
       "data": "2026-12-12"
     },
+    "rayman-origins-enhanced-edition": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/207490/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
     "ready-steady-ship": {
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2225610/header.jpg",
       "fonte": "Steam",
@@ -2213,6 +2233,11 @@
       "fonte": "Steam",
       "data": "2026-12-12"
     },
+    "rocket-league": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000000457/93d8c90d84e815f9177a587d0693504f81d19f85ef9bf2484ac5ad54478b3876",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
     "rubber-bandits": {
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1206610/header.jpg",
       "fonte": "Steam",
@@ -2228,8 +2253,18 @@
       "fonte": "Steam",
       "data": "2026-12-12"
     },
+    "samba-de-amigo-party-central": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Originais_do_Samba.tif/lossy-page1-330px-Originais_do_Samba.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fonte": "Wikipedia",
+      "data": "2026-12-12"
+    },
     "scott-pilgrim-ex": {
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2640950/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "sea-of-thieves": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/header.jpg",
       "fonte": "Steam",
       "data": "2026-12-12"
     },
@@ -2273,9 +2308,19 @@
       "fonte": "Steam",
       "data": "2026-12-12"
     },
+    "splatoon-raiders": {
+      "url": "https://www.nintendo.com/my/games/switch2/aadla/img/sns.png",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
     "split-fiction": {
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg",
       "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "star-fox": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000123167/53252d090153a002caa2cd44e8d16cd5d8e138a71fdee7c2b11533cc4eea0780",
+      "fonte": "Nintendo",
       "data": "2026-12-12"
     },
     "stardew-valley": {
@@ -2308,6 +2353,41 @@
       "fonte": "Steam",
       "data": "2026-12-12"
     },
+    "super-mario-3d-world-plus-bowsers-fury": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000034439/ccb69a8bf2746b2dc0a9b11a9e48c9893baa1631486326f0d681b7a36385221f",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "super-mario-galaxy-and-super-mario-galaxy-2": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70070000030770/0acaf709e29c57e125e90032853562562843757d238fec2815a52ec0409c6fd1",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "super-mario-odyssey": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000001130/c42553b4fd0312c31e70ec7468c6c9bccd739f340152925b9600631f2d29f8b5",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "super-mario-party-jamboree-nintendo-switch-2-edition": {
+      "url": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/super_mario_party_jamboree_nintendo_switch_2_edition_jamboree_tv/16x9_SuperMarioPartyJamboreeNintendoSwitch2EditionPlusJamboreeTV_image1280w.png",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "super-mario-wonder-switch-2-edition": {
+      "url": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/supermariobroswonderns2edbellabelpark/16x9_HP_NSwitch2_SMBWonderN2SEBP_GB_en_image1280w.jpg",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
+    "super-smash-bros-ultimate": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2GG_Kongo_Saga_Grand_Finals.png/330px-2GG_Kongo_Saga_Grand_Finals.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "fonte": "Wikipedia",
+      "data": "2026-12-12"
+    },
+    "survival-kids": {
+      "url": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000095298/2b3323afcafadd09cfdd46d6f239f1402e072d4e29051eadbc44580c9bb7427b",
+      "fonte": "Nintendo",
+      "data": "2026-12-12"
+    },
     "teenage-mutant-ninja-turtles-mutants-unleashed": {
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2460130/header.jpg",
       "fonte": "Steam",
@@ -2325,6 +2405,16 @@
     },
     "terraria": {
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
+    "tetris-time-warp-netflix": {
+      "url": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQaFSxnJqQ1lBG9AP5ioUrtCSADmgZDam-WTUbrej4Gdte-YtCVUjfGUSC6Bu45WR5ToX0l7IbU18ejvnXKQtQyn9h6ml50ajKS9HM_u-Rx4gIr__Gcf8ZG-UO2AQRNdkD1-aTEiTp30l0PXfyP-KfeRxrKs.jpg?r=38d",
+      "fonte": "Netflix",
+      "data": "2026-12-12"
+    },
+    "the-dark-pictures-anthology-directive-8020": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2255370/header.jpg",
       "fonte": "Steam",
       "data": "2026-12-12"
     },
@@ -2503,6 +2593,11 @@
       "fonte": "Steam",
       "data": "2026-12-12"
     },
+    "warhammer-40-000-space-marine-2-operations": {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2183900/header.jpg",
+      "fonte": "Steam",
+      "data": "2026-12-12"
+    },
     "warhammer-vermintide-2": {
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552500/header.jpg",
       "fonte": "Steam",
@@ -2549,6 +2644,18 @@
       "secao": "jogos",
       "id": "hello-kitty-party-land",
       "titulo": "Hello Kitty Party Land",
+      "data": "2026-12-12"
+    },
+    {
+      "secao": "jogos",
+      "id": "snipperclips-plus",
+      "titulo": "Snipperclips Plus – Cut it out, together!",
+      "data": "2026-12-12"
+    },
+    {
+      "secao": "jogos",
+      "id": "super-mario-party-jamboree",
+      "titulo": "Super Mario Party Jamboree",
       "data": "2026-12-12"
     }
   ]
